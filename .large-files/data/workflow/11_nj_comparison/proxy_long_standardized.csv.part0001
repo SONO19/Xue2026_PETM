@@ -1,0 +1,99 @@
+_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),124.55000000000001,2.7878904591344034,natural log ratio,-0.5999355577268058,-6.525316455696199,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),124.60000000000001,2.570774766542619,natural log ratio,-3.877374026651799,-6.53164556962025,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),124.65,2.4056910462915697,natural log ratio,-6.369371398584339,-6.5379746835443,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),124.7,2.482681954765889,natural log ratio,-5.207166298717849,-6.54430379746835,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),124.75,2.4630271008569444,natural log ratio,-5.503863297139754,-6.5506329113924,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),124.80000000000001,2.4371464961662337,natural log ratio,-5.894540214131914,-6.5569620253164524,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),125.0,2.5888062448061517,natural log ratio,-3.6051824599942917,-6.582278481012653,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),125.05000000000001,2.4123201281987408,natural log ratio,-6.269303053469062,-6.588607594936706,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),125.10000000000001,2.8077058521660367,natural log ratio,-0.3008151642467775,-6.594936708860756,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),125.5,2.7589171167437843,natural log ratio,-1.037298448408727,-6.64556962025316,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),127.15,3.1353400258124307,natural log ratio,4.644939016967917,-6.854430379746831,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),127.60000000000001,2.2649487097127112,natural log ratio,-8.493926941316188,-6.911392405063287,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),127.65,2.238648541174218,natural log ratio,-8.890937323561264,-6.917721518987338,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),132.20000000000002,2.0333223635476227,natural log ratio,-11.990408878093167,-7.493670886075946,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),135.8,1.7398124650140923,natural log ratio,-16.42104501028983,-7.94936708860759,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),139.0,1.9021577789158386,natural log ratio,-13.97038485450052,-8.35443037974683,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),139.15,-0.590221153457871,natural log ratio,-51.59372978451546,-8.373417721518981,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),139.20000000000002,-0.768545198044157,natural log ratio,-54.285594553407364,-8.379746835443035,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),139.25,0.13676359394044726,natural log ratio,-40.61963689881714,-8.386075949367083,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),139.3,-0.49043566806294137,natural log ratio,-50.087432452573694,-8.392405063291134,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),139.35,-1.117804541574185,natural log ratio,-59.55778835226369,-8.398734177215182,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),139.4,-1.1763081650304605,natural log ratio,-60.440921320674256,-8.405063291139236,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),139.75,0.03413300636945862,natural log ratio,-42.16888205829052,-8.44936708860759,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),139.8,0.16705408466316624,natural log ratio,-40.16239118639455,-8.455696202531641,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),140.05,-0.9397423929092049,natural log ratio,-56.869876995292856,-8.487341772151893,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),140.25,-1.0458532224222945,natural log ratio,-58.47165764257943,-8.512658227848096,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),140.4,-1.1549652252192415,natural log ratio,-60.118742066184545,-8.531645569620247,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),140.55,0.32431620563156127,natural log ratio,-37.78846363277627,-8.5506329113924,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),140.6,0.10328582611696588,natural log ratio,-41.124995690752606,-8.556962025316448,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),140.65,-0.04546237407675729,natural log ratio,-43.37040258731846,-8.563291139240501,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),140.8,-0.3692957611884947,natural log ratio,-48.258782546282546,-8.582278481012654,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),141.3,-0.8911731253642157,natural log ratio,-56.13670665666261,-8.64556962025316,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),141.45000000000002,-2.241960471177611,natural log ratio,-76.52732125323013,-8.664556962025312,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),142.25,-2.6741486494265287,natural log ratio,-83.05135525693905,-8.765822784810121,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),142.3,-1.4814952632492093,natural log ratio,-65.04782892823411,-8.772151898734172,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),142.35,-0.3520772346901029,natural log ratio,-47.998862775167076,-8.77848101265822,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),142.45000000000002,-1.5238241597111086,natural log ratio,-65.68679864965452,-8.791139240506325,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),142.8,-0.5955087109960292,natural log ratio,-51.673547342957896,-8.83544303797468,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),143.75,-0.04572224933809511,natural log ratio,-43.37432549665985,-8.95569620253164,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),144.6,-0.11352382629698722,natural log ratio,-44.39781437453039,-9.0632911392405,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),146.75,-0.10071397560183075,natural log ratio,-44.20444513001232,-9.335443037974677,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),148.9,1.6530061326223806,natural log ratio,-17.731417419260747,-9.607594936708855,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),149.70000000000002,0.020863355478181467,natural log ratio,-42.369192150026024,-9.708860759493666,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),149.8,0.1868773733298153,natural log ratio,-39.863151605500526,-9.721518987341767,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),149.95000000000002,-0.05014978368547156,natural log ratio,-43.441160699676985,-9.74050632911392,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),150.05,-0.8350277677953893,natural log ratio,-55.28917254915065,-9.75316455696202,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),150.1,-0.749500117111077,natural log ratio,-53.998102294562564,-9.759493670886068,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),150.20000000000002,-2.322806963580693,natural log ratio,-77.74772776146767,-9.772151898734172,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),150.25,-1.7850704810772584,natural log ratio,-69.63040462898095,-9.77848101265822,qmg_internal,observed_secondary
+qmg,terrigenous_secondary,QMG log(Ti/Al),150.3,-0.9932517730102834,natural log ratio,-57.67762008699713,-9.784810126582272,qmg_internal,observed_secondary
+south_dover_bridge,d13c,SDB bulk carbonate d13C scaffold,183.48,0.0,per mil VPDB,1.1691173164260984,1.0800000000000005,doubrawa_2022_pangaea_bundle,provisional_scaffold_from_literature
+south_dover_bridge,d13c,SDB bulk carbonate d13C scaffold,185.0,-0.2,per mil VPDB,0.9892531138990064,1.0,doubrawa_2022_pangaea_bundle,provisional_scaffold_from_literature
+south_dover_bridge,d13c,SDB bulk carbonate d13C scaffold,189.75,-1.0,per mil VPDB,0.2697963037906381,0.75,doubrawa_2022_pangaea_bundle,provisional_scaffold_from_literature
+south_dover_bridge,d13c,SDB bulk carbonate d13C scaffold,194.5,-1.9,per mil VPDB,-0.539592607581276,0.5,doubrawa_2022_pangaea_bundle,provisional_scaffold_from_literature
+south_dover_bridge,d13c,SDB bulk carbonate d13C scaffold,198.68,-2.2,per mil VPDB,-0.8093889113719144,0.27999999999999964,doubrawa_2022_pangaea_bundle,provisional_scaffold_from_literature
+south_dover_bridge,d13c,SDB bulk carbonate d13C scaffold,201.72,-1.6,per mil VPDB,-0.2697963037906381,0.12000000000000006,doubrawa_2022_pangaea_bundle,provisional_scaffold_from_literature
+south_dover_bridge,d13c,SDB bulk carbonate d13C scaffold,204.0,-0.1,per mil VPDB,1.0791852151625523,0.0,doubrawa_2022_pangaea_bundle,provisional_scaffold_from_literature
+south_dover_bridge,d13c,SDB bulk carbonate d13C scaffold,206.28,0.1,per mil VPDB,1.2590494176896445,-0.12000000000000006,doubrawa_2022_pangaea_bundle,provisional_scaffold_from_literature
+south_dover_bridge,marine,SDB carbon-content substitute,183.48,0.2,relative index,0.9339102823522087,1.0800000000000005,doubrawa_2022_pangaea_bundle,provisional_substitute_pending_trace_table
+south_dover_bridge,marine,SDB carbon-content substitute,185.0,0.1,relative index,0.8301424732019633,1.0,doubrawa_2022_pangaea_bundle,provisional_substitute_pending_trace_table
+south_dover_bridge,marine,SDB carbon-content substitute,189.75,-0.4,relative index,0.31130342745073625,0.75,doubrawa_2022_pangaea_bundle,provisional_substitute_pending_trace_table
+south_dover_bridge,marine,SDB carbon-content substitute,194.5,-1.2,relative index,-0.5188390457512272,0.5,doubrawa_2022_pangaea_bundle,provisional_substitute_pending_trace_table
+south_dover_bridge,marine,SDB carbon-content substitute,198.68,-1.6,relative index,-0.933910282352209,0.27999999999999964,doubrawa_2022_pangaea_bundle,provisional_substitute_pending_trace_table
+south_dover_bridge,marine,SDB carbon-content substitute,201.72,-1.0,relative index,-0.31130342745073636,0.12000000000000006,doubrawa_2022_pangaea_bundle,provisional_substitute_pending_trace_table
+south_dover_bridge,marine,SDB carbon-content substitute,204.0,0.2,relative index,0.9339102823522087,0.0,doubrawa_2022_pangaea_bundle,provisional_substitute_pending_trace_table
+south_dover_bridge,marine,SDB carbon-content substitute,206.28,0.6,relative index,1.3489815189531904,-0.12000000000000006,doubrawa_2022_pangaea_bundle,provisional_substitute_pending_trace_table
+south_dover_bridge,terrigenous,SDB grain-size/kaolinite substitute,183.48,-0.2,relative index,-1.5329335442649887,1.0800000000000005,doubrawa_2022_pangaea_bundle,provisional_substitute_pending_trace_table
+south_dover_bridge,terrigenous,SDB grain-size/kaolinite substitute,185.0,0.0,relative index,-1.2876641771825905,1.0,doubrawa_2022_pangaea_bundle,provisional_substitute_pending_trace_table
+south_dover_bridge,terrigenous,SDB grain-size/kaolinite substitute,189.75,0.7,relative index,-0.42922139239419677,0.75,doubrawa_2022_pangaea_bundle,provisional_substitute_pending_trace_table
+south_dover_bridge,terrigenous,SDB grain-size/kaolinite substitute,194.5,1.5,relative index,0.5518560759353963,0.5,doubrawa_2022_pangaea_bundle,provisional_substitute_pending_trace_table
+south_dover_bridge,terrigenous,SDB grain-size/kaolinite substitute,198.68,1.9,relative index,1.0423948101001927,0.27999999999999964,doubrawa_2022_pangaea_bundle,provisional_substitute_pending_trace_table
+south_dover_bridge,terrigenous,SDB grain-size/kaolinite substitute,201.72,1.4,relative index,0.42922139239419704,0.12000000000000006,doubrawa_2022_pangaea_bundle,provisional_substitute_pending_trace_table
+south_dover_bridge,terrigenous,SDB grain-size/kaolinite substitute,204.0,0.4,relative index,-0.7971254430177941,0.0,doubrawa_2022_pangaea_bundle,provisional_substitute_pending_trace_table
+south_dover_bridge,terrigenous,SDB grain-size/kaolinite substitute,206.28,-0.4,relative index,-1.778202911347387,-0.12000000000000006,doubrawa_2022_pangaea_bundle,provisional_substitute_pending_trace_table
+wilson_lake,d13c,Wilson Lake carbonate d13C scaffold,106.22,-0.2,per mil VPDB,1.1241512657943253,1.0800000000000003,zachos_2006_wilson_bass,provisional_scaffold_from_literature
+wilson_lake,d13c,Wilson Lake carbonate d13C scaffold,106.5,-0.4,per mil VPDB,0.9442870632672331,1.0,zachos_2006_wilson_bass,provisional_scaffold_from_literature
+wilson_lake,d13c,Wilson Lake carbonate d13C scaffold,107.375,-1.2,per mil VPDB,0.22483025315886507,0.75,zachos_2006_wilson_bass,provisional_scaffold_from_literature
+wilson_lake,d13c,Wilson Lake carbonate d13C scaffold,108.25,-2.0,per mil VPDB,-0.4946265569495032,0.5,zachos_2006_wilson_bass,provisional_scaffold_from_literature
+wilson_lake,d13c,Wilson Lake carbonate d13C scaffold,109.02,-2.4,per mil VPDB,-0.8543549620036872,0.28000000000000114,zachos_2006_wilson_bass,provisional_scaffold_from_literature
+wilson_lake,d13c,Wilson Lake carbonate d13C scaffold,109.58,-1.7,per mil VPDB,-0.22483025315886507,0.12000000000000048,zachos_2006_wilson_bass,provisional_scaffold_from_literature
+wilson_lake,d13c,Wilson Lake carbonate d13C scaffold,110.0,-0.2,per mil VPDB,1.1241512657943253,0.0,zachos_2006_wilson_bass,provisional_scaffold_from_literature
+wilson_lake,d13c,Wilson Lake carbonate d13C scaffold,110.42,0.1,per mil VPDB,1.3939475695849635,-0.12000000000000048,zachos_2006_wilson_bass,provisional_scaffold_from_literature
+wilson_lake,marine,Wilson Lake carbonate/nannofossil substitute,106.22,0.2,relative index,0.8993210126354602,1.0800000000000003,bralower_self_trail_2016_pangaea,provisional_substitute_pending_carbonate_table
+wilson_lake,marine,Wilson Lake carbonate/nannofossil substitute,106.5,0.1,relative index,0.7869058860560275,1.0,bralower_self_trail_2016_pangaea,provisional_substitute_pending_carbonate_table
+wilson_lake,marine,Wilson Lake carbonate/nannofossil substitute,107.375,-0.3,relative index,0.33724537973829755,0.75,bralower_self_trail_2016_pangaea,provisional_substitute_pending_carbonate_table
+wilson_lake,marine,Wilson Lake carbonate/nannofossil substitute,108.25,-1.1,relative index,-0.5620756328971627,0.5,bralower_self_trail_2016_pangaea,provisional_substitute_pending_carbonate_table
+wilson_lake,marine,Wilson Lake carbonate/nannofossil substitute,109.02,-1.4,relative index,-0.89932101263546,0.28000000000000114,bralower_self_trail_2016_pangaea,provisional_substitute_pending_carbonate_table
+wilson_lake,marine,Wilson Lake carbonate/nannofossil substitute,109.58,-0.9,relative index,-0.3372453797382976,0.12000000000000048,bralower_self_trail_2016_pangaea,provisional_substitute_pending_carbonate_table
+wilson_lake,marine,Wilson Lake carbonate/nannofossil substitute,110.0,0.2,relative index,0.8993210126354602,0.0,bralower_self_trail_2016_pangaea,provisional_substitute_pending_carbonate_table
+wilson_lake,marine,Wilson Lake carbonate/nannofossil substitute,110.42,0.5,relative index,1.2365663923737578,-0.12000000000000048,bralower_self_trail_2016_pangaea,provisional_substitute_pending_carbonate_table
+wilson_lake,terrigenous,Wilson Lake trace-metal substitute,106.22,-0.2,relative index,-1.2815324430055308,1.0800000000000003,john_2008_trace_metals,provisional_substitute_pending_trace_table
+wilson_lake,terrigenous,Wilson Lake trace-metal substitute,106.5,-0.1,relative index,-1.1466342911102119,1.0,john_2008_trace_metals,provisional_substitute_pending_trace_table
+wilson_lake,terrigenous,Wilson Lake trace-metal substitute,107.375,0.5,relative index,-0.3372453797382976,0.75,john_2008_trace_metals,provisional_substitute_pending_trace_table
+wilson_lake,terrigenous,Wilson Lake trace-metal substitute,108.25,1.2,relative index,0.6070416835289356,0.5,john_2008_trace_metals,provisional_substitute_pending_trace_table
+wilson_lake,terrigenous,Wilson Lake trace-metal substitute,109.02,1.5,relative index,1.011736139214893,0.28000000000000114,john_2008_trace_metals,provisional_substitute_pending_trace_table
+wilson_lake,terrigenous,Wilson Lake trace-metal substitute,109.58,1.0,relative index,0.3372453797382976,0.12000000000000048,john_2008_trace_metals,provisional_substitute_pending_trace_table
+wilson_lake,terrigenous,Wilson Lake trace-metal substitute,110.0,0.2,relative index,-0.7419398354242548,0.0,john_2008_trace_metals,provisional_substitute_pending_trace_table
+wilson_lake,terrigenous,Wilson Lake trace-metal substitute,110.42,-0.3,relative index,-1.41643059490085,-0.12000000000000048,john_2008_trace_metals,provisional_substitute_pending_trace_table

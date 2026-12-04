@@ -1,0 +1,21 @@
+proxy_set,proxy_set_label,k,regime,boundary_depth_m,class
+primary_four,Primary four: PC1 + Ti/Ca + Rb/Sr + Ca/Sr,5,2,45.55,other
+primary_four,Primary four: PC1 + Ti/Ca + Rb/Sr + Ca/Sr,5,3,72.60000000000001,near 72-73 m
+primary_four,Primary four: PC1 + Ti/Ca + Rb/Sr + Ca/Sr,5,4,105,other
+primary_four,Primary four: PC1 + Ti/Ca + Rb/Sr + Ca/Sr,5,5,114.9,other
+inorganic_ms,Inorganic + scan MS,5,2,45.55,other
+inorganic_ms,Inorganic + scan MS,5,3,72.60000000000001,near 72-73 m
+inorganic_ms,Inorganic + scan MS,5,4,105.2,other
+inorganic_ms,Inorganic + scan MS,5,5,116.65,other
+ca_fe_alternate,Ca/Fe alternate + scan MS,5,2,47.45,other
+ca_fe_alternate,Ca/Fe alternate + scan MS,5,3,72.60000000000001,near 72-73 m
+ca_fe_alternate,Ca/Fe alternate + scan MS,5,4,105.2,other
+ca_fe_alternate,Ca/Fe alternate + scan MS,5,5,114.8,other
+k_ca_expanded,K/Ca expanded + scan MS,5,2,47.45,other
+k_ca_expanded,K/Ca expanded + scan MS,5,3,72.60000000000001,near 72-73 m
+k_ca_expanded,K/Ca expanded + scan MS,5,4,105,other
+k_ca_expanded,K/Ca expanded + scan MS,5,5,116.65,other
+full_supporting,Primary plus supporting proxies,5,2,47.45,other
+full_supporting,Primary plus supporting proxies,5,3,72.60000000000001,near 72-73 m
+full_supporting,Primary plus supporting proxies,5,4,105,other
+full_supporting,Primary plus supporting proxies,5,5,116.65,other

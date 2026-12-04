@@ -1,0 +1,13 @@
+matrix,matrix_label,k,n_depths,n_variables,min_segment_m,candidate_step_m,sse,bic,boundary_depths
+Matrix_A_carbonate_redox_ms,Matrix A: Ca/Fe + Rb/Sr + Ca/Sr + MS,2,2367,4,1,0.25,5512.744053133378,-5038.41577975495,71.45
+Matrix_A_carbonate_redox_ms,Matrix A: Ca/Fe + Rb/Sr + Ca/Sr + MS,3,2367,4,1,0.25,2785.569276294699,-11455.59128059312,72.45; 104.95
+Matrix_A_carbonate_redox_ms,Matrix A: Ca/Fe + Rb/Sr + Ca/Sr + MS,4,2367,4,1,0.25,2018.9167854056484,-14457.47820807361,45.45; 72.70; 104.95
+Matrix_A_carbonate_redox_ms,Matrix A: Ca/Fe + Rb/Sr + Ca/Sr + MS,5,2367,4,1,0.25,1750.965264079794,-15759.8853583718,45.45; 72.70; 104.95; 114.70
+Matrix_B_detrital_carbonate_ms,Matrix B: Ti/Ca + K/Ca + Rb/Sr + Ca/Sr + MS,2,2367,5,1,0.25,7205.052634191758,-5770.2915311051875,71.45
+Matrix_B_detrital_carbonate_ms,Matrix B: Ti/Ca + K/Ca + Rb/Sr + Ca/Sr + MS,3,2367,5,1,0.25,3433.7128995948065,-14485.415040151975,72.45; 104.95
+Matrix_B_detrital_carbonate_ms,Matrix B: Ti/Ca + K/Ca + Rb/Sr + Ca/Sr + MS,4,2367,5,1,0.25,2486.8941243081895,-18247.202631031807,45.45; 72.70; 104.95
+Matrix_B_detrital_carbonate_ms,Matrix B: Ti/Ca + K/Ca + Rb/Sr + Ca/Sr + MS,5,2367,5,1,0.25,2166.092546675923,-19825.45823972627,45.45; 72.70; 104.95; 114.70
+Matrix_PC1_MS,PC1 + MS,2,2367,2,1,0.25,2373.407096703002,-3226.249242184311,46.20
+Matrix_PC1_MS,PC1 + MS,3,2367,2,1,0.25,1576.424492406318,-5137.859252115683,72.45; 103.95
+Matrix_PC1_MS,PC1 + MS,4,2367,2,1,0.25,1188.9759225293003,-6447.776548934372,45.45; 73.70; 103.95
+Matrix_PC1_MS,PC1 + MS,5,2367,2,1,0.25,980.0348578494425,-7337.279473128885,45.45; 73.70; 103.95; 114.95

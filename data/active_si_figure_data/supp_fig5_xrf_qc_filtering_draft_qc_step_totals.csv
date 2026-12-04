@@ -1,0 +1,6 @@
+step,n_removed,color
+cps total,457,#6f6f6f
+MSE > 5,7772,#b65a3a
+|surface slope| > 0.1,262,#4b80d0
+Ar,1770,#2f7f82
+validity != 1,71,#7a4e9d

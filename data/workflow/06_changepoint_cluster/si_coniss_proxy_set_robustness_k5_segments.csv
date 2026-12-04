@@ -1,0 +1,26 @@
+proxy_set,proxy_set_label,k,regime,start_depth_m,end_depth_m,n_depths,boundary_depth_m,near_72_73
+primary_four,Primary four: PC1 + Ti/Ca + Rb/Sr + Ca/Sr,5,1,6.45,45.5,782,NA,FALSE
+primary_four,Primary four: PC1 + Ti/Ca + Rb/Sr + Ca/Sr,5,2,45.55,72.55,541,45.55,FALSE
+primary_four,Primary four: PC1 + Ti/Ca + Rb/Sr + Ca/Sr,5,3,72.60000000000001,104.95,648,72.60000000000001,TRUE
+primary_four,Primary four: PC1 + Ti/Ca + Rb/Sr + Ca/Sr,5,4,105,114.85,198,105,FALSE
+primary_four,Primary four: PC1 + Ti/Ca + Rb/Sr + Ca/Sr,5,5,114.9,124.9,198,114.9,FALSE
+inorganic_ms,Inorganic + scan MS,5,1,6.45,45.5,782,NA,FALSE
+inorganic_ms,Inorganic + scan MS,5,2,45.55,72.55,541,45.55,FALSE
+inorganic_ms,Inorganic + scan MS,5,3,72.60000000000001,105.15,652,72.60000000000001,TRUE
+inorganic_ms,Inorganic + scan MS,5,4,105.2,116.6,229,105.2,FALSE
+inorganic_ms,Inorganic + scan MS,5,5,116.65,124.9,163,116.65,FALSE
+ca_fe_alternate,Ca/Fe alternate + scan MS,5,1,6.45,47.400000000000006,820,NA,FALSE
+ca_fe_alternate,Ca/Fe alternate + scan MS,5,2,47.45,72.55,503,47.45,FALSE
+ca_fe_alternate,Ca/Fe alternate + scan MS,5,3,72.60000000000001,105.15,652,72.60000000000001,TRUE
+ca_fe_alternate,Ca/Fe alternate + scan MS,5,4,105.2,114.75,192,105.2,FALSE
+ca_fe_alternate,Ca/Fe alternate + scan MS,5,5,114.8,124.9,200,114.8,FALSE
+k_ca_expanded,K/Ca expanded + scan MS,5,1,6.45,47.400000000000006,820,NA,FALSE
+k_ca_expanded,K/Ca expanded + scan MS,5,2,47.45,72.55,503,47.45,FALSE
+k_ca_expanded,K/Ca expanded + scan MS,5,3,72.60000000000001,104.95,648,72.60000000000001,TRUE
+k_ca_expanded,K/Ca expanded + scan MS,5,4,105,116.6,233,105,FALSE
+k_ca_expanded,K/Ca expanded + scan MS,5,5,116.65,124.9,163,116.65,FALSE
+full_supporting,Primary plus supporting proxies,5,1,6.45,47.400000000000006,820,NA,FALSE
+full_supporting,Primary plus supporting proxies,5,2,47.45,72.55,503,47.45,FALSE
+full_supporting,Primary plus supporting proxies,5,3,72.60000000000001,104.95,648,72.60000000000001,TRUE
+full_supporting,Primary plus supporting proxies,5,4,105,116.6,233,105,FALSE
+full_supporting,Primary plus supporting proxies,5,5,116.65,124.9,163,116.65,FALSE

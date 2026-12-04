@@ -1,0 +1,2 @@
+n_events,status,petm_rate_rank_desc,petm_proxy_jump_rank_desc,petm_proxy_jump_core3_no_Sr_Ba_rank_desc,magnitude_model,rate_model,magnitude_plus_rate_model,note
+2,underpowered_event_count,1,2,1,not fitted,not fitted,not fitted,Only two isotope-defined events are available; regression cannot distinguish rate from magnitude.

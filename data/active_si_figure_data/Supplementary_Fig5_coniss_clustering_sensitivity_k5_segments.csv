@@ -1,0 +1,26 @@
+proxy_set,proxy_set_label,k,regime,start_depth_m,end_depth_m,n_depths,boundary_depth_m,distance_to_72_m,display_label,xpos
+primary_four,Primary four: PC1 + Ti/Ca + Rb/Sr + Ca/Sr,5,1,6.45,45.5,782,,,Primary,0
+primary_four,Primary four: PC1 + Ti/Ca + Rb/Sr + Ca/Sr,5,2,45.55,72.55,541,45.55,26.450000000000003,Primary,0
+primary_four,Primary four: PC1 + Ti/Ca + Rb/Sr + Ca/Sr,5,3,72.60000000000001,104.95,648,72.60000000000001,0.6000000000000085,Primary,0
+primary_four,Primary four: PC1 + Ti/Ca + Rb/Sr + Ca/Sr,5,4,105.0,114.85,198,105.0,33.0,Primary,0
+primary_four,Primary four: PC1 + Ti/Ca + Rb/Sr + Ca/Sr,5,5,114.9,124.9,198,114.9,42.900000000000006,Primary,0
+inorganic_ms,Inorganic + scan MS,5,1,6.45,45.5,782,,,Inorg+MS,1
+inorganic_ms,Inorganic + scan MS,5,2,45.55,72.55,541,45.55,26.450000000000003,Inorg+MS,1
+inorganic_ms,Inorganic + scan MS,5,3,72.60000000000001,105.15,652,72.60000000000001,0.6000000000000085,Inorg+MS,1
+inorganic_ms,Inorganic + scan MS,5,4,105.2,116.6,229,105.2,33.2,Inorg+MS,1
+inorganic_ms,Inorganic + scan MS,5,5,116.65,124.9,163,116.65,44.650000000000006,Inorg+MS,1
+ca_fe_alternate,Ca/Fe alternate + scan MS,5,1,6.45,47.400000000000006,820,,,Ca/Fe+MS,2
+ca_fe_alternate,Ca/Fe alternate + scan MS,5,2,47.45,72.55,503,47.45,24.549999999999997,Ca/Fe+MS,2
+ca_fe_alternate,Ca/Fe alternate + scan MS,5,3,72.60000000000001,105.15,652,72.60000000000001,0.6000000000000085,Ca/Fe+MS,2
+ca_fe_alternate,Ca/Fe alternate + scan MS,5,4,105.2,114.75,192,105.2,33.2,Ca/Fe+MS,2
+ca_fe_alternate,Ca/Fe alternate + scan MS,5,5,114.8,124.9,200,114.8,42.8,Ca/Fe+MS,2
+k_ca_expanded,K/Ca expanded + scan MS,5,1,6.45,47.400000000000006,820,,,K/Ca+MS,3
+k_ca_expanded,K/Ca expanded + scan MS,5,2,47.45,72.55,503,47.45,24.549999999999997,K/Ca+MS,3
+k_ca_expanded,K/Ca expanded + scan MS,5,3,72.60000000000001,104.95,648,72.60000000000001,0.6000000000000085,K/Ca+MS,3
+k_ca_expanded,K/Ca expanded + scan MS,5,4,105.0,116.6,233,105.0,33.0,K/Ca+MS,3
+k_ca_expanded,K/Ca expanded + scan MS,5,5,116.65,124.9,163,116.65,44.650000000000006,K/Ca+MS,3
+full_supporting,Primary plus supporting proxies,5,1,6.45,47.400000000000006,820,,,All proxies,4
+full_supporting,Primary plus supporting proxies,5,2,47.45,72.55,503,47.45,24.549999999999997,All proxies,4
+full_supporting,Primary plus supporting proxies,5,3,72.60000000000001,104.95,648,72.60000000000001,0.6000000000000085,All proxies,4
+full_supporting,Primary plus supporting proxies,5,4,105.0,116.6,233,105.0,33.0,All proxies,4
+full_supporting,Primary plus supporting proxies,5,5,116.65,124.9,163,116.65,44.650000000000006,All proxies,4

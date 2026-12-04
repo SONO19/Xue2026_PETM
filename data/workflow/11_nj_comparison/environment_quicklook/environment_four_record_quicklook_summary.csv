@@ -1,0 +1,5 @@
+record,rows,proxies,depth_min,depth_max
+A. Qimugen P1: marginal marine,436,bulk d13C; PC1,60.0,80.0
+B. Howards Tract: shallow shelf,21528,XRF Ca; MS,178.00305,211.242981
+C. Bighorn Basin BBCP: terrestrial,119,n-C31 d13C; n-C29 d13C; ACL,6.62,118.72
+D. DSDP Site 401: bathyal deep sea,2709,XRF log(Ca/Ti); XRF log(Ti/Al); XRF log(Fe/Al),192.4,204.3

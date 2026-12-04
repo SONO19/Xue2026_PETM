@@ -1,0 +1,7 @@
+event,dataset,n,min_value,min_depth_m,min_sample_ID,max_value,max_depth_m
+ETM2_candidate_0_20m,Inorganic d13C,37,-1.28,10.05,P1-18,1.63,0.5
+ETM2_candidate_0_20m,Organic d13C,19,-29.088312316583263,18.05,P1-34,-25.444640121228783,16.05
+ETM2_candidate_0_20m,Inorganic d18O,37,-6.43,11.05,P1-20,-3.85,1.0
+PETM_CIE_60_80m,Inorganic d13C,35,-2.45,72.15,P1-142,-0.01,77.29
+PETM_CIE_60_80m,Organic d13C,24,-31.158278294019684,71.15,P1-140,-24.371809622898752,72.79
+PETM_CIE_60_80m,Inorganic d18O,35,-7.47,69.65,P1-137,-2.88,78.29

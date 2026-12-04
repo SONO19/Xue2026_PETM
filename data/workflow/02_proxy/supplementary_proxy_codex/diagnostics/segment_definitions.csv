@@ -1,0 +1,6 @@
+segment,lo_m,hi_m,purpose
+changepoint_search,68.0,76.0,single-break screening
+PETM_onset_envelope,72.3,72.5,onset consistency check
+pre_CIE,68.0,72.3,baseline window in this supplementary spec
+PETM_body,72.5,76.0,event-body comparison window
+post_recovery,78.0,85.0,persistence comparison window

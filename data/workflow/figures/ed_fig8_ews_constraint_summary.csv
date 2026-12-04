@@ -1,0 +1,3 @@
+metric,selected_proxy_n,positive_tau_n,surrogate_p_le_0p05_n,median_tau
+variance,6,5,5,0.9298245614035088
+ar1,6,4,0,0.3216374269005847

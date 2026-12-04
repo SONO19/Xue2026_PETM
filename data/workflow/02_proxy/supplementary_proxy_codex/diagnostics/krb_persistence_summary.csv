@@ -1,0 +1,2 @@
+pre_n,post_n,pre_mean,post_mean,shift_post_minus_pre,ci95_low,ci95_high,persistent_shift,status
+86,139,2.060299852263767,1.6303746365889475,-0.42992521567481967,-0.4714742050198925,-0.3781692330803788,True,persistent_shift

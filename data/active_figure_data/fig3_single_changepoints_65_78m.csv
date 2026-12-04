@@ -1,0 +1,466 @@
+proxy,proxy_col,error,method,changepoint_index,changepoint_depth_m,distance_to_72_m,in_petm_65_78,near_72_pm_1m,near_72_pm_2m,analysis_interval,transition_reference_m
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_mean_MBIC,1323,72.55,0.5499999999999972,True,True,True,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1175,65.15,6.849999999999994,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1177,65.25,6.75,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1179,65.35000000000001,6.6499999999999915,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1182,65.5,6.5,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1185,65.65,6.349999999999994,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1188,65.8,6.200000000000003,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1191,65.95,6.049999999999997,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1194,66.10000000000001,5.8999999999999915,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1198,66.3,5.700000000000003,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1200,66.4,5.599999999999994,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1204,66.60000000000001,5.3999999999999915,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1208,66.8,5.200000000000003,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1210,66.9,5.099999999999994,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1212,67.0,5.0,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1214,67.10000000000001,4.8999999999999915,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1216,67.2,4.799999999999997,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1218,67.3,4.700000000000003,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1222,67.5,4.5,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1224,67.60000000000001,4.3999999999999915,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1226,67.7,4.299999999999997,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1232,68.0,4.0,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1234,68.10000000000001,3.899999999999991,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1237,68.25,3.75,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1240,68.4,3.5999999999999943,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1244,68.60000000000001,3.3999999999999915,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1246,68.7,3.299999999999997,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1250,68.9,3.0999999999999943,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1265,69.65,2.3499999999999943,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1267,69.75,2.25,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1269,69.85000000000001,2.1499999999999915,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1272,70.0,2.0,True,False,True,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1281,70.45,1.5499999999999972,True,False,True,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1284,70.60000000000001,1.3999999999999917,True,False,True,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1288,70.8,1.2000000000000028,True,False,True,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1291,70.95,1.0499999999999972,True,False,True,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1294,71.10000000000001,0.8999999999999915,True,True,True,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1297,71.25,0.75,True,True,True,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1302,71.5,0.5,True,True,True,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1304,71.60000000000001,0.3999999999999915,True,True,True,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1306,71.7,0.2999999999999971,True,True,True,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1311,71.95,0.0499999999999971,True,True,True,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1316,72.2,0.2000000000000028,True,True,True,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1318,72.3,0.2999999999999971,True,True,True,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1328,72.8,0.7999999999999972,True,True,True,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1330,72.9,0.9000000000000057,True,True,True,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1335,73.15,1.1500000000000057,True,False,True,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1337,73.25,1.25,True,False,True,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1339,73.35000000000001,1.3500000000000083,True,False,True,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1352,74.0,2.0,True,False,True,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1355,74.15,2.1500000000000057,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1357,74.25,2.25,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1360,74.4,2.4000000000000057,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1369,74.85000000000001,2.8500000000000085,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1372,75.0,3.0,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1374,75.10000000000001,3.1000000000000085,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1376,75.2,3.200000000000003,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1378,75.3,3.299999999999997,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1387,75.75,3.75,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1389,75.85000000000001,3.850000000000009,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1402,76.5,4.5,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1405,76.65,4.650000000000006,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1408,76.80000000000001,4.800000000000011,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1410,76.9,4.900000000000006,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1417,77.25,5.25,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1419,77.35000000000001,5.3500000000000085,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1422,77.5,5.5,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1430,77.9,5.900000000000006,True,False,False,6.45-125.00 m,72
+log10(Ca/Fe),z_Ca_Fe_smooth,,PELT_meanvar_MBIC,1432,78.0,6.0,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_mean_MBIC,1323,72.55,0.5499999999999972,True,True,True,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1175,65.15,6.849999999999994,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1177,65.25,6.75,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1179,65.35000000000001,6.6499999999999915,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1182,65.5,6.5,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1185,65.65,6.349999999999994,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1188,65.8,6.200000000000003,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1191,65.95,6.049999999999997,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1194,66.10000000000001,5.8999999999999915,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1196,66.2,5.799999999999997,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1198,66.3,5.700000000000003,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1205,66.65,5.349999999999994,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1208,66.8,5.200000000000003,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1211,66.95,5.049999999999997,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1214,67.10000000000001,4.8999999999999915,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1216,67.2,4.799999999999997,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1218,67.3,4.700000000000003,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1222,67.5,4.5,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1224,67.60000000000001,4.3999999999999915,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1226,67.7,4.299999999999997,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1232,68.0,4.0,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1234,68.10000000000001,3.899999999999991,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1236,68.2,3.799999999999997,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1238,68.3,3.700000000000003,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1241,68.45,3.549999999999997,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1247,68.75,3.25,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1250,68.9,3.0999999999999943,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1255,69.15,2.8499999999999943,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1258,69.3,2.700000000000003,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1265,69.65,2.3499999999999943,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1267,69.75,2.25,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1269,69.85000000000001,2.1499999999999915,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1272,70.0,2.0,True,False,True,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1274,70.10000000000001,1.8999999999999917,True,False,True,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1277,70.25,1.75,True,False,True,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1281,70.45,1.5499999999999972,True,False,True,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1284,70.60000000000001,1.3999999999999917,True,False,True,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1288,70.8,1.2000000000000028,True,False,True,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1291,70.95,1.0499999999999972,True,False,True,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1294,71.10000000000001,0.8999999999999915,True,True,True,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1297,71.25,0.75,True,True,True,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1299,71.35000000000001,0.6499999999999915,True,True,True,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1301,71.45,0.5499999999999972,True,True,True,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1311,71.95,0.0499999999999971,True,True,True,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1313,72.05,0.0499999999999971,True,True,True,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1315,72.15,0.1500000000000056,True,True,True,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1318,72.3,0.2999999999999971,True,True,True,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1324,72.60000000000001,0.6000000000000085,True,True,True,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1326,72.7,0.7000000000000028,True,True,True,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1353,74.05,2.049999999999997,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1357,74.25,2.25,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1360,74.4,2.4000000000000057,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1364,74.60000000000001,2.6000000000000085,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1366,74.7,2.700000000000003,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1369,74.85000000000001,2.8500000000000085,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1372,75.0,3.0,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1374,75.10000000000001,3.1000000000000085,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1376,75.2,3.200000000000003,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1379,75.35000000000001,3.3500000000000085,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1381,75.45,3.450000000000003,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1387,75.75,3.75,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1389,75.85000000000001,3.850000000000009,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1402,76.5,4.5,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1405,76.65,4.650000000000006,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1411,76.95,4.950000000000003,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1413,77.05000000000001,5.050000000000011,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1415,77.15,5.150000000000006,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1417,77.25,5.25,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1419,77.35000000000001,5.3500000000000085,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1422,77.5,5.5,True,False,False,6.45-125.00 m,72
+log10(Ti/Ca),z_Ti_Ca_smooth,,PELT_meanvar_MBIC,1430,77.9,5.900000000000006,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_mean_MBIC,1323,72.55,0.5499999999999972,True,True,True,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1179,65.35000000000001,6.6499999999999915,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1182,65.5,6.5,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1185,65.65,6.349999999999994,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1188,65.8,6.200000000000003,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1191,65.95,6.049999999999997,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1194,66.10000000000001,5.8999999999999915,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1208,66.8,5.200000000000003,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1210,66.9,5.099999999999994,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1216,67.2,4.799999999999997,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1218,67.3,4.700000000000003,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1222,67.5,4.5,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1224,67.60000000000001,4.3999999999999915,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1226,67.7,4.299999999999997,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1232,68.0,4.0,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1234,68.10000000000001,3.899999999999991,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1236,68.2,3.799999999999997,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1238,68.3,3.700000000000003,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1241,68.45,3.549999999999997,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1247,68.75,3.25,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1249,68.85000000000001,3.1499999999999915,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1251,68.95,3.049999999999997,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1253,69.05,2.950000000000003,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1265,69.65,2.3499999999999943,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1267,69.75,2.25,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1269,69.85000000000001,2.1499999999999915,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1272,70.0,2.0,True,False,True,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1277,70.25,1.75,True,False,True,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1280,70.4,1.5999999999999943,True,False,True,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1283,70.55,1.4500000000000028,True,False,True,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1288,70.8,1.2000000000000028,True,False,True,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1291,70.95,1.0499999999999972,True,False,True,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1299,71.35000000000001,0.6499999999999915,True,True,True,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1301,71.45,0.5499999999999972,True,True,True,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1311,71.95,0.0499999999999971,True,True,True,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1313,72.05,0.0499999999999971,True,True,True,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1315,72.15,0.1500000000000056,True,True,True,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1318,72.3,0.2999999999999971,True,True,True,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1328,72.8,0.7999999999999972,True,True,True,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1330,72.9,0.9000000000000057,True,True,True,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1335,73.15,1.1500000000000057,True,False,True,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1337,73.25,1.25,True,False,True,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1339,73.35000000000001,1.3500000000000083,True,False,True,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1352,74.0,2.0,True,False,True,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1355,74.15,2.1500000000000057,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1357,74.25,2.25,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1360,74.4,2.4000000000000057,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1364,74.60000000000001,2.6000000000000085,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1366,74.7,2.700000000000003,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1369,74.85000000000001,2.8500000000000085,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1372,75.0,3.0,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1374,75.10000000000001,3.1000000000000085,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1376,75.2,3.200000000000003,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1379,75.35000000000001,3.3500000000000085,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1382,75.5,3.5,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1384,75.60000000000001,3.6000000000000085,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1386,75.7,3.700000000000003,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1402,76.5,4.5,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1405,76.65,4.650000000000006,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1411,76.95,4.950000000000003,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1413,77.05000000000001,5.050000000000011,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1415,77.15,5.150000000000006,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1417,77.25,5.25,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1419,77.35000000000001,5.3500000000000085,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1422,77.5,5.5,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1430,77.9,5.900000000000006,True,False,False,6.45-125.00 m,72
+log10(K/Ca),z_K_Ca_smooth,,PELT_meanvar_MBIC,1432,78.0,6.0,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_mean_MBIC,1322,72.5,0.5,True,True,True,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1174,65.10000000000001,6.8999999999999915,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1176,65.2,6.799999999999997,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1178,65.3,6.700000000000003,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1182,65.5,6.5,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1185,65.65,6.349999999999994,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1187,65.75,6.25,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1191,65.95,6.049999999999997,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1194,66.10000000000001,5.8999999999999915,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1196,66.2,5.799999999999997,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1199,66.35000000000001,5.6499999999999915,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1215,67.15,4.849999999999994,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1218,67.3,4.700000000000003,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1222,67.5,4.5,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1224,67.60000000000001,4.3999999999999915,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1226,67.7,4.299999999999997,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1228,67.8,4.200000000000003,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1230,67.9,4.099999999999994,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1232,68.0,4.0,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1234,68.10000000000001,3.899999999999991,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1237,68.25,3.75,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1240,68.4,3.5999999999999943,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1245,68.65,3.3499999999999943,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1247,68.75,3.25,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1250,68.9,3.0999999999999943,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1258,69.3,2.700000000000003,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1260,69.4,2.5999999999999943,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1262,69.5,2.5,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1264,69.60000000000001,2.3999999999999915,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1267,69.75,2.25,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1269,69.85000000000001,2.1499999999999915,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1271,69.95,2.049999999999997,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1274,70.10000000000001,1.8999999999999917,True,False,True,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1281,70.45,1.5499999999999972,True,False,True,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1284,70.60000000000001,1.3999999999999917,True,False,True,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1292,71.0,1.0,True,True,True,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1295,71.15,0.8499999999999943,True,True,True,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1297,71.25,0.75,True,True,True,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1312,72.0,0.0,True,True,True,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1314,72.10000000000001,0.1000000000000085,True,True,True,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1316,72.2,0.2000000000000028,True,True,True,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1328,72.8,0.7999999999999972,True,True,True,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1330,72.9,0.9000000000000057,True,True,True,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1332,73.0,1.0,True,True,True,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1334,73.10000000000001,1.1000000000000083,True,False,True,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1347,73.75,1.75,True,False,True,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1350,73.9,1.9000000000000057,True,False,True,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1354,74.10000000000001,2.1000000000000085,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1357,74.25,2.25,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1360,74.4,2.4000000000000057,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1363,74.55,2.549999999999997,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1366,74.7,2.700000000000003,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1369,74.85000000000001,2.8500000000000085,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1374,75.10000000000001,3.1000000000000085,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1377,75.25,3.25,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1379,75.35000000000001,3.3500000000000085,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1382,75.5,3.5,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1391,75.95,3.950000000000003,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1393,76.05,4.049999999999997,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1395,76.15,4.150000000000006,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1397,76.25,4.25,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1414,77.10000000000001,5.1000000000000085,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1417,77.25,5.25,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1419,77.35000000000001,5.3500000000000085,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1422,77.5,5.5,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1425,77.65,5.650000000000006,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1427,77.75,5.75,True,False,False,6.45-125.00 m,72
+log10(Rb/Sr),z_Rb_Sr_smooth,,PELT_meanvar_MBIC,1430,77.9,5.900000000000006,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_mean_MBIC,1323,72.55,0.5499999999999972,True,True,True,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_mean_MBIC,1417,77.25,5.25,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1174,65.10000000000001,6.8999999999999915,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1177,65.25,6.75,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1185,65.65,6.349999999999994,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1188,65.8,6.200000000000003,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1190,65.9,6.099999999999994,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1192,66.0,6.0,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1195,66.15,5.849999999999994,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1197,66.25,5.75,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1208,66.8,5.200000000000003,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1211,66.95,5.049999999999997,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1223,67.55,4.450000000000003,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1226,67.7,4.299999999999997,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1234,68.10000000000001,3.899999999999991,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1237,68.25,3.75,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1240,68.4,3.5999999999999943,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1244,68.60000000000001,3.3999999999999915,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1246,68.7,3.299999999999997,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1249,68.85000000000001,3.1499999999999915,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1251,68.95,3.049999999999997,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1265,69.65,2.3499999999999943,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1267,69.75,2.25,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1270,69.9,2.0999999999999943,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1273,70.05,1.9500000000000028,True,False,True,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1276,70.2,1.7999999999999972,True,False,True,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1279,70.35000000000001,1.6499999999999917,True,False,True,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1281,70.45,1.5499999999999972,True,False,True,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1283,70.55,1.4500000000000028,True,False,True,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1288,70.8,1.2000000000000028,True,False,True,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1291,70.95,1.0499999999999972,True,False,True,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1294,71.10000000000001,0.8999999999999915,True,True,True,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1302,71.5,0.5,True,True,True,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1304,71.60000000000001,0.3999999999999915,True,True,True,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1307,71.75,0.25,True,True,True,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1309,71.85000000000001,0.1499999999999914,True,True,True,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1311,71.95,0.0499999999999971,True,True,True,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1313,72.05,0.0499999999999971,True,True,True,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1315,72.15,0.1500000000000056,True,True,True,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1318,72.3,0.2999999999999971,True,True,True,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1320,72.4,0.4000000000000057,True,True,True,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1328,72.8,0.7999999999999972,True,True,True,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1330,72.9,0.9000000000000057,True,True,True,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1332,73.0,1.0,True,True,True,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1334,73.10000000000001,1.1000000000000083,True,False,True,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1336,73.2,1.2000000000000028,True,False,True,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1352,74.0,2.0,True,False,True,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1355,74.15,2.1500000000000057,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1357,74.25,2.25,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1360,74.4,2.4000000000000057,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1370,74.9,2.9000000000000057,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1372,75.0,3.0,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1375,75.15,3.1500000000000057,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1379,75.35000000000001,3.3500000000000085,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1382,75.5,3.5,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1387,75.75,3.75,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1389,75.85000000000001,3.850000000000009,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1392,76.0,4.0,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1394,76.10000000000001,4.1000000000000085,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1396,76.2,4.200000000000003,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1402,76.5,4.5,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1405,76.65,4.650000000000006,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1408,76.80000000000001,4.800000000000011,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1410,76.9,4.900000000000006,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1413,77.05000000000001,5.050000000000011,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1415,77.15,5.150000000000006,True,False,False,6.45-125.00 m,72
+log10(Ca/Sr),z_Ca_Sr_smooth,,PELT_meanvar_MBIC,1430,77.9,5.900000000000006,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_mean_MBIC,1365,74.65,2.6500000000000057,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1174,65.10000000000001,6.8999999999999915,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1176,65.2,6.799999999999997,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1178,65.3,6.700000000000003,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1182,65.5,6.5,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1185,65.65,6.349999999999994,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1187,65.75,6.25,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1189,65.85000000000001,6.1499999999999915,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1192,66.0,6.0,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1206,66.7,5.299999999999997,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1209,66.85000000000001,5.1499999999999915,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1216,67.2,4.799999999999997,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1219,67.35000000000001,4.6499999999999915,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1224,67.60000000000001,4.3999999999999915,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1227,67.75,4.25,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1232,68.0,4.0,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1235,68.15,3.8499999999999943,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1238,68.3,3.700000000000003,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1240,68.4,3.5999999999999943,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1242,68.5,3.5,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1245,68.65,3.3499999999999943,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1251,68.95,3.049999999999997,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1256,69.2,2.799999999999997,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1261,69.45,2.549999999999997,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1265,69.65,2.3499999999999943,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1267,69.75,2.25,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1269,69.85000000000001,2.1499999999999915,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1272,70.0,2.0,True,False,True,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1274,70.10000000000001,1.8999999999999917,True,False,True,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1278,70.3,1.7000000000000028,True,False,True,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1280,70.4,1.5999999999999943,True,False,True,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1284,70.60000000000001,1.3999999999999917,True,False,True,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1286,70.7,1.2999999999999972,True,False,True,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1288,70.8,1.2000000000000028,True,False,True,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1291,70.95,1.0499999999999972,True,False,True,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1294,71.10000000000001,0.8999999999999915,True,True,True,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1304,71.60000000000001,0.3999999999999915,True,True,True,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1308,71.8,0.2000000000000028,True,True,True,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1310,71.9,0.0999999999999943,True,True,True,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1324,72.60000000000001,0.6000000000000085,True,True,True,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1326,72.7,0.7000000000000028,True,True,True,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1332,73.0,1.0,True,True,True,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1334,73.10000000000001,1.1000000000000083,True,False,True,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1348,73.8,1.7999999999999972,True,False,True,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1350,73.9,1.9000000000000057,True,False,True,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1352,74.0,2.0,True,False,True,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1355,74.15,2.1500000000000057,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1357,74.25,2.25,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1361,74.45,2.450000000000003,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1364,74.60000000000001,2.6000000000000085,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1366,74.7,2.700000000000003,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1369,74.85000000000001,2.8500000000000085,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1371,74.95,2.950000000000003,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1373,75.05,3.049999999999997,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1375,75.15,3.1500000000000057,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1377,75.25,3.25,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1399,76.35000000000001,4.3500000000000085,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1401,76.45,4.450000000000003,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1403,76.55,4.549999999999997,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1406,76.7,4.700000000000003,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1418,77.30000000000001,5.300000000000011,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1421,77.45,5.450000000000003,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1424,77.60000000000001,5.6000000000000085,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1427,77.75,5.75,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1429,77.85000000000001,5.8500000000000085,True,False,False,6.45-125.00 m,72
+MS scan (z),z_MS_smooth,,PELT_meanvar_MBIC,1431,77.95,5.950000000000003,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_mean_MBIC,1323,72.55,0.5499999999999972,True,True,True,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1174,65.10000000000001,6.8999999999999915,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1176,65.2,6.799999999999997,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1179,65.35000000000001,6.6499999999999915,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1182,65.5,6.5,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1185,65.65,6.349999999999994,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1188,65.8,6.200000000000003,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1191,65.95,6.049999999999997,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1194,66.10000000000001,5.8999999999999915,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1196,66.2,5.799999999999997,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1198,66.3,5.700000000000003,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1200,66.4,5.599999999999994,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1212,67.0,5.0,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1214,67.10000000000001,4.8999999999999915,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1216,67.2,4.799999999999997,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1219,67.35000000000001,4.6499999999999915,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1232,68.0,4.0,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1234,68.10000000000001,3.899999999999991,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1238,68.3,3.700000000000003,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1241,68.45,3.549999999999997,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1251,68.95,3.049999999999997,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1253,69.05,2.950000000000003,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1257,69.25,2.75,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1259,69.35000000000001,2.6499999999999915,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1263,69.55,2.450000000000003,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1265,69.65,2.3499999999999943,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1268,69.8,2.200000000000003,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1281,70.45,1.5499999999999972,True,False,True,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1284,70.60000000000001,1.3999999999999917,True,False,True,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1299,71.35000000000001,0.6499999999999915,True,True,True,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1301,71.45,0.5499999999999972,True,True,True,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1307,71.75,0.25,True,True,True,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1309,71.85000000000001,0.1499999999999914,True,True,True,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1324,72.60000000000001,0.6000000000000085,True,True,True,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1326,72.7,0.7000000000000028,True,True,True,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1328,72.8,0.7999999999999972,True,True,True,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1330,72.9,0.9000000000000057,True,True,True,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1332,73.0,1.0,True,True,True,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1334,73.10000000000001,1.1000000000000083,True,False,True,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1354,74.10000000000001,2.1000000000000085,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1357,74.25,2.25,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1360,74.4,2.4000000000000057,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1364,74.60000000000001,2.6000000000000085,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1367,74.75,2.75,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1369,74.85000000000001,2.8500000000000085,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1374,75.10000000000001,3.1000000000000085,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1377,75.25,3.25,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1379,75.35000000000001,3.3500000000000085,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1395,76.15,4.150000000000006,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1399,76.35000000000001,4.3500000000000085,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1402,76.5,4.5,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1405,76.65,4.650000000000006,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1415,77.15,5.150000000000006,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1417,77.25,5.25,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1427,77.75,5.75,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1429,77.85000000000001,5.8500000000000085,True,False,False,6.45-125.00 m,72
+PC1 original,z_PC1_smooth,,PELT_meanvar_MBIC,1431,77.95,5.950000000000003,True,False,False,6.45-125.00 m,72

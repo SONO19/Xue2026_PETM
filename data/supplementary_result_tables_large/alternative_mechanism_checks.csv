@@ -1,0 +1,29 @@
+check,metric,value,status,interpretation
+XRF QC retention: analysis_6.45_125m,removed_pct,4.176514751272141,context,QC loss is measurable; compare transition against PETM and full analysis background.
+XRF QC retention: PETM_65_78m,removed_pct,7.469118069520253,context,QC loss is measurable; compare transition against PETM and full analysis background.
+XRF QC retention: transition_71_73m,removed_pct,9.923664122137405,context,QC loss is measurable; compare transition against PETM and full analysis background.
+XRF QC depth-bin peak: 70-74m,max_removed_pct,27.624309392265197,context,Use as a falsification check; a transition caused by filtering should coincide with exceptional removal peaks.
+XRF QC depth-bin peak: 71-73m,max_removed_pct,27.624309392265197,context,Use as a falsification check; a transition caused by filtering should coincide with exceptional removal peaks.
+MS-DTW depth mismatch,petm_median_abs_delta_cm,25.0,context,"Depth mismatch is a synchronization caveat, not direct R-tipping evidence."
+MS-DTW depth mismatch,petm_p95_abs_delta_cm,50.0,context,"Depth mismatch is a synchronization caveat, not direct R-tipping evidence."
+MS-DTW depth mismatch,petm_max_abs_delta_cm,50.0,context,"Depth mismatch is a synchronization caveat, not direct R-tipping evidence."
+MS-DTW depth mismatch,delta_at_72_cm,50.0,context,"Depth mismatch is a synchronization caveat, not direct R-tipping evidence."
+PCA transition robustness,conservative_original_log1p_zscore,3.1058605814130225,context,Consistent PCA transition supports regime-shift robustness but does not by itself prove R-tipping.
+PCA transition robustness,planned10_clr_noCaSr_zscore,2.1781021931217603,context,Consistent PCA transition supports regime-shift robustness but does not by itself prove R-tipping.
+PCA transition robustness,planned10_clr_zscore,3.795750275930555,context,Consistent PCA transition supports regime-shift robustness but does not by itself prove R-tipping.
+PCA transition robustness,planned10_original_log1p_zscore,3.010210305047965,context,Consistent PCA transition supports regime-shift robustness but does not by itself prove R-tipping.
+Classical B-tipping EWS,ar1_surrogate_sig_total,5.0,context,Weak AR1 support weakens a clean B-tipping diagnosis; it is not positive proof of R-tipping.
+Full-core event context,103.60-106.15,51.4,very strong,老地层段的强边界，碳酸盐/陆源和 K-Ca-Sr 体系同步改变。
+Full-core event context,71.45-72.70,46.1,very strong,PETM/CIE onset 主边界，碳酸盐-陆源体系的最大同步重组。
+Full-core event context,113.85-114.95,30.5,strong,下部岩心的方差/RQA 与有序聚类边界，可能代表较老背景中的环境或岩相转换。
+Full-core event context,117.75-119.80,28.1,weak,下部岩心的方差/RQA 与有序聚类边界，可能代表较老背景中的环境或岩相转换。
+Full-core event context,45.45-47.45,23.6,strong,PETM 之后的中上部岩心边界，反映从恢复段向更年轻碳酸盐富集背景的转换。
+DeltaZ timing,onset sigma=0.2,-2.5587540765174026,context,"Depth-frame timing supports near-synchronous to slightly offset response, not an exact single tipping depth."
+DeltaZ timing,onset sigma=0.4,-2.5593102960474425,context,"Depth-frame timing supports near-synchronous to slightly offset response, not an exact single tipping depth."
+DeltaZ timing,onset sigma=0.6,-2.479945668975311,context,"Depth-frame timing supports near-synchronous to slightly offset response, not an exact single tipping depth."
+DeltaZ timing,peak sigma=0.2,-0.5165224928162289,context,"Depth-frame timing supports near-synchronous to slightly offset response, not an exact single tipping depth."
+DeltaZ timing,peak sigma=0.4,-0.5853259303726759,context,"Depth-frame timing supports near-synchronous to slightly offset response, not an exact single tipping depth."
+DeltaZ timing,peak sigma=0.6,-0.7114845421488099,context,"Depth-frame timing supports near-synchronous to slightly offset response, not an exact single tipping depth."
+DeltaZ timing,recovery_start sigma=0.2,1.3141811528657923,context,"Depth-frame timing supports near-synchronous to slightly offset response, not an exact single tipping depth."
+DeltaZ timing,recovery_start sigma=0.4,1.371682393580528,context,"Depth-frame timing supports near-synchronous to slightly offset response, not an exact single tipping depth."
+DeltaZ timing,recovery_start sigma=0.6,1.4028818539132928,context,"Depth-frame timing supports near-synchronous to slightly offset response, not an exact single tipping depth."

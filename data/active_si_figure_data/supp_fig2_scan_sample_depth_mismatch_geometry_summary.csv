@@ -1,0 +1,6 @@
+metric,value
+petm_max_core_geometric_upper_bound_cm,4.000000000000048
+petm_median_core_geometric_upper_bound_cm,0.0
+local_72m_geometric_upper_bound_cm,2.9936305732484256
+n_petm_cores,5.0
+n_petm_cores_gt_5cm_mismatch,0.0

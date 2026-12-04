@@ -1,0 +1,2 @@
+package,method,input,n_depths,n_variables,display_k,boundary_depths_m
+rioja 1.0.7,"rioja::chclust(dist(x, method = 'euclidean'), method = 'coniss')",[original-project]/outputs/paper1_workflow/02_proxy/analysis_proxy_core_5cm.csv,2367,7,5,47.45; 72.60; 105.00; 116.65

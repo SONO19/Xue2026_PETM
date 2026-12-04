@@ -1,0 +1,10 @@
+metric,value
+full_core_depth_min_m,0
+full_core_depth_max_m,150.29
+grid_step_m,0.05
+smoothing_window_m,0.25
+scan_rows_total,34193
+ams_rows_total,293
+ams_rows_full_core,293
+direct_pearson_full_core,0.7869077182122642
+direct_spearman_full_core,0.7731663072406536

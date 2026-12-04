@@ -1,0 +1,8 @@
+series,proxy_label,threshold,n_embed,visual_recurrence_rate,thin_step_points,embed_dim,delay
+Ca_Fe,log10(Ca/Fe),0.15289243363723112,1182,0.04,2,2,2
+Ti_Ca,log10(Ti/Ca),0.15282944762576983,1182,0.04,2,2,2
+K_Ca,log10(K/Ca),0.15109567084052167,1182,0.04,2,2,2
+Rb_Sr,log10(Rb/Sr),0.17794294380114417,1182,0.04,2,2,2
+Ca_Sr,log10(Ca/Sr),0.14848534280433237,1182,0.04,2,2,2
+MS,MS scan,0.25201223060341477,1183,0.04,2,2,2
+PC1,PC1,0.17224891128019293,1182,0.04,2,2,2

@@ -1,0 +1,9 @@
+implementation,window_m,metric,n,positive_n,sig_n,median_tau
+self-coded centered,3,Variance,7,6,7,0.9298245614035088
+self-coded centered,3,AR1,7,5,4,0.28654970760233917
+self-coded trailing,3,Variance,7,7,6,0.8596491228070176
+self-coded trailing,3,AR1,7,4,0,0.06432748538011696
+earlywarnings::generic_ews,3,Variance,7,6,7,0.8695950583390528
+earlywarnings::generic_ews,3,AR1,7,6,6,0.2528025623427133
+EWSmethods::uniEWS,3,Variance,7,6,7,0.8695950583390528
+EWSmethods::uniEWS,3,AR1,7,6,6,0.2528025623427133

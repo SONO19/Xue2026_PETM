@@ -1,0 +1,4 @@
+series,series_label,threshold,n_embed,visual_recurrence_rate,embed_dim,delay
+Matrix_A,Matrix A,0.1560452201905051,2365,0.05,2,2
+Matrix_B,Matrix B,0.1508291652263943,2365,0.05,2,2
+PC1,PC1,0.16118662506840195,2365,0.05,2,2

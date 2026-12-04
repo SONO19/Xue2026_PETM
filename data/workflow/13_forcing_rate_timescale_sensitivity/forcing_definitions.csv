@@ -1,0 +1,4 @@
+forcing_definition,role,start_depth_m,end_depth_m,start_d13c_permil,end_d13c_permil,forcing_interval_m,forcing_magnitude_permil,source_note
+observed_full_cie_descent,primary_full_descent,77.29,72.15,-0.01,-2.45,5.140000000000001,2.4400000000000004,Nearest observed carbonate d13C point to the stage-table POE base through the observed carbonate d13C nadir.
+stage_poe_base_to_nadir,primary_stage_boundary,77.0,72.15,-0.3957000000000083,-2.45,4.849999999999994,2.054299999999992,Stage-table POE base through observed carbonate d13C nadir.
+terminal_onset_to_nadir,rapid_terminal_descent,73.0,72.15,-1.1712000000000018,-2.45,0.8499999999999943,1.2787999999999984,Stage-table onset base through observed carbonate d13C nadir.

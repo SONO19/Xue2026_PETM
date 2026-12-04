@@ -1,0 +1,21 @@
+proxy_set,proxy_set_label,window_m,petm_peak_depth_m,petm_peak_roc,petm_peak_percentile,petm_peak_rank_desc
+ca_fe_alternate,Ca/Fe alternate + scan MS,0.5,72.45,0.8313534004616091,99.8728813559322,4
+ca_fe_alternate,Ca/Fe alternate + scan MS,1.0,72.65,0.3787279038713833,99.40425531914894,8
+ca_fe_alternate,Ca/Fe alternate + scan MS,1.5,71.85,0.222569998547121,98.07692307692308,16
+ca_fe_alternate,Ca/Fe alternate + scan MS,2.0,71.65,0.2118229744544173,99.31389365351627,5
+inorganic_ms,Inorganic + scan MS,0.5,72.45,0.8160421583991274,99.8728813559322,4
+inorganic_ms,Inorganic + scan MS,1.0,72.65,0.3760307088806057,99.23404255319149,10
+inorganic_ms,Inorganic + scan MS,1.5,71.85,0.2310569019872537,98.33333333333331,14
+inorganic_ms,Inorganic + scan MS,2.0,71.65,0.2128315256852233,99.31389365351627,5
+k_ca_expanded,K/Ca expanded + scan MS,0.5,72.45,0.81578985509921,99.8728813559322,4
+k_ca_expanded,K/Ca expanded + scan MS,1.0,72.65,0.3783141421790168,99.3191489361702,9
+k_ca_expanded,K/Ca expanded + scan MS,1.5,71.85,0.2162039944682618,97.56410256410255,20
+k_ca_expanded,K/Ca expanded + scan MS,2.0,71.65,0.2088674996769341,99.31389365351627,5
+pc1_ms,PC1 + scan MS,0.5,71.35,0.7128821411633239,99.36440677966102,16
+pc1_ms,PC1 + scan MS,1.0,76.65,0.2765452637257858,95.23404255319149,57
+pc1_ms,PC1 + scan MS,1.5,71.85,0.2799288343486927,98.33333333333331,14
+pc1_ms,PC1 + scan MS,2.0,72.05,0.1961256310381591,98.6277873070326,9
+primary_four,Primary four: PC1 + Ti/Ca + Rb/Sr + Ca/Sr,0.5,72.45,0.7778033162488841,99.49152542372882,13
+primary_four,Primary four: PC1 + Ti/Ca + Rb/Sr + Ca/Sr,1.0,72.75,0.4277856566361256,99.40425531914894,8
+primary_four,Primary four: PC1 + Ti/Ca + Rb/Sr + Ca/Sr,1.5,72.75,0.2284357754950641,97.56410256410255,20
+primary_four,Primary four: PC1 + Ti/Ca + Rb/Sr + Ca/Sr,2.0,71.85,0.2040839965937862,98.79931389365352,8

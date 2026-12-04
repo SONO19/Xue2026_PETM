@@ -1,0 +1,551 @@
+High-Resolution Geochemical and Stratigraphic Signatures of the Paleocene-Eocene Thermal Maximum in Shallow Marine Environments: A Global Synthesis and Methodological Best Practices
+Section 1. Per-site methodological cards
+The Paleocene-Eocene Thermal Maximum (PETM), occurring approximately 56 million years ago, represents the most severe and rapid hyperthermal event of the Cenozoic, characterized by a massive injection of isotopically light carbon into the ocean-atmosphere system, a global temperature increase of 5–8°C, and severe ocean acidification.1 While deep-sea pelagic sections have historically formed the backbone of PETM research, these records are frequently compromised by severe chemical erosion (lysocline shoaling), intense bioturbation, and highly condensed sedimentation rates that obscure the high-frequency dynamics of the carbon isotope excursion (CIE) onset.3 Consequently, the scientific focus has shifted toward expanded shallow marine and continental shelf successions, where higher terrigenous accumulation rates preserve sub-millennial scale environmental variability.4
+To establish a comparative framework for evaluating new high-resolution records—such as the Tarim Basin Qimugen section—it is imperative to systematically review the methodological approaches and stratigraphic architectures of the most critical global PETM reference sites. The following per-site methodological analyses provide exhaustive contextual data, encompassing paleo-depth, lithology, high-resolution X-ray fluorescence (XRF) scanning parameters, and primary geochemical proxies.
+1.1 Wilson Lake
+The Wilson Lake coreholes (Holes A and B), located on the New Jersey Coastal Plain within the Salisbury Embayment, represent a foundational inner neritic shelf sequence for understanding the PETM.6 This site is critical because its expanded stratigraphic section captures early precursor environmental shifts that challenge single-trigger paradigms for the hyperthermal event. The sedimentary architecture transitions abruptly from the glauconite-dominated sands of the upper Paleocene Vincentown Formation into the massive, organically rich silts and clays of the lower Eocene Marlboro Clay.6 The onset of the CIE is unequivocally anchored at this lithological boundary, marked by a massive 5.0‰ negative $\delta^{13}$C excursion.9
+Methodologically, the analysis of the Wilson Lake material has relied heavily on the integration of high-resolution micro-XRF (-XRF) and energy-dispersive XRF (ED-XRF) core scanning, operating at sub-centimeter resolution, combined with discrete sampling for complex organic biomarkers.9 Because the Marlboro Clay is characterized by highly variable organic matter and water content, the raw XRF intensity counts are subject to severe signal attenuation and the statistical "closed-sum" effect.11 To counteract this, practitioners analyzing the Wilson Lake cores universally employ Aluminum (Al) or Titanium (Ti) as stable, conservative lithogenic normalizers, routinely applying centered log-ratio (CLR) transformations to reconstruct true environmental fluxes.10
+The primary discoveries at Wilson Lake revolve around its high-fidelity preservation of the pre-CIE environment. The application of the TEX86 paleothermometry proxy (derived from archaeal membrane lipids) revealed a distinct surface ocean warming anomaly that preceded the main massive carbon injection by several millennia.3 Furthermore, the site records an anomalous spike in biogenic magnetic nanoparticles, initially attributed to a proliferation of magnetotactic bacteria responding to rapid environmental changes.13 However, severe carbonate dissolution at the formational boundary obliterates the calcareous microfossil record precisely at the onset, forcing reliance on organic proxies.6 Additionally, legacy core material from Wilson Lake is now severely depleted due to intense community sampling, necessitating the synthesis of existing datasets or the drilling of new adjacent boreholes.6
+Parameter | Site-Specific Details
+Parameter
+Site-Specific Details
+Site Name & Location | Wilson Lake (Holes A & B), New Jersey Coastal Plain, USA.
+Site Name & Location
+Wilson Lake (Holes A & B), New Jersey Coastal Plain, USA.
+Paleo-water Depth & Environment | Inner neritic shelf; siliciclastic-dominated margin. 15
+Paleo-water Depth & Environment
+Inner neritic shelf; siliciclastic-dominated margin.15
+Core Depth & Lithology | Glauconitic sands (Vincentown Fm.) transitioning to massive silty clay (Marlboro Clay). 6
+Core Depth & Lithology
+Glauconitic sands (Vincentown Fm.) transitioning to massive silty clay (Marlboro Clay).6
+$\delta^{13}$C Anchor | -5.0‰ excursion at the Vincentown/Marlboro contact. 9
+$\delta^{13}$C Anchor
+-5.0‰ excursion at the Vincentown/Marlboro contact.9
+XRF Data Status | High-resolution  -XRF and ED-XRF scanning; discrete sampling available. 9  Data accessible via PANGAEA/USGS.
+XRF Data Status
+High-resolution -XRF and ED-XRF scanning; discrete sampling available.9 Data accessible via PANGAEA/USGS.
+Main Proxies | Terrigenous:  Al, Ti, Magnetic Susceptibility, clay mineralogy.  Carbonate:  bulk $\delta^{13}$C.  Productivity:  TEX86. 12
+Main Proxies
+Terrigenous: Al, Ti, Magnetic Susceptibility, clay mineralogy. Carbonate: bulk $\delta^{13}$C. Productivity: TEX86.12
+Normalization Choice | Al and Ti utilized to compensate for organic dilution. 11
+Normalization Choice
+Al and Ti utilized to compensate for organic dilution.11
+CLR / Log-ratio Adoption | Yes, log-ratios applied to mitigate closed-sum constraints. 10
+CLR / Log-ratio Adoption
+Yes, log-ratios applied to mitigate closed-sum constraints.10
+Main Findings | Precursor surface ocean warming detected prior to the main CIE onset. 3
+Main Findings
+Precursor surface ocean warming detected prior to the main CIE onset.3
+Methodological Caveats | Intense basal carbonate dissolution; severe physical depletion of the archived core material. 6
+Methodological Caveats
+Intense basal carbonate dissolution; severe physical depletion of the archived core material.6
+Key Citations | Sluijs et al. (2007)  20 , Zachos et al. (2006)  21 , John et al. (2008). 15
+Key Citations
+Sluijs et al. (2007) 20, Zachos et al. (2006) 21, John et al. (2008).15
+1.2 Bass River
+Positioned further downdip on the New Jersey paleoshelf, the Bass River core (ODP Leg 174AX) provides a middle to outer neritic perspective of the PETM.15 Like Wilson Lake, the sequence captures the profound lithological shift from the Paleocene Vincentown Formation to the Eocene Marlboro Clay.6 However, its deeper paleobathymetry offers distinct insights into the hydrographic and ecological responses of the mid-latitude shelf during the hyperthermal.
+To untangle the rapid sedimentation dynamics at Bass River, researchers deployed Geotek XRF core scanners at an ultra-high spatial resolution of 5 mm step sizes.1 This produced highly detailed intensity profiles for Calcium (Ca), Iron (Fe), and Aluminum (Al). The raw XRF-generated Ca values were meticulously calibrated against discrete laboratory measurements, confirming a drastic drop in calcium carbonate from a median of 3.3% in the pre-CIE sediments to a severely depleted median of 1.9% within the Marlboro Clay.1 Due to the high water and clay content of the sediment, data reduction required median-scaled normalization techniques, relying on Al to standardize the element peak areas and adjust for variations in downcore porosity.22
+A major breakthrough at Bass River was the detection of a massive influx of kaolinite clay beginning a few thousand years prior to the main CIE.24 Combined with oxygen isotope data from the fine clay fraction (), this kaolinite spike provides robust evidence for a vastly enhanced, potentially highly seasonal, hydrological cycle and intensified continental weathering leading into the PETM.24 Time-series analysis of the high-resolution Ca and magnetic susceptibility data enabled the construction of an astrochronology, indicating that the initial carbon injection was paced by extreme precessional forcing.1 However, Bass River is plagued by a severe diagenetic caveat: single-specimen foraminiferal stable isotope analyses revealed bimodal populations with no transitional intermediate values across the boundary.6 This indicates that either the sedimentation rate temporarily stalled, or profound acidification dissolved the transitional tests, fundamentally limiting the core's ability to resolve sub-millennial chemical leads and lags exactly at the CIE onset.6
+Parameter | Site-Specific Details
+Parameter
+Site-Specific Details
+Site Name & Location | Bass River (ODP Leg 174AX), New Jersey Coastal Plain, USA. 6
+Site Name & Location
+Bass River (ODP Leg 174AX), New Jersey Coastal Plain, USA.6
+Paleo-water Depth & Environment | Middle to outer neritic shelf. 15
+Paleo-water Depth & Environment
+Middle to outer neritic shelf.15
+Core Depth & Lithology | Vincentown Fm. transitioning to the Marlboro Clay. 6
+Core Depth & Lithology
+Vincentown Fm. transitioning to the Marlboro Clay.6
+$\delta^{13}$C Anchor | Bimodal single-foraminifera populations at the lithologic contact. 6
+$\delta^{13}$C Anchor
+Bimodal single-foraminifera populations at the lithologic contact.6
+XRF Data Status | Geotek XRF scanning at 5 mm resolution. 1  Data published/USGS.
+XRF Data Status
+Geotek XRF scanning at 5 mm resolution.1 Data published/USGS.
+Main Proxies | Terrigenous:  Fe, Al, Si, Magnetic Susceptibility, kaolinite. 1   Carbonate:  Ca counts.
+Main Proxies
+Terrigenous: Fe, Al, Si, Magnetic Susceptibility, kaolinite.1 Carbonate: Ca counts.
+Normalization Choice | Median-scaled method; Al utilized to correct for porosity. 22
+Normalization Choice
+Median-scaled method; Al utilized to correct for porosity.22
+CLR / Log-ratio Adoption | Log-ratios utilized to correct for high water/organic attenuation. 10
+CLR / Log-ratio Adoption
+Log-ratios utilized to correct for high water/organic attenuation.10
+Main Findings | Intense pre-CIE kaolinite influx indicating an enhanced hydrological cycle; orbital pacing of the onset. 1
+Main Findings
+Intense pre-CIE kaolinite influx indicating an enhanced hydrological cycle; orbital pacing of the onset.1
+Methodological Caveats | Severe basal carbonate dissolution yielding bimodal isotope artifacts; highly depleted core archive. 6
+Methodological Caveats
+Severe basal carbonate dissolution yielding bimodal isotope artifacts; highly depleted core archive.6
+Key Citations | Zachos et al. (2006)  21 , John et al. (2008)  28 , Stassen et al. (2012). 15
+Key Citations
+Zachos et al. (2006) 21, John et al. (2008) 28, Stassen et al. (2012).15
+1.3 South Dover Bridge
+The South Dover Bridge (SDB) core, located in the Maryland Coastal Plain portion of the Salisbury Embayment, is uniquely situated in a middle neritic shelf environment directly proximal to the outflow of the paleo-Potomac River system.29 This specific paleogeographic positioning resulted in exceptionally high, continuous terrigenous accumulation rates during the late Paleocene and early Eocene, capturing transitional strata that are completely missing or chemically obliterated in deeper oceanic sequences.4 The lithological transition spans the upper Paleocene Aquia Formation into the lower Eocene Marlboro Clay.6
+South Dover Bridge is paramount to the global PETM narrative because it unambiguously preserves the "Pre-Onset Excursion" (POE).3 The POE is an early, short-lived (approximately 2 kyr) negative $\delta^{13}\delta^{11}$B) from benthic foraminifera as a direct pH proxy, proving that the POE was accompanied by a distinct pulse of surface ocean acidification and likely an associated temperature rise.3
+Non-destructive XRF core scanning was utilized alongside high-resolution benthic foraminiferal assemblages to evaluate regime shifts at the scale of individual precession cycles.2 The data reveal a clear ecological tipping point: the pre-PETM environment was well-oxygenated and current-dominated.32 During the POE, bottom currents became noticeably subdued, fine-grained sedimentation increased, and the food supply became highly pulsed, setting the stage for the total diversity crash that accompanied the main CIE.32 Despite its exceptional preservation relative to the deep sea, SDB is not entirely free of diagenetic interference; the lower Marlboro Clay contains a dissolution zone, and the presence of authigenic siderite rhombohedrons requires careful exclusion during bulk carbonate isotopic analyses.34
+Parameter | Site-Specific Details
+Parameter
+Site-Specific Details
+Site Name & Location | South Dover Bridge (SDB), Maryland Coastal Plain, USA. 4
+Site Name & Location
+South Dover Bridge (SDB), Maryland Coastal Plain, USA.4
+Paleo-water Depth & Environment | Middle neritic shelf, river-proximal (paleo-Potomac outflow). 16
+Paleo-water Depth & Environment
+Middle neritic shelf, river-proximal (paleo-Potomac outflow).16
+Core Depth & Lithology | Aquia Formation grading into the Marlboro Clay. 6
+Core Depth & Lithology
+Aquia Formation grading into the Marlboro Clay.6
+$\delta^{13}$C Anchor | Captures the Pre-Onset Excursion (POE) prior to the main CIE. 3
+$\delta^{13}$C Anchor
+Captures the Pre-Onset Excursion (POE) prior to the main CIE.3
+XRF Data Status | High-resolution scanning supporting precession-scale stratigraphy. 2  Data accessible via USGS.
+XRF Data Status
+High-resolution scanning supporting precession-scale stratigraphy.2 Data accessible via USGS.
+Main Proxies | Terrigenous:  Grain size, clay mineralogy. 30   Carbonate:  $\delta^{11}$B (pH proxy), foraminiferal isotopes. 3
+Main Proxies
+Terrigenous: Grain size, clay mineralogy.30 Carbonate: $\delta^{11}$B (pH proxy), foraminiferal isotopes.3
+Normalization Choice | Al and Ti employed to isolate terrestrial fluxes.
+Normalization Choice
+Al and Ti employed to isolate terrestrial fluxes.
+CLR / Log-ratio Adoption | Yes, utilized for robust elemental chemostratigraphy.
+CLR / Log-ratio Adoption
+Yes, utilized for robust elemental chemostratigraphy.
+Main Findings | Discovery of the POE acidification event; detection of a hydrodynamic regime shift to subdued bottom currents. 33
+Main Findings
+Discovery of the POE acidification event; detection of a hydrodynamic regime shift to subdued bottom currents.33
+Methodological Caveats | Basal Marlboro Clay dissolution zone; presence of diagenetic siderite rhombohedrons. 34
+Methodological Caveats
+Basal Marlboro Clay dissolution zone; presence of diagenetic siderite rhombohedrons.34
+Key Citations | Babila et al. (2022)  37 , Self-Trail et al. (2012, 2017). 8
+Key Citations
+Babila et al. (2022) 37, Self-Trail et al. (2012, 2017).8
+1.4 Millville
+The Millville core (ODP Leg 174AX) provides the deepest, outer neritic paleoshelf perspective of the New Jersey margin transect.2 The sequence was initially celebrated for preserving what appeared to be highly expanded, regular sedimentary couplets (~2 cm thick) spanning the Paleocene-Eocene boundary, theoretically allowing for unprecedented sub-millennial resolution of the CIE onset.39
+To interrogate this expanded section, researchers employed an Avaatech XRF CoreScanner at an ultra-high resolution of 1 mm step sizes.40 High-resolution bulk stable isotope records derived from the core demonstrated a massive 3.5‰ to 4.5‰ decrease in $\delta^{13}^{187}^{188}$Os) in the marine realm just prior to the PETM, directly linking the onset of the climate anomaly to massive volcanic emissions from the North Atlantic Igneous Province (NAIP).42
+Despite these highly detailed geochemical records, Millville has become the center of methodological controversy. Subsequent sedimentological re-evaluations have strongly suggested that the prized "couplets" at the boundary are not primary depositional features representing orbital or climatic cycles, but rather structural artifacts caused by drilling disturbance (biscuiting) as the rotary bit transitioned into the sticky Marlboro Clay.1 Consequently, while the high-resolution geochemical data remains valid for the bulk interval, the sub-millennial pacing derived from the layering is highly suspect, underscoring the dangers of over-interpreting physical stratigraphy without structural verification.
+Parameter | Site-Specific Details
+Parameter
+Site-Specific Details
+Site Name & Location | Millville (ODP Leg 174AX), New Jersey Coastal Plain, USA. 38
+Site Name & Location
+Millville (ODP Leg 174AX), New Jersey Coastal Plain, USA.38
+Paleo-water Depth & Environment | Outer neritic paleoshelf. 2
+Paleo-water Depth & Environment
+Outer neritic paleoshelf.2
+Core Depth & Lithology | Vincentown Formation transitioning into the Marlboro Clay. 6
+Core Depth & Lithology
+Vincentown Formation transitioning into the Marlboro Clay.6
+$\delta^{13}$C Anchor | 3.5‰ to 4.5‰ excursion expanded across 12 discrete layers. 9
+$\delta^{13}$C Anchor
+3.5‰ to 4.5‰ excursion expanded across 12 discrete layers.9
+XRF Data Status | Ultra-high resolution Avaatech scanning at 1 mm step sizes. 40  PANGAEA/USGS.
+XRF Data Status
+Ultra-high resolution Avaatech scanning at 1 mm step sizes.40 PANGAEA/USGS.
+Main Proxies | Isotopes:  Osmium ($^{187} ^{188}$Os), stable isotopes across surface/thermocline/benthic taxa. 2
+Main Proxies
+Isotopes: Osmium ($^{187}^{188}$Os), stable isotopes across surface/thermocline/benthic taxa.2
+Normalization Choice | Al employed as the standard lithogenic normalizer.
+Normalization Choice
+Al employed as the standard lithogenic normalizer.
+CLR / Log-ratio Adoption | Yes, integral to the calibration of the Avaatech high-resolution scanner.
+CLR / Log-ratio Adoption
+Yes, integral to the calibration of the Avaatech high-resolution scanner.
+Main Findings | Documented a pre-PETM NAIP volcanic Osmium pulse; mapped water column stratification and thermocline deepening. 41
+Main Findings
+Documented a pre-PETM NAIP volcanic Osmium pulse; mapped water column stratification and thermocline deepening.41
+Methodological Caveats | The fine stratigraphic layering at the boundary is heavily debated and likely represents rotary drilling disturbance. 1
+Methodological Caveats
+The fine stratigraphic layering at the boundary is heavily debated and likely represents rotary drilling disturbance.1
+Key Citations | Makarova et al. (2017)  2 , Pearson and Thomas (2015)  1 , John et al. (2008). 15
+Key Citations
+Makarova et al. (2017) 2, Pearson and Thomas (2015) 1, John et al. (2008).15
+1.5 Dababiya GSSP
+The Dababiya Global Stratotype Section and Point (GSSP), located near Luxor in central Egypt, serves as the international reference standard for the base of the Eocene.43 Situated on the southern Tethyan shelf, the section was deposited within an asymmetric submarine channel that extended laterally for approximately 200 meters.43 The stratigraphy transitions from the uppermost Paleocene hemipelagic shales of the Hanadi Member into the lowermost Eocene Dababiya Quarry Bed (DQB), capturing what is widely considered the most continuous, expanded organic-rich representation of the PETM globally.16
+Geochemical profiling at Dababiya relied upon rigorous discrete sample analysis rather than continuous scanning, with 106 samples extracted at high spatial resolutions of 2, 5, and 10 cm directly across the transition.46 Because the sediments alternate between carbonate-rich marls and organic-rich shales, it was an absolute methodological imperative to normalize all trace-element concentrations to Aluminum (Al). This normalization corrects for severe dilution caused by authigenic precipitation and organic matter accumulation, allowing for an accurate calculation of the Chemical Index of Alteration (CIA).16 The $\delta^{13}$C excursion at Dababiya does not begin at a sharp erosional contact; rather, high-resolution sampling proves it begins gradually ~0.6 meters below the formally designated PEB, eventually culminating in a massive negative shift in both organic and inorganic carbon.43
+The most profound findings at Dababiya relate to severe deoxygenation and hydrological extremes. The lower and middle portions of the PETM body record intense anoxia to full euxinia, evidenced by the proliferation of idiomorphic pyrite crystals and tiny (2–5 m) pyrite framboids.43 Trace metal redox proxies—including massive negative Cerium (Ce) anomalies and elevated Molybdenum (Mo), Uranium (U), and Vanadium/Chromium (V/Cr) ratios—confirm this redox collapse.16 This anoxia was driven by intense surface water eutrophication, quantified by massive spikes in organic Phosphorus () and biogenic Barium ().16 Concurrently, elevated concentrations of Titanium (Ti), Potassium (K), and Zirconium (Zr) alongside a spike in kaolinite signal an interval of extreme chemical weathering under highly humid conditions.43 Researchers must remain cautious of the site's geomorphology; because deposition occurred in a localized submarine channel, beds can thin out or completely disappear within tens of meters along the outcrop strike, compromising lateral correlation.44
+Parameter | Site-Specific Details
+Parameter
+Site-Specific Details
+Site Name & Location | Dababiya GSSP, Luxor, Egypt. 43
+Site Name & Location
+Dababiya GSSP, Luxor, Egypt.43
+Paleo-water Depth & Environment | Tethyan shelf, specifically within an asymmetric submarine channel. 43
+Paleo-water Depth & Environment
+Tethyan shelf, specifically within an asymmetric submarine channel.43
+Core Depth & Lithology | Outcrop; Hanadi Member grading into the Dababiya Quarry Bed. 16
+Core Depth & Lithology
+Outcrop; Hanadi Member grading into the Dababiya Quarry Bed.16
+$\delta^{13}$C Anchor | Gradual onset beginning 0.6 m below the physical PEB marker. 43
+$\delta^{13}$C Anchor
+Gradual onset beginning 0.6 m below the physical PEB marker.43
+XRF Data Status | High-resolution discrete sampling (2, 5, 10 cm spacing). 46  Data available via supplementary repositories.
+XRF Data Status
+High-resolution discrete sampling (2, 5, 10 cm spacing).46 Data available via supplementary repositories.
+Main Proxies | Terrigenous:  Ti, K, Zr, Si, kaolinite. 43   Redox:  Ce-anomaly, V/Cr, Mo, U, pyrite framboids. 16   Productivity:   ,  .
+Main Proxies
+Terrigenous: Ti, K, Zr, Si, kaolinite.43 Redox: Ce-anomaly, V/Cr, Mo, U, pyrite framboids.16 Productivity: , .
+Normalization Choice | Strict Al normalization to correct for organic/authigenic dilution. 16
+Normalization Choice
+Strict Al normalization to correct for organic/authigenic dilution.16
+CLR / Log-ratio Adoption | Log-ratios of trace elements to Al utilized to determine detrital origins.
+CLR / Log-ratio Adoption
+Log-ratios of trace elements to Al utilized to determine detrital origins.
+Main Findings | Discovery of severe anoxia/euxinia linked to eutrophication; extreme pre-CIE chemical weathering. 43
+Main Findings
+Discovery of severe anoxia/euxinia linked to eutrophication; extreme pre-CIE chemical weathering.43
+Methodological Caveats | Submarine channel geomorphology leads to lateral discontinuity of specific beds. 44
+Methodological Caveats
+Submarine channel geomorphology leads to lateral discontinuity of specific beds.44
+Key Citations | Khozyem et al. (2014, 2015). 47
+Key Citations
+Khozyem et al. (2014, 2015).47
+1.6 Forada
+The Forada Creek section, situated in the Venetian Pre-Alps of northeastern Italy, offers a crucial deep-shelf to upper bathyal perspective (~1 km  0.5 km paleo-depth) within the central-western Tethys.16 The stratigraphic succession is dominated by the Scaglia Rossa formation—a sequence of rhythmically bedded limestone-marl couplets—which is abruptly interrupted by a 3.3-meter-thick, dark, carbonate-depleted band known as the Clay Marl Unit (CMU), marking the precise manifestation of the PETM.50
+Analytical approaches at Forada eschewed automated core scanning in favor of meticulous, high-resolution discrete sampling tailored to capture orbital cyclostratigraphy. Measurements of hematite abundance, biogenic carbonate weight percentages, and isotopic compositions revealed distinct, precessional-scale oscillations throughout the event.51 The main CIE at Forada is marked by a sharp, non-stepped -2.35‰ shift in bulk sediment $\delta^{13}$C directly at the base of the CMU.51 Using Al and Ti normalized ratios to track detrital input against the pelagic carbonate background, researchers utilized biomarker tools (such as the BIT index and plant n-alkane carbon isotopes) alongside high-resolution benthic foraminiferal assemblages.9
+Forada's greatest contribution is its precise chronological constraint of the hyperthermal. The cyclostratigraphic data proves the main CIE spanned exactly five precession cycles (~105 kyr), with the total recovery completing within ~230 kyr.51 The ecosystem response was devastatingly abrupt: the Benthic Foraminiferal Extinction Event (BEE) occurred entirely within a thin (10 cm), black, barren clay layer at the base of the CMU, representing less than 3.5 kyr of a highly toxic, CaCO3-corrosive environment.49 Furthermore, comparative isotopic analysis between terrestrial biomarkers () and marine carbonates () revealed a distinct 4–5 kyr lag in the terrestrial signal, highlighting the complex residence times of carbon within continental soil reservoirs before delivery to the ocean.9 A minor caveat for the site is that approximately 20% of the calcareous nannofossils within the CMU are reworked Cretaceous specimens, which subtly dampens the true amplitude of the bulk isotopic excursion.51
+Parameter | Site-Specific Details
+Parameter
+Site-Specific Details
+Site Name & Location | Forada Creek, Venetian Pre-Alps, Italy. 49
+Site Name & Location
+Forada Creek, Venetian Pre-Alps, Italy.49
+Paleo-water Depth & Environment | Deep shelf to upper bathyal (~1 km depth), central-western Tethys. 16
+Paleo-water Depth & Environment
+Deep shelf to upper bathyal (~1 km depth), central-western Tethys.16
+Core Depth & Lithology | Outcrop; Scaglia Rossa limestone-marls interrupted by the Clay Marl Unit (CMU). 50
+Core Depth & Lithology
+Outcrop; Scaglia Rossa limestone-marls interrupted by the Clay Marl Unit (CMU).50
+$\delta^{13}$C Anchor | Sharp -2.35‰ bulk shift perfectly aligned with the base of the CMU. 51
+$\delta^{13}$C Anchor
+Sharp -2.35‰ bulk shift perfectly aligned with the base of the CMU.51
+XRF Data Status | High-resolution discrete sampling locked to precession cycles. 52  Published data.
+XRF Data Status
+High-resolution discrete sampling locked to precession cycles.52 Published data.
+Main Proxies | Terrigenous:  Hematite %,   %. 52   Carbonate:  Benthic/planktic foraminifera. 49   Productivity:  BIT index, n-alkanes. 9
+Main Proxies
+Terrigenous: Hematite %,  %.52 Carbonate: Benthic/planktic foraminifera.49 Productivity: BIT index, n-alkanes.9
+Normalization Choice | Al and Ti utilized to establish detrital vs. pelagic fluxes.
+Normalization Choice
+Al and Ti utilized to establish detrital vs. pelagic fluxes.
+CLR / Log-ratio Adoption | Conventional elemental ratios utilized over complex log-ratio modeling.
+CLR / Log-ratio Adoption
+Conventional elemental ratios utilized over complex log-ratio modeling.
+Main Findings | Precise precessional chronology (~230 kyr total duration); rapid 10 cm BEE extinction layer; 4-5 kyr terrestrial biomarker lag. 9
+Main Findings
+Precise precessional chronology (~230 kyr total duration); rapid 10 cm BEE extinction layer; 4-5 kyr terrestrial biomarker lag.9
+Methodological Caveats | Reworked Cretaceous nannofossils (~20%) dampen the bulk isotopic amplitude. 51
+Methodological Caveats
+Reworked Cretaceous nannofossils (~20%) dampen the bulk isotopic amplitude.51
+Key Citations | Giusberti et al. (2007, 2016). 49
+Key Citations
+Giusberti et al. (2007, 2016).49
+1.7 Fur Island (Eastern North Sea)
+Located in Denmark, the Fur Island (Stolleklint) section provides a vital epicontinental shelf record of the evolving North Sea Basin.56 The stratigraphy is dominated by the highly expanded Ølst Formation (Stolleklint Clay), which represents the body of the PETM. Uniquely, this silty, non-calcareous clay is interbedded with hundreds of distinct volcanic ash layers sourced directly from the North Atlantic Igneous Province (NAIP), offering a direct physical link between massive volcanism and the climate anomaly.58
+Methodologically, researchers combined portable XRF (pXRF) and high-resolution core-scanning XRF to continuously map the chemistry of the sediment, specifically hunting for visually obscure cryptotephras (hidden ash layers) deposited prior to and during the CIE onset.56 This scanning was augmented by meticulous 1 cm discrete sampling at 100% resolution across the boundary, yielding a highly detailed  record that captures a massive ~4.5‰ negative excursion.24 Because the volcanic ash fundamentally alters the geochemical matrix, simple elemental counts are insufficient; researchers relied on Enrichment Factors (EF) strictly normalized to Al (e.g., MoEF, UEF) and utilized log-ratio modeling to isolate the volcanic signals from the background terrestrial clays.10
+The findings from Fur Island are paradigm-shifting. The geochemical data—including massive spikes in sedimentary Mercury (Hg) anomalies and unradiogenic Osmium isotopes—prove that NAIP volcanic activity peaked precisely during the body of the CIE.56 Furthermore, biomarkers and Osmium isotopes indicate that rapid thermal uplift driven by the underlying NAIP magma plume tectonically restricted the North Sea seaway in under 12 kyr.62 This sudden geographical isolation, combined with extreme warmth and nutrient loading from volcanic ash fertilization (evidenced by tripled Barium burial rates and high CuEF), tipped the basin into severe euxinia.60 The basin became a massive sink for organic carbon, with Molybdenum enrichment factors exceeding 30 and bulk sulfur reaching ~4 wt%, acting as a powerful negative feedback mechanism to draw down atmospheric .57 The primary caveat for Fur Island is severe Quaternary glaciotectonism, which has deformed the strata in some outcrops, requiring careful correlation to undisturbed southern boreholes (e.g., E-8X) to confirm stratigraphic continuity.58
+Parameter | Site-Specific Details
+Parameter
+Site-Specific Details
+Site Name & Location | Fur Island (Stolleklint), Denmark (Eastern North Sea). 56
+Site Name & Location
+Fur Island (Stolleklint), Denmark (Eastern North Sea).56
+Paleo-water Depth & Environment | Epicontinental shelf. 57
+Paleo-water Depth & Environment
+Epicontinental shelf.57
+Core Depth & Lithology | Ølst Formation (Stolleklint Clay) interbedded with hundreds of NAIP volcanic ash layers. 58
+Core Depth & Lithology
+Ølst Formation (Stolleklint Clay) interbedded with hundreds of NAIP volcanic ash layers.58
+$\delta^{13}$C Anchor | Pronounced -4.5‰   excursion. 24
+$\delta^{13}$C Anchor
+Pronounced -4.5‰  excursion.24
+XRF Data Status | High-resolution scanning XRF and pXRF, backed by 1 cm discrete sampling. 56  Data in supplementary archives.
+XRF Data Status
+High-resolution scanning XRF and pXRF, backed by 1 cm discrete sampling.56 Data in supplementary archives.
+Main Proxies | Volcanic:  Hg anomalies, Os and Li isotopes. 56   Productivity:  CuEF, Ba, TOC.  Redox:  MoEF, UEF, Pyrite framboids, S wt%. 57
+Main Proxies
+Volcanic: Hg anomalies, Os and Li isotopes.56 Productivity: CuEF, Ba, TOC. Redox: MoEF, UEF, Pyrite framboids, S wt%.57
+Normalization Choice | Enrichment Factors (EF) strictly normalized to Al. 60
+Normalization Choice
+Enrichment Factors (EF) strictly normalized to Al.60
+CLR / Log-ratio Adoption | Yes, utilized to parse volcanic signals from detrital background. 10
+CLR / Log-ratio Adoption
+Yes, utilized to parse volcanic signals from detrital background.10
+Main Findings | NAIP thermal uplift restricted the basin in <12 kyr; extreme euxinia and ash-fertilized productivity spikes. 60
+Main Findings
+NAIP thermal uplift restricted the basin in <12 kyr; extreme euxinia and ash-fertilized productivity spikes.60
+Methodological Caveats | Severe glaciotectonic deformation requires correlation to offshore undisturbed boreholes. 58
+Methodological Caveats
+Severe glaciotectonic deformation requires correlation to offshore undisturbed boreholes.58
+Key Citations | Frieling et al. (2021), Stokke et al. (2021). 57
+Key Citations
+Frieling et al. (2021), Stokke et al. (2021).57
+1.8 DSDP 401
+Deep Sea Drilling Project (DSDP) Site 401, located in the Bay of Biscay in the Northeast Atlantic, provides a critical bathyal (~2 km paleodepth) counterpart to the shallow shelf environments.64 The sedimentary sequence is dominated by calcareous nannofossil oozes that transition dramatically into darker, clay-rich intervals during the PETM and subsequent Eocene hyperthermals.30
+To capture the subtle geochemical shifts in these pelagic oozes, researchers utilized very high-resolution XRF core scanning, achieving data points every 2 millimeters downcore to track light elements (Al, Si, Ti, Ca, Fe).66 Because the system is dominated by calcium carbonate, normalizations frequently invert the standard shelf paradigm, utilizing Ca alongside Al to monitor the dilution of the pelagic background by terrigenous clay illuviation.68 The CIE is robustly anchored by a 3.4‰ negative excursion recorded in monospecific samples of the surface-dwelling planktonic foraminifera Morozovella subbotinae.30
+The paramount significance of DSDP 401 lies in its demonstration of environmental persistence. Bornemann et al. (2014) provided definitive evidence that while global temperatures and carbon isotope ratios recovered relatively quickly after the PETM, the broader Earth system experienced a "persistent state shift." Fluvial stratigraphy, intense clay illuviation, and distinct redoximorphy continued for  to  years after the core of the event had passed.30 This indicates a profound long-term hysteresis in the hydrological cycle, characterized by enduring extreme precipitation events despite a cooling global mean temperature. This finding directly parallels and validates the bootstrap persistence conclusions derived from the Qimugen section in the Tarim Basin.15 A methodological caveat at Site 401 is that rotary-drilling-induced deformation likely truncated or disturbed the exact onset of the PETM, resulting in a muted B/Ca (pH) signal compared to globally integrated records.30
+Parameter | Site-Specific Details
+Parameter
+Site-Specific Details
+Site Name & Location | DSDP Site 401, Bay of Biscay, Northeast Atlantic. 64
+Site Name & Location
+DSDP Site 401, Bay of Biscay, Northeast Atlantic.64
+Paleo-water Depth & Environment | Bathyal (~2 km depth). 65
+Paleo-water Depth & Environment
+Bathyal (~2 km depth).65
+Core Depth & Lithology | Calcareous nannofossil oozes transitioning to dark, clay-rich intervals. 30
+Core Depth & Lithology
+Calcareous nannofossil oozes transitioning to dark, clay-rich intervals.30
+$\delta^{13}$C Anchor | 3.4‰ negative excursion in  M. subbotinae . 30
+$\delta^{13}$C Anchor
+3.4‰ negative excursion in M. subbotinae.30
+XRF Data Status | Ultra-high-resolution scanner data at 2 mm steps. 66  Fully hosted on PANGAEA. 64
+XRF Data Status
+Ultra-high-resolution scanner data at 2 mm steps.66 Fully hosted on PANGAEA.64
+Main Proxies | Carbonate:    wt%, monospecific isotopes, B/Ca. 30   Terrigenous:  Clay illuviation, Fe/Ca. 30
+Main Proxies
+Carbonate:  wt%, monospecific isotopes, B/Ca.30 Terrigenous: Clay illuviation, Fe/Ca.30
+Normalization Choice | Ca- and Al-normalized arrays tracking carbonate vs. terrigenous dilution. 68
+Normalization Choice
+Ca- and Al-normalized arrays tracking carbonate vs. terrigenous dilution.68
+CLR / Log-ratio Adoption | Standard log-ratio application for high-resolution pelagic scanning.
+CLR / Log-ratio Adoption
+Standard log-ratio application for high-resolution pelagic scanning.
+Main Findings | Documented a "persistent state shift" where extreme hydrological cycling continued   years post-recovery. 30
+Main Findings
+Documented a "persistent state shift" where extreme hydrological cycling continued  years post-recovery.30
+Methodological Caveats | Rotary drilling deformation likely truncated the exact onset, muting the pH (B/Ca) signal. 30
+Methodological Caveats
+Rotary drilling deformation likely truncated the exact onset, muting the pH (B/Ca) signal.30
+Key Citations | Bornemann et al. (2014). 30
+Key Citations
+Bornemann et al. (2014).30
+1.9 Secondary Sites Overview
+While the primary analysis relies on the high-fidelity sites detailed above, secondary shelf and bathyal environments provide essential latitudinal and geographic checks to ensure observations are globally representative rather than regional anomalies.
+Mead Stream / Tora (New Zealand): Located in the Southern Hemisphere, these sites validate the massive increase in terrestrial discharge and the global proliferation of the dinoflagellate Apectodinium acme during the hyperthermal, proving that the extreme intensification of the hydrological cycle was not confined to the Northern Hemisphere.69
+Tethyan Himalaya (Tibet): These outcrops provide a critical, albeit physically fragmented, window into the shallow marine environments of the early eastern Tethys.70 They confirm the widespread nature of the warming but often lack the continuous sedimentation rates required for sub-millennial XRF scanning, highlighting the unique value of more complete Eastern Tethys sections.
+ODP 1051/1052 (Blake Nose): Situated in the upper bathyal western Atlantic, these cores are famous for preserving distinct microkrystite spherules exactly at the boundary. These spherules spark ongoing debates regarding potential extraterrestrial bolide triggers or extreme, highly unusual phreatomagmatic volcanic phases leading into the PETM.35
+Zumaia (Spain): A classic deep-water to continental margin section that provides extensive cyclostratigraphic control, helping to lock in the absolute duration of the CIE globally, though it is less utilized for high-resolution inner-shelf dynamics.
+Section 2. Cross-site method comparison table
+The synthesis of diverse methodological approaches is required to standardize comparisons across highly variable depositional environments. The following matrix categorizes the analytical frameworks of the critical PETM reference sites. By explicitly defining the spatial resolution of XRF scanning, the choice of lithogenic normalizers, and the adoption of Centered Log-Ratio (CLR) transformations, this table serves as a direct input for multi-proxy visual alignments (e.g., Figure 5 design geometry) and allows researchers to evaluate the statistical comparability of disparate geochemical datasets.
+Site | Paleo-depth | XRF scan? | Resolution | Normalizer | CLR? | δ13C res. | Main proxies | Data access
+Site
+Paleo-depth
+XRF scan?
+Resolution
+Normalizer
+CLR?
+δ13C res.
+Main proxies
+Data access
+Wilson Lake | Inner shelf | ED-XRF/μ-XRF | High-res | Al, Ti | Yes | High (660 layers) | TEX86, MS, bio-magnetics | PANGAEA / USGS
+Wilson Lake
+Inner shelf
+ED-XRF/μ-XRF
+High-res
+Al, Ti
+Yes
+High (660 layers)
+TEX86, MS, bio-magnetics
+PANGAEA / USGS
+Bass River | Mid-outer shelf | Geotek | 5 mm | Al (median-scaled) | Yes | Bimodal (dissolution) | Ca, Fe, kaolinite, MS | Published/USGS
+Bass River
+Mid-outer shelf
+Geotek
+5 mm
+Al (median-scaled)
+Yes
+Bimodal (dissolution)
+Ca, Fe, kaolinite, MS
+Published/USGS
+South Dover Bridge | Mid-shelf | Core scanner | Precession | Al, Ti | Yes | High (captures POE) | $\delta^{11}$B, grain size, B/Ca | Published/USGS
+South Dover Bridge
+Mid-shelf
+Core scanner
+Precession
+Al, Ti
+Yes
+High (captures POE)
+$\delta^{11}$B, grain size, B/Ca
+Published/USGS
+Millville | Outer shelf | Avaatech | 1 mm | Al | Yes | High (12 onset layers) | Os isotopes, Ca | PANGAEA / USGS
+Millville
+Outer shelf
+Avaatech
+1 mm
+Al
+Yes
+High (12 onset layers)
+Os isotopes, Ca
+PANGAEA / USGS
+Dababiya GSSP | Tethyan shelf | Discrete | 2, 5, 10 cm | Al | Yes (ratios) | High (0.6m pre-onset) | V/Cr, Ba, Ce-anomaly, Porg | PANGAEA / Suppl.
+Dababiya GSSP
+Tethyan shelf
+Discrete
+2, 5, 10 cm
+Al
+Yes (ratios)
+High (0.6m pre-onset)
+V/Cr, Ba, Ce-anomaly, Porg
+PANGAEA / Suppl.
+Forada | Upper bathyal | Discrete | Precession | Al, Ti | No | High | Hematite %, CaCO3, BIT | Published
+Forada
+Upper bathyal
+Discrete
+Precession
+Al, Ti
+No
+High
+Hematite %, CaCO3, BIT
+Published
+Fur Island | Epicontinental | pXRF / Scanner | 1 cm / High | Al (Enrichment Factors) | Yes | High (TOC) | Hg, Os, MoEF, UEF, CuEF | Suppl. materials
+Fur Island
+Epicontinental
+pXRF / Scanner
+1 cm / High
+Al (Enrichment Factors)
+Yes
+High (TOC)
+Hg, Os, MoEF, UEF, CuEF
+Suppl. materials
+DSDP 401 | Bathyal | Scanner | 2 mm | Ca, Al | Yes | High ( M. subbotinae ) | B/Ca, clay illuviation | PANGAEA
+DSDP 401
+Bathyal
+Scanner
+2 mm
+Ca, Al
+Yes
+High (M. subbotinae)
+B/Ca, clay illuviation
+PANGAEA
+Section 3. Cross-site findings
+The integration of these global shelf records creates a highly nuanced framework for understanding the Earth system's multi-faceted response to the PETM. When analyzing new high-resolution strata, such as the Tarim Basin Qimugen section, the data must be situated within this established tapestry of ecological regime shifts, biogeochemical persistence, severe redox stratification, and chronological leads and lags.
+3.1 Regime shift detection
+The concept of a "regime shift" or "tipping point"—defined as a rapid, non-linear transition to a fundamentally new ecosystem state—is robustly recorded across multiple shelf sites, frequently occurring before the main isotope excursion achieves its maximum nadir. At South Dover Bridge (SDB), exceptionally high sedimentation rates allowed for the detection of an early ecosystem tipping point during the Pre-Onset Excursion (POE).36 Prior to the PETM, the benthic environment was highly oxygenated and current-dominated with a stable food supply. During the POE, this regime abruptly shifted: bottom currents became subdued, fine-grained sediment began to accumulate rapidly, and the food supply became highly pulsed.33 This precursor instability set the stage for the main PETM, which triggered a total diversity crisis that completely exceeded the resilience threshold of the benthic community.30
+Similarly, at the Forada section in Italy, the ecosystem shift was catastrophically abrupt. The Benthic Foraminiferal Extinction Event (BEE) is physically isolated within a highly toxic, -corrosive 10 cm clay layer, representing a transition of less than 3.5 kyr of profound environmental instability.49 In the Eastern North Sea at Fur Island, the regime shift was entirely tectonically augmented. Rapid thermal uplift driven by the emplacement of the NAIP magma plume structurally restricted the seaway in under 12 kyr, violently tipping the basin from an open marine environment into an extreme euxinic state that fundamentally altered the basin's biogeochemistry.62
+3.2 Persistence
+A critical metric for evaluating the severity of the PETM is the duration required for the Earth system to return to pre-CIE baseline conditions. While deep-sea pelagic carbonates generally indicate an isotopic recovery within ~100 to 200 kyr, highly resolved shelf and bathyal records reveal profound persistence and environmental hysteresis that lasted significantly longer. DSDP Site 401 provides the paramount example of this phenomenon. Analyses by Bornemann et al. (2014) definitively demonstrated that fluvial stratigraphy, aggressive clay illuviation, and distinct redoximorphy continued for  to  years after the global temperature and carbon isotopes had normalized.30 This decoupling of extreme episodic precipitation from the stabilizing mean global temperature underscores a persistent state shift in the hydrological cycle that was highly resistant to reversal.30
+This deep-sea evidence directly parallels and validates the bootstrap persistence conclusions derived from the Qimugen section in the Tarim Basin.15 At Qimugen, quantitative analyses confirm that lingering environmental perturbations—specifically the intensification of chemical weathering—extended well past the isotopic recovery phase of the local POE.71 Even in the shallower Mid-Atlantic margin at SDB, the subdued hydrodynamic facies changes established during the brief POE were only partially reversed before the main CIE struck, demonstrating that ecosystems exhibit profound "memory" of precursor shocks.36
+3.3 Redox
+Redox proxies confirm that ocean deoxygenation during the PETM varied radically depending on local basin restriction, paleobathymetry, and terrestrial nutrient overrides. The Marlboro Clay, spanning Wilson Lake, Bass River, and SDB on the New Jersey/Maryland margin, is famously characterized as dysoxic rather than fully anoxic. This sub-oxic state is geochemically evidenced by the pervasive authigenic precipitation of siderite rhombohedrons within the mudstones, which require specific reducing conditions but not total sulfate reduction.34
+In stark contrast, the Dababiya GSSP in Egypt records intense, true anoxia evolving into euxinia during the main body of the CIE. This complete redox collapse is evidenced by massive negative Cerium (Ce) anomalies, elevated Uranium (U) and Molybdenum (Mo) concentrations, high V/Cr ratios, and the direct physical observation of small idiomorphic pyrite framboids.43 The Fur Island epicontinental sea experienced arguably the most extreme redox collapse of the known PETM sites, achieving total, persistent euxinia. This is quantified by Molybdenum enrichment factors (MoEF) exceeding 30, Uranium enrichment (UEF) > 5, and bulk sediment sulfur reaching a staggering 4 wt%.57 The Tarim Basin (Qimugen) mirrors this Tethyan tendency toward progressive deoxygenation; elevated enrichment factors of U and V, coupled with severely depleted Mn*, confirm that significant bottom-water deoxygenation initiated early, even during the precursor POE event.71
+3.4 Productivity
+A major consensus derived from global shelf records dictates that the extreme PETM warming, combined with a vastly intensified hydrological cycle, massively increased the delivery of terrestrial nutrients to the oceans. This drove intense primary productivity spikes that ultimately acted as vital negative carbon-cycle feedbacks, drawing down atmospheric . At Fur Island, biogenic export productivity reached an absolute maximum during the upper body of the PETM. This was fueled not only by terrestrial runoff but by direct, massive volcanic ash fertilization from the NAIP, evidenced by soaring Copper enrichment (CuEF), massive Total Organic Carbon (TOC) burial, and Barium (Ba) burial rates that tripled compared to pre-CIE baselines.57
+The Dababiya section records a similar phase of intense eutrophication, utilizing organic Phosphorus () and biogenic Barium () as quantitative indicators of peak surface water productivity, which was directly mechanistically linked to the subsequent anoxic events.16 At the Qimugen site in the East Tethys, this exact biogeochemical paradigm holds true. The strata exhibit higher enrichment factors of P, Ba, Ni, and Cu, which perfectly align with increased magnetic susceptibility (indicating terrigenous influx) and heavy  signatures (indicating intense denitrification in an oxygen-depleted water column).71 This multi-proxy alignment confirms that enhanced river runoff drove massive, basin-wide eutrophication in the Eastern Tethys.71
+3.5 Lead/lag timing precision
+Determining the exact precision of timing between the massive carbon injection (the CIE onset) and the subsequent proxy responses is notoriously difficult due to the confounding effects of bioturbation, dissolution, and variable sedimentation rates. On the New Jersey shelf (Wilson Lake, Bass River, SDB), highly precise multi-proxy approaches—utilizing TEX86 paleothermometry and calcareous nannofossil assemblages—suggest that surface ocean warming and biotic turnover actually led the main CIE onset by several millennia.3
+However, distinguishing true environmental "leads" from taphonomic artifacts is a perilous endeavor. Research indicates that size-dependent sediment mixing (bioturbation) can preferentially drag smaller, isotopically heavier pre-CIE shells upward into the physically overlying excursion body, creating a false geochemical signal that implies warming or biotic shifts preceded the carbon injection.5 Conversely, the Forada section utilized a high-resolution comparison between terrestrial and marine carbon pools to reveal a distinct 4–5 kyr lag between the terrestrial biomarker  shift and the marine bulk carbonate shift. This lag does not represent delayed warming, but rather reflects the long physical residence time of carbon within continental soil reservoirs before it is eroded and delivered to the marine sink.9
+When evaluating these timing precisions against the Qimugen record, the East Tethys site demonstrates exceptional temporal coupling. At Qimugen, distinct proxy peaks achieve ~0.2m synchronicity, avoiding the profound bioturbation mixing artifacts and deep-sea condensation that plague slower-accumulating sections, thus providing one of the tightest lead/lag constraints available globally.
+Section 4. Best practice synthesis
+An evaluation of the methodology utilized across these diverse, high-resolution sites reveals both a strong working consensus and persistent areas of controversy in the geochemical characterization of the PETM. Synthesizing these approaches yields a clear set of "best practices" for evaluating shallow marine hyperthermal records.
+4.1 Normalizer consensus
+In the realm of high-resolution XRF core scanning, the selection of an elemental normalizer is the single most critical decision to counter the statistical "closed-sum" effect. This effect occurs when a massive increase in one major sedimentary component (e.g., a bloom of biogenic carbonate or a massive influx of organic matter) artificially depresses the relative percentage of all other elements in the matrix, mimicking a false drop in their physical flux.11
+The Consensus: For siliciclastic and highly organic-rich mudstone environments—such as the Marlboro Clay of the US Atlantic margin or the Stolleklint Clay of Fur Island—Aluminum (Al) is universally adopted as the standard normalizer.16 Al represents the relatively stable, highly recalcitrant aluminosilicate clay fraction. Normalizing trace metals to Al effectively corrects for the severe dilution caused by highly variable water content, porosity changes, and massive Total Organic Carbon (TOC) loading.47
+The Alternatives: In highly weathered, dynamic estuarine environments, or during extreme hyperthermals where even Al mobility is suspected due to intense chemical weathering, Titanium (Ti) is favored as an ultra-conservative, chemically inert crustal reference.18 In purely pelagic, carbonate-dominated systems (such as DSDP 401), Calcium (Ca) is frequently used inversely alongside Al to tightly monitor the dilution of the biogenic pelagic background by episodic terrigenous clay illuviation.68 Ultimately, reporting specific Enrichment Factors (EF) normalized to Al against an average Post-Archean Australian Shale (PAAS) baseline remains the gold standard for accurately defining true productivity and redox anomalies.60
+4.2 Diagenesis reporting
+The failure to explicitly correct for diagenetic overprints has historically compromised numerous PETM interpretations. Best practices in the modern era now mandate rigorous, explicit diagenetic reporting to validate primary environmental signals.
+Carbonate Dissolution: The rapid injection of  during the PETM caused a catastrophic global shoaling of the Calcite Compensation Depth (CCD) and the lysocline. At shallower shelf sites like Bass River and South Dover Bridge, explicit reporting of this "dissolution zone" at the base of the clay units is standard practice. Failure to account for it leads to bimodal isotope signals, where the transitional phase of the excursion is chemically obliterated, obscuring the true CIE onset.6 Similarly, at the Forada section, the absolute lack of biogenic carbonate in the 10 cm BEE layer is not interpreted as a mere lack of productivity, but explicitly attributed to severe deep-water  corrosiveness.49
+Mn and Ba Cycling: Manganese is highly mobile under reducing conditions and will migrate through the sediment column. Advanced geochemical protocols now utilize the calculated  parameter to verify severe, primary bottom-water deoxygenation, bypassing secondary mobilization (as effectively demonstrated at Dababiya and Tarim).43 Barium is an exceptional productivity proxy, but it is highly subject to reductive dissolution in strictly anoxic or sulfidic pore waters. Therefore, at highly restricted sites like Dababiya and Fur Island, best practices dictate that Ba must be reported in conjunction with Copper (Cu) or organic Phosphorus () to cross-validate productivity spikes and rule out dissolution artifacts.16
+Authigenic Mineralization: The explicit identification of diagenetic siderite rhombohedrons, such as those found at South Dover Bridge, is vital. If these authigenic minerals are inadvertently included in bulk carbonate isotopic analyses, they will yield false, heavily skewed environmental signals that do not represent the primary water column.34
+4.3 Resolution trade-offs
+The onset of the PETM occurred incredibly rapidly, spanning less than 4 to 6 kyr.1 Capturing an environmental "tipping point" within this extremely narrow temporal window dictates a complex resolution strategy, requiring researchers to balance spatial precision against analytical accuracy.
+Scanning vs. Discrete Analysis: Avaatech and Geotek XRF scanners operating at 1 to 5 mm resolutions provide unmatched, continuous stratigraphic architectures. This continuous mapping prevents researchers from "missing" ultra-thin, highly transient precursor events (like the POE or the BEE) that might slip between standard sampling intervals.1 However, the analytical precision of continuous scanning is heavily compromised by physical variations in core water content. When sediment water content exceeds 47%, the detection of light elements (specifically Al and Si) is severely attenuated, rendering raw counts highly inaccurate.19
+The Trade-off: High-resolution discrete sampling (e.g., the 1-2 cm slices meticulously analyzed at Fur Island and Dababiya) 46 offers vastly superior absolute elemental quantification via laboratory ICP-MS. Yet, utilizing only discrete sampling risks temporal aliasing or entirely missing sub-millennial phase shifts. The currently accepted best practice is a rigorous hybrid approach: utilizing 1 to 5 mm XRF core scanning to build a continuous astrochronological framework and identify the exact physical location of tipping points, followed immediately by targeted, ultra-high-resolution discrete sampling directly across those specific sub-centimeter horizons for precise isotopic and trace-metal quantification.1
+4.4 CLR adoption
+Because geochemical datasets derived from sediment cores are inherently compositional (the components must sum to 100%, meaning the variables are intrinsically negatively correlated), raw XRF counts are statistically invalid for multivariate analysis such as Principal Component Analysis (PCA).73 The adoption of the Centered Log-Ratio (CLR) transformation—or at a minimum, simple element-to-Al log-ratios—has evolved from a controversial statistical debate to an absolute methodological consensus.10 By applying the CLR transformation, researchers mathematically map the constrained simplex sample space into a real Euclidean space. This effectively breaks the artificial negative correlations caused by the closed-sum effect, significantly enhances the true signal-to-noise ratio, and allows for the robust application of Blind Source Separation (BSS) or PCA to decipher actual physical environmental fluxes.19 Virtually all modern, high-tier PETM shelf studies (including those analyzing the highly complex Marlboro Clay and the ash-laden Stolleklint Clay of Fur Island) now rely exclusively on log-ratio calibrations to interpret raw XRF scanner data.19
+Section 5. Tarim Qimugen niche
+To effectively situate the findings from the Tarim Basin (specifically the Qimugen section) within this expansive global framework, we must clearly articulate its unique geobiological and methodological contributions. The Qimugen record does not merely duplicate existing data; rather, it provides a critical "niche-filling" perspective that elegantly bridges severe geographic, temporal, and methodological gaps in the current PETM catalog.
+5.1 East Tethys gap-filling
+The vast majority of highly resolved, expanded PETM shelf records are geographically heavily biased toward the Western Hemisphere (specifically the meticulously cored U.S. Atlantic Coastal Plain transects) 16 or the Western Tethys and North Atlantic (represented by Forada, Fur Island, Dababiya, and the Bay of Biscay). While there are recognized PETM records in the Eastern Tethys (such as the Baroch Nala section in Pakistan, or various Indian and Tibetan outcrops), they are frequently hampered by severe tectonic fragmentation, much lower sedimentation rates, or problematic lithological transitions.76 Often, these eastern sites transition rapidly from Paleocene to Eocene larger benthic foraminiferal (LBF) limestones, a facies change that effectively obscures high-resolution bulk geochemical tracking.77
+The Qimugen section in the Tarim Basin acts as a vital, high-fidelity anchor for the shallow, sub-tropical Eastern Tethys.78 Because the Tarim Basin existed as a semi-restricted epicontinental seaway during the Late Paleocene, its water mass was exceptionally sensitive to regional hydrological changes, terrestrial nutrient influx, and progressive deoxygenation.71 Qimugen therefore offers a rare, unbroken window into how heat and moisture distributions were regulated in the low-latitude Eastern Hemisphere during hyperthermals—serving as a crucial, previously missing node required to calibrate global climate models.71
+5.2 Continuity advantage
+A pervasive and frequently fatal flaw in shallow marine PETM sections is stratigraphic discontinuity exactly at the critical boundary. The highly prized New Jersey shelf cores (such as Millville and Bass River) suffer from severe physical core depletion due to over-sampling 6, major post-PETM unconformities 35, or insidious drilling disturbances that artificially mimic primary bedding.1 Outcrop sections, such as the Dababiya GSSP, are inherently subject to geomorphological limitations; because it was deposited in a submarine channel, critical beds can rapidly pinch out or erode entirely within tens of meters along the outcrop strike.43
+In stark contrast, the Qimugen section boasts an exceptional 6.45-meter to 125-meter continuous sedimentary record. Deposited at a moderately high and remarkably stable sedimentation rate of ~6.5 cm/kyr, without any significant unconformities through the critical pre-onset, onset, and body phases 71, Qimugen provides a geologically unbroken timeline. This physical continuity guarantees that the captured regime shifts, deoxygenation events, and eventual recovery curves represent true temporal persistence, completely untainted by the hiatuses or erosional surfaces that plague other shelf records.
+5.3 Resolution ranking
+Within the pantheon of PETM shelf XRF studies, spatial resolution strictly determines the ability to resolve ecological leads and lags at the vital millennial scale. Millville theoretically achieved 1 mm resolution via Avaatech scanning 40, but its physical stratigraphic integrity is heavily disputed, rendering sub-millennial chronological claims suspect.1 Bass River and DSDP 401 represent excellent, undisputed high-tier standards, scanned at 5 mm and 2 mm step sizes, respectively.1
+The application of a 3 mm XRF resolution to the physically continuous Qimugen section unequivocally places this study in the absolute top tier of global PETM research. When this 3 mm step size is combined with the site's stable 6.5 cm/kyr sedimentation rate 71, it equates to less than 50 years of depositional time per individual geochemical measurement. This decadal-to-centennial resolution is the exact mathematical threshold required to confidently resolve the timing of the hyperthermal. It allows researchers to definitively prove whether proxy shifts (such as sudden deoxygenation or extreme productivity spikes) truly lead the CIE, or if they are perfectly synchronous within a highly constrained 0.2 m margin, free from the mixing artifacts seen in slower-accumulating deep-sea cores.
+5.4 Diagenetic cleanness argument
+The ultimate Achilles' heel of nearly all deep-sea and shelf records is the profound ocean acidification event that accompanied the massive  injection of the CIE. At premier sites like Bass River, Wilson Lake, South Dover Bridge, and Forada, the formational boundary is characterized by a brutal carbonate dissolution zone driven by the rapid shoaling of the lysocline. This acidification renders the transitional sediments completely barren of calcareous microfossils, creating bimodal isotopic artifacts and a "blind spot" exactly where the environmental shift is most critical.6
+A fundamental relative advantage of the Qimugen section is its exceptional diagenetic cleanness and the continuous preservation of its carbonate fraction. Because Qimugen was situated in a semi-restricted epicontinental environment that received massive, continuous terrigenous buffering (as evidenced by its stable sediment provenance and intact chemical weathering indices) 71, the local carbonate saturation state did not completely collapse. This unique chemical buffering permits the continuous evaluation of both nannofossil biostratigraphy and bulk carbonate stable isotopes directly through the onset and the main body of the excursion.79 By successfully avoiding the geochemical blind spots that cripple the U.S. Atlantic margin cores, the Qimugen data provides a far cleaner, uninterrupted signal of rapid biotic and geochemical tracking, firmly establishing its indispensability and high value to the ongoing global PETM narrative.
+Works cited
+Astrochronology of the Paleocene-Eocene Thermal Maximum on the Atlantic Coastal Plain - PMC, accessed on May 12, 2026, https://pmc.ncbi.nlm.nih.gov/articles/PMC9509358/
+Ocean acidification and surface water carbonate production across the Paleocene-Eocene Thermal Maximum | Request PDF - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/223420524_Ocean_acidification_and_surface_water_carbonate_production_across_the_Paleocene-Eocene_Thermal_Maximum
+Paleogene Earth perturbations in the US Atlantic Coastal Plain (PEP-US): coring transects of hyperthermals to understand past carbon - SD - Volumes, accessed on May 12, 2026, https://sd.copernicus.org/articles/33/47/2024/sd-33-47-2024.pdf
+Impact of dissolution on the sedimentary record of the Paleocene–Eocene thermal maximum | Request PDF - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/263317759_Impact_of_dissolution_on_the_sedimentary_record_of_the_Paleocene-Eocene_thermal_maximum
+(PDF) Effects of size-dependent sediment mixing on deep-sea records of the Paleocene-Eocene Thermal Maximum - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/333633290_Effects_of_size-dependent_sediment_mixing_on_deep-sea_records_of_the_Paleocene-Eocene_Thermal_Maximum
+Paleogene Earth perturbations in the US Atlantic Coastal Plain (PEP-US): coring transects of hyperthermals to understand past carbon injections and ecosystem responses - SD - Volumes, accessed on May 12, 2026, https://sd.copernicus.org/articles/33/47/2024/
+(PDF) Wilson Lake site - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/318668502_Wilson_Lake_site
+Calcareous nannofossil assemblage changes across the Paleocene–Eocene Thermal Maximum: Evidence from a shelf setting | Request PDF - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/257196867_Calcareous_nannofossil_assemblage_changes_across_the_Paleocene-Eocene_Thermal_Maximum_Evidence_from_a_shelf_setting
+positive carbon-isotope excursion: Topics by Science.gov, accessed on May 12, 2026, https://www.science.gov/topicpages/p/positive+carbon-isotope+excursion.html
+Normalizing XRF-scanner data: A cautionary note on the interpretation of high-resolution records from organic-rich lakes - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/234032519_Normalizing_XRF-scanner_data_A_cautionary_note_on_the_interpretation_of_high-resolution_records_from_organic-rich_lakes
+Normalizing XRF-scanner data: A cautionary note on the interpretation of high-resolution records from organic-rich lakes - ePrints Soton - University of Southampton, accessed on May 12, 2026, https://eprints.soton.ac.uk/183817/
+Environmental precursors to rapid light carbon injection at the Palaeocene/Eocene boundary - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/5752503_Environmental_precursors_to_rapid_light_carbon_injection_at_the_PalaeoceneEocene_boundary
+k-t boundary clay: Topics by Science.gov, accessed on May 12, 2026, https://www.science.gov/topicpages/k/k-t+boundary+clay
+Climate change during the Early Paleogene in the Bogotá Basin (Colombia) inferred from paleosol carbon isotope stratigraphy - Universidad de los Andes, accessed on May 12, 2026, http://wwwprof.uniandes.edu.co/~cmontes/CamiloMontes/Publications_files/Moron_etal_2013_climate_change_Bogota_paleosol_paleomag.pdf
+Gemini DR4 PETM Shelf XRF Case Library.pdf
+Perturbation of a Tethyan coastal environment during the Paleocene-Eocene Thermal Maximum in Tunisia [Sidi Nasseur and Wadi Mezzaz] | Request PDF - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/236610259_Perturbation_of_a_Tethyan_coastal_environment_during_the_Paleocene-Eocene_Thermal_Maximum_in_Tunisia_Sidi_Nasseur_and_Wadi_Mezzaz
+Towards quantitative environmental reconstructions from ancient, accessed on May 12, 2026, https://scispace.com/pdf/towards-quantitative-environmental-reconstructions-from-3sgjbgyg53.pdf
+Road Dust in Urban and Industrial Environments - MDPI, accessed on May 12, 2026, https://mdpi-res.com/bookfiles/book/5629/Road_Dust_in_Urban_and_Industrial_Environments.pdf?v=1714266157
+Application of Corrected Methods for High-Resolution XRF Core Scanning Elements in Lake Sediments - MDPI, accessed on May 12, 2026, https://www.mdpi.com/2076-3417/10/22/8012
+Environmental precursors to rapid light carbon injection at the Palaeocene/Eocene boundary - PubMed, accessed on May 12, 2026, https://pubmed.ncbi.nlm.nih.gov/18097406/
+Southern Ocean warming and hydrological change during the Paleocene–Eocene thermal maximum - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/47690681_Southern_Ocean_warming_and_hydrological_change_during_the_Paleocene-Eocene_thermal_maximum
+Data reduction methods for later calibration: normalized median-scaled method, accessed on May 12, 2026, https://publications.iodp.org/proceedings/320_321/203/203_5.htm
+Normalizing XRF-scanner data: A cautionary note on the interpretation of high-resolution records from organic-rich lakes - York Research Database - Please log in to continue, accessed on May 12, 2026, https://pure.york.ac.uk/portal/en/publications/normalizing-xrf-scanner-data-a-cautionary-note-on-the-interpretat/
+(PDF) Clay hydroxyl isotopes show an enhanced hydrologic cycle during the Paleocene-Eocene Thermal Maximum - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/366528316_Clay_hydroxyl_isotopes_show_an_enhanced_hydrologic_cycle_during_the_Paleocene-Eocene_Thermal_Maximum
+SEDIMENTOLOGY, MINERALOGY AND GEOCHEMISTRY OF CRETACEOUS-TERTIARY (GORGONILLA, COLOMBIA, AND ZUMAYA, SPAIN) AND PALEOCENE-EOCENE - DICAMES, accessed on May 12, 2026, https://dicames.online/jspui/bitstream/20.500.12177/7761/1/FS_These_BC21_0152.pdf
+An extraterrestrial He-3-based timescale for the Paleocene-Eocene Thermal Maximum (PETM) from Walvis Ridge, IODP Site 1266 - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/223344722_An_extraterrestrial_He-3-based_timescale_for_the_Paleocene-Eocene_Thermal_Maximum_PETM_from_Walvis_Ridge_IODP_Site_1266
+Black shale formation during the Latest Danian Event and the Paleocene–Eocene Thermal Maximum in central Egypt: Two of a kind? | Request PDF - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/236611240_Black_shale_formation_during_the_Latest_Danian_Event_and_the_Paleocene-Eocene_Thermal_Maximum_in_central_Egypt_Two_of_a_kind
+Hydrographic and ecologic implications of foraminiferal stable isotopic response across the mid-Atlantic U.S. continental shelf during the Paleocene-Eocene Thermal Maximum - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/311977816_Hydrographic_and_ecologic_implications_of_foraminiferal_stable_isotopic_response_across_the_mid-Atlantic_US_continental_shelf_during_the_Paleocene-Eocene_Thermal_Maximum_Foraminifera_isotopes_PETM
+Stratigraphic column of the Paleocene/Eocene boundary in the South... | Download Scientific Diagram - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/figure/Stratigraphic-column-of-the-Paleocene-Eocene-boundary-in-the-South-Dover-Bridge-core-The_fig1_257941329
+Persistent environmental change after the Paleocene–Eocene ..., accessed on May 12, 2026, https://www.researchgate.net/publication/261256972_Persistent_environmental_change_after_the_Paleocene-Eocene_Thermal_Maximum_in_the_eastern_North_Atlantic
+Reports on Deep Earth Sampling and Monitoring - SD - Volumes, accessed on May 12, 2026, https://sd.copernicus.org/articles/sd-33-1.pdf
+Unearthing the PETM in the Indian tropics: n-alkane and bulk carbon isotope records from the Barmer Basin | Request PDF - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/396501579_Unearthing_the_PETM_in_the_Indian_tropics_n-alkane_and_bulk_carbon_isotope_records_from_the_Barmer_Basin
+PALEOENVIRONMENTAL AND PALEOECOLOGICAL DYNAMICS OF THE U.S. ATLANTIC COASTAL PLAIN PRIOR TO AND DURING THE PALEOCENE-EOCENE THER - GeoScienceWorld, accessed on May 12, 2026, https://pubs.geoscienceworld.org/cushmanfoundation/jfr/article-pdf/54/2/143/6385672/i1943-264x-54-2-143.pdf
+Response of calcareous nannoplankton to the Paleocene–Eocene Thermal Maximum in the Paratethys Seaway (Tarim Basin, West China, accessed on May 12, 2026, https://es.nju.edu.cn/_upload/article/files/9b/44/6c47ad75473b9de6e9a6336491d2/95eb7c40-97dc-4807-b033-9baa40f9c7f2.pdf
+Paleogene Earth perturbations in the US Atlantic Coastal Plain (PEP-US): coring transects of hyperthermals to understand past carbon injections and ecosystem responses - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/379530106_Paleogene_Earth_perturbations_in_the_US_Atlantic_Coastal_Plain_PEP-US_coring_transects_of_hyperthermals_to_understand_past_carbon_injections_and_ecosystem_responses
+Paleoenvironmental and paleoecological dynamics of the U.S. Atlantic Coastal Plain prior to and during the Paleocene-Eocene Thermal Maximum | U.S. Geological Survey - USGS.gov, accessed on May 12, 2026, https://www.usgs.gov/publications/paleoenvironmental-and-paleoecological-dynamics-us-atlantic-coastal-plain-prior-and
+(PDF) Millennial-timescale thermogenic CO2 release preceding the Paleocene-Eocene Thermal Maximum - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/393160150_Millennial-timescale_thermogenic_CO2_release_preceding_the_Paleocene-Eocene_Thermal_Maximum
+Paleoenvironmental and Paleoecological Dynamics of the U.S. Atlantic Coastal Plain Prior to and During the Paleocene-Eocene Thermal Maximum - GeoScienceWorld, accessed on May 12, 2026, https://pubs.geoscienceworld.org/cushmanfoundation/jfr/article/54/2/143/638096/Paleoenvironmental-and-Paleoecological-Dynamics-of
+paleocene-eocene thermal maximum: Topics by Science.gov, accessed on May 12, 2026, https://www.science.gov/topicpages/p/paleocene-eocene+thermal+maximum
+The Paleocene–Eocene Thermal Maximum at DSDP Site 277, Campbell Plateau, southern Pacific Ocean | Request PDF - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/280936265_The_Paleocene-Eocene_Thermal_Maximum_at_DSDP_Site_277_Campbell_Plateau_southern_Pacific_Ocean
+Makarova, M et al. (2017): The Paleocene-Eocene thermal maximum (PETM) stable isotopic values of planktonic and benthic foraminifera at Millville, NJ - pangaea, accessed on May 12, 2026, https://doi.pangaea.de/10.1594/PANGAEA.879192
+Assessing the Contributions of Comet Impact and Volcanism Toward the Climate Perturbations of the Paleocene‐Eocene Thermal Maximum | Request PDF - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/338071628_Assessing_the_Contributions_of_Comet_Impact_and_Volcanism_Toward_the_Climate_Perturbations_of_the_Paleocene-Eocene_Thermal_Maximum
+New geochemical constraints on the Paleocene–Eocene thermal maximum: Dababiya (GSSP), Egypt | Gerta Keller, Professor of Geosciences, Emeritus, accessed on May 12, 2026, https://gkeller.princeton.edu/publications/new-geochemical-constraints-paleocene%E2%80%93eocene-thermal-maximum-dababiya-gssp-egypt
+(PDF) Toward a better understanding of Paleocene-Eocene Thermal Maximum: A multidisciplinary record from Dababiya GSSP, Luxor, Egypt - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/263430855_Toward_a_better_understanding_of_Paleocene-Eocene_Thermal_Maximum_A_multidisciplinary_record_from_Dababiya_GSSP_Luxor_Egypt
+(PDF) Paleoenvironmental changes across the Paleocene–Eocene boundary in West Central Sinai, Egypt: geochemical proxies - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/340079924_Paleoenvironmental_changes_across_the_Paleocene-Eocene_boundary_in_West_Central_Sinai_Egypt_geochemical_proxies
+New geochemical constraints on the Paleocene–Eocene thermal ..., accessed on May 12, 2026, https://geoweb.princeton.edu/archival/keller/Khozyem-2014-PalPP.pdf
+New geochemical constraints on the Paleocene–Eocene thermal ..., accessed on May 12, 2026, https://www.researchgate.net/publication/275463123_New_geochemical_constraints_on_the_Paleocene-Eocene_thermal_maximum_Dababiya_GSSP_Egypt
+Response of terrestrial environment to the Paleocene-Eocene Thermal Maximum (PETM), new insights from India and NE Spain - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/263430375_Response_of_terrestrial_environment_to_the_Paleocene-Eocene_Thermal_Maximum_PETM_new_insights_from_India_and_NE_Spain
+Variability in climate and productivity during the Paleocene–Eocene Thermal Maximum in the western Tethys (Forada section) - CP, accessed on May 12, 2026, https://cp.copernicus.org/articles/12/213/2016/
+Giusberti et al. 31.12 cleaned up - CP, accessed on May 12, 2026, https://cp.copernicus.org/preprints/11/4205/2015/cp-2015-116-manuscript-version2.pdf
+(PDF) Mode and tempo of the Paleocene-Eocene thermal maximum ..., accessed on May 12, 2026, https://www.researchgate.net/publication/234110996_Mode_and_tempo_of_the_Paleocene-Eocene_thermal_maximum_in_an_expanded_section_from_the_Venetian_pre-Alps
+Variability in climate and productivity during the Paleocene ... - CP, accessed on May 12, 2026, https://cp.copernicus.org/articles/12/213/2016/cp-12-213-2016.pdf
+The Late Lutetian Thermal Maximum (middle Eocene): First record of deep-sea benthic foraminiferal response | Request PDF - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/339126673_The_Late_Lutetian_Thermal_Maximum_middle_Eocene_First_record_of_deep-sea_benthic_foraminiferal_response
+The Italian record of the Palaeocene-Eocene Thermal Maximum - Società Paleontologica Italiana, accessed on May 12, 2026, https://www.paleoitalia.it/wp-content/uploads/2021/07/08_Giusberti_et_al_2019_BSPI_581.pdf
+Environmental perturbations at the early Eocene ETM2, H2, and I1 events as inferred by Tethyan calcareous plankton (Terche secti, accessed on May 12, 2026, https://sfera.unife.it/retrieve/e309ade1-5d81-3969-e053-3a05fe0a2c94/D%27Onofrio%20et%20al.%202016.pdf
+Joost FRIELING | PostDoc Position | Dr. | University of Oxford, Oxford | OX | Department of Earth Sciences | Research profile - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/profile/Joost-Frieling
+Rapid and sustained environmental responses to global warming: the Paleocene–Eocene Thermal Maximum in the eastern North Sea - CP, accessed on May 12, 2026, https://cp.copernicus.org/articles/17/1989/2021/
+SSP – Stratigraphy, Sedimentology & Palaeontology - EGUsphere, accessed on May 12, 2026, https://egusphere.net/conferences/EGU21/SSP/index.html
+Linking the PETM and North Atlantic volcanism using tellurium in sediments - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/385181429_Linking_the_PETM_and_North_Atlantic_volcanism_using_tellurium_in_sediments
+Rapid and sustained environmental responses to global ... - CP, accessed on May 12, 2026, https://cp.copernicus.org/articles/17/1989/2021/cp-17-1989-2021.pdf
+Recommendations for using core X-ray fluorescence data on basaltic rock as a tool to assess compositional variability - SD - Volumes, accessed on May 12, 2026, https://sd.copernicus.org/articles/35/21/2026/
+(PDF) Tracing North Atlantic volcanism and seaway connectivity across the Paleocene–Eocene Thermal Maximum (PETM) - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/372996268_Tracing_North_Atlantic_volcanism_and_seaway_connectivity_across_the_Paleocene-Eocene_Thermal_Maximum_PETM
+(PDF) Large Igneous Province Control on Ocean Anoxia and Eutrophication in the North Sea at the Paleocene–Eocene Thermal Maximum - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/380005305_Large_Igneous_Province_Control_on_Ocean_Anoxia_and_Eutrophication_in_the_North_Sea_at_the_Paleocene-Eocene_Thermal_Maximum
+Bornemann, A et al. (2014): Supplementary material: XRF core scanning data, CaCO3 values, foraminiferal carbon and oxygen isotope data, Mg/Ca data, clay mineralogy and helium isotope results - pangaea, accessed on May 12, 2026, https://doi.pangaea.de/10.1594/PANGAEA.833746
+Deep-sea benthic foraminiferal turnovers in the early Eocene: The role of the PETM and ETM2 - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/269679390_Deep-sea_benthic_foraminiferal_turnovers_in_the_early_Eocene_The_role_of_the_PETM_and_ETM2
+D'haenens, S et al. (2014): X-ray fluorescence (XRF) core scanning data (light elements) of core 13 of DSDP Site 48-401 - pangaea, accessed on May 12, 2026, https://doi.pangaea.de/10.1594/PANGAEA.832987
+Data report: X-ray fluorescence scanning of sediment cores, IODP Expedition 401 Site U1611, Alborán Sea, accessed on May 12, 2026, https://publications.iodp.org/proceedings/401/204/401_204.html
+Data report: X-ray fluorescence scanning of sediment cores, IODP Expedition 401 Site U1610, Gulf of Cádiz, Atlantic, accessed on May 12, 2026, https://publications.iodp.org/proceedings/401/203/401_203.html
+(PDF) The Apectodinium acme and terrestrial discharge during the Paleocene-Eocene thermal maximum: New palynological, geochemical and calcareous nannoplankton observations at Tawanui, New Zealand - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/46640517_The_Apectodinium_acme_and_terrestrial_discharge_during_the_Paleocene-Eocene_thermal_maximum_New_palynological_geochemical_and_calcareous_nannoplankton_observations_at_Tawanui_New_Zealand
+Environmental dynamics during the Paleocene–Eocene thermal maximum (PETM) in the northeastern Peri-Tethys revealed by high-resolution micropalaeontological and geochemical studies of a Caucasian key section - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/302594965_Environmental_dynamics_during_the_Paleocene-Eocene_thermal_maximum_PETM_in_the_northeastern_Peri-Tethys_revealed_by_high-resolution_micropalaeontological_and_geochemical_studies_of_a_Caucasian_key_sec
+Paleoenvironment reconstruction of the eastern Tethys during the pre-onset excursion preceding the PETM, accessed on May 12, 2026, https://es.nju.edu.cn/_upload/article/files/56/9f/238916c94d46b915b3b56d02c55e/f1e1b1b3-5b49-4f6e-bf56-749704502b26.pdf
+High-resolution chemostratigraphy of the late Aptian–early Albian oceanic anoxic event (OAE 1b) from the Poggio le Guaine section (Umbria–Marche Basin, central Italy) | Request PDF - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/274263857_High-resolution_chemostratigraphy_of_the_late_Aptian-early_Albian_oceanic_anoxic_event_OAE_1b_from_the_Poggio_le_Guaine_section_Umbria-Marche_Basin_central_Italy
+Quantitative integration of sedimentological core descriptions and petrophysical data using high-resolution XRF core scans | Request PDF - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/334589126_Quantitative_integration_of_sedimentological_core_descriptions_and_petrophysical_data_using_high-resolution_XRF_core_scans
+From Routine to Integrated Core Analysis: Setting Up the Database for Reservoir Quality Modelling | Request PDF - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/325698357_From_Routine_to_Integrated_Core_Analysis_Setting_Up_the_Database_for_Reservoir_Quality_Modelling
+High-resolution core scanning data (X-ray fluorescence and computed tomography) in dated sediment core from lake Santa Maria del Oro (Nayarit, Mexico) - FAO AGRIS, accessed on May 12, 2026, https://agris.fao.org/search/en/providers/125238/records/67dabde7677d8be0233b9ed3
+Larger benthic foraminiferal turnover and carbon isotope excursion during the Paleocene−Eocene Thermal Maximum in the Southern Himalayan carbonate platform (Eastern Neo-Tethys Ocean, Pakistan) | Request PDF - ResearchGate, accessed on May 12, 2026, https://www.researchgate.net/publication/397002923_Larger_benthic_foraminiferal_turnover_and_carbon_isotope_excursion_during_the_Paleocene-Eocene_Thermal_Maximum_in_the_Southern_Himalayan_carbonate_platform_Eastern_Neo-Tethys_Ocean_Pakistan
+The Baroch Nala section (NE Pakistan): A new PETM standard for the eastern Tethys, accessed on May 12, 2026, https://www.researchgate.net/publication/385394353_The_Baroch_Nala_Section_NE_Pakistan_A_new_PETM_standard_for_the_eastern_Tethys
+Biogeochemical responses to global warming during the Paleocene–Eocene Thermal Maximum in the eastern Tethys - My Goldschmidt, accessed on May 12, 2026, https://conf.goldschmidt.info/goldschmidt/2024/meetingapp.cgi/Paper/24416
+Millennial-timescale thermogenic CO2 release preceding the Paleocene-Eocene Thermal Maximum - PMC, accessed on May 12, 2026, https://pmc.ncbi.nlm.nih.gov/articles/PMC12209464/

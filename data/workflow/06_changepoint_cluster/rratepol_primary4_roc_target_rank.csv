@@ -1,0 +1,2 @@
+proxy_set,proxy_set_label,proxy_set_detail,window_m,bin_size_cm,number_of_shifts,target_depth_m,depth_nearest_target_m,roc_at_target,percentile_at_target,rank_desc_at_target,n_valid_centers,petm_peak_depth_m,petm_peak_roc,petm_peak_percentile,petm_peak_rank_desc
+primary_four,Primary four: PC1 + Ti/Ca + Rb/Sr + Ca/Sr,"PC1, Ti/Ca, Rb/Sr, Ca/Sr",1,100,10,72.15,72.15,0.20005390582942234,89.44680851063829,125,1175,72.75,0.4277856566361256,99.40425531914894,8

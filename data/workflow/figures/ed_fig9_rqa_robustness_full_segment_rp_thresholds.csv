@@ -1,0 +1,4 @@
+series,display_label,segment_top_m,segment_base_m,recurrence_rate,epsilon_threshold,n_embed
+Matrix_A,Ca/Fe-Rb/Sr-Ca/Sr-MS,65.0,78.0,0.1,0.2341818690987273,259
+Matrix_B,Ti/Ca-K/Ca-Rb/Sr-Ca/Sr-MS,65.0,78.0,0.1,0.22717183424555262,259
+PC1,PC1,65.0,78.0,0.1,0.23240177335791112,259

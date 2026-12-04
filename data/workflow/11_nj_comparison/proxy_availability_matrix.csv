@@ -1,0 +1,13 @@
+site_key,proxy_role,status,proxy_name
+qmg,d13c,observed,QMG whole-rock d13C
+qmg,terrigenous,observed,QMG PC1 structural axis
+qmg,marine,observed,QMG log(Ca/Ti)
+wilson_lake,d13c,provisional_or_substitute,Wilson Lake carbonate d13C scaffold
+wilson_lake,terrigenous,provisional_or_substitute,Wilson Lake trace-metal substitute
+wilson_lake,marine,provisional_or_substitute,Wilson Lake carbonate/nannofossil substitute
+bass_river,d13c,provisional_or_substitute,Bass River carbonate d13C scaffold
+bass_river,terrigenous,provisional_or_substitute,Bass River trace-metal substitute
+bass_river,marine,provisional_or_substitute,Bass River carbonate/nannofossil substitute
+south_dover_bridge,d13c,provisional_or_substitute,SDB bulk carbonate d13C scaffold
+south_dover_bridge,terrigenous,provisional_or_substitute,SDB grain-size/kaolinite substitute
+south_dover_bridge,marine,provisional_or_substitute,SDB carbon-content substitute

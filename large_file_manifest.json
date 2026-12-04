@@ -1,0 +1,619 @@
+{
+  "chunk_size": 1048576,
+  "files": [
+    {
+      "path": "data/active_figure_data/fig2_scan_ms_processed_raw_6_45_125m.csv",
+      "size": 1686035,
+      "sha256": "825d42215aaf5703c7301db091683ecdda3e29caddc571754eb6e32ddbd774cf",
+      "parts": [
+        ".large-files/data/active_figure_data/fig2_scan_ms_processed_raw_6_45_125m.csv.part0000",
+        ".large-files/data/active_figure_data/fig2_scan_ms_processed_raw_6_45_125m.csv.part0001"
+      ]
+    },
+    {
+      "path": "data/active_figure_data/fig2_xrf_processed_raw_60_80m.csv",
+      "size": 1875413,
+      "sha256": "4feaad6268411e1cb76445df528c7e2964649ae8d1595894b29dea3c7d08cbc9",
+      "parts": [
+        ".large-files/data/active_figure_data/fig2_xrf_processed_raw_60_80m.csv.part0000",
+        ".large-files/data/active_figure_data/fig2_xrf_processed_raw_60_80m.csv.part0001"
+      ]
+    },
+    {
+      "path": "data/active_figure_data/fig2_xrf_processed_raw_6_45_125m.csv",
+      "size": 12247502,
+      "sha256": "2d04bb3039f35101a33c9236e14f22d2886a514cc41bc0a7894c17f5e61eaadd",
+      "parts": [
+        ".large-files/data/active_figure_data/fig2_xrf_processed_raw_6_45_125m.csv.part0000",
+        ".large-files/data/active_figure_data/fig2_xrf_processed_raw_6_45_125m.csv.part0001",
+        ".large-files/data/active_figure_data/fig2_xrf_processed_raw_6_45_125m.csv.part0002",
+        ".large-files/data/active_figure_data/fig2_xrf_processed_raw_6_45_125m.csv.part0003",
+        ".large-files/data/active_figure_data/fig2_xrf_processed_raw_6_45_125m.csv.part0004",
+        ".large-files/data/active_figure_data/fig2_xrf_processed_raw_6_45_125m.csv.part0005",
+        ".large-files/data/active_figure_data/fig2_xrf_processed_raw_6_45_125m.csv.part0006",
+        ".large-files/data/active_figure_data/fig2_xrf_processed_raw_6_45_125m.csv.part0007",
+        ".large-files/data/active_figure_data/fig2_xrf_processed_raw_6_45_125m.csv.part0008",
+        ".large-files/data/active_figure_data/fig2_xrf_processed_raw_6_45_125m.csv.part0009",
+        ".large-files/data/active_figure_data/fig2_xrf_processed_raw_6_45_125m.csv.part0010",
+        ".large-files/data/active_figure_data/fig2_xrf_processed_raw_6_45_125m.csv.part0011"
+      ]
+    },
+    {
+      "path": "data/active_figure_data/full_depth_det_window_sensitivity_per_window_significance.csv",
+      "size": 1317550,
+      "sha256": "d1aa5e8632ae006a0b164509d71a3f51380c165714435273a0f58e23a13a6304",
+      "parts": [
+        ".large-files/data/active_figure_data/full_depth_det_window_sensitivity_per_window_significance.csv.part0000",
+        ".large-files/data/active_figure_data/full_depth_det_window_sensitivity_per_window_significance.csv.part0001"
+      ]
+    },
+    {
+      "path": "data/active_si_figure_data/supp_fig8_rratepol_roc_sensitivity_draft_scores_with_percentiles.csv",
+      "size": 2214555,
+      "sha256": "81558175889c1c43184b15e91d30e08d72740702c8ecab1f116165c87710a094",
+      "parts": [
+        ".large-files/data/active_si_figure_data/supp_fig8_rratepol_roc_sensitivity_draft_scores_with_percentiles.csv.part0000",
+        ".large-files/data/active_si_figure_data/supp_fig8_rratepol_roc_sensitivity_draft_scores_with_percentiles.csv.part0001",
+        ".large-files/data/active_si_figure_data/supp_fig8_rratepol_roc_sensitivity_draft_scores_with_percentiles.csv.part0002"
+      ]
+    },
+    {
+      "path": "data/derived_proxy_tables/analysis_proxy_core_5cm.csv",
+      "size": 1076614,
+      "sha256": "08f48e8e0cd30d03619b87ab045d86d684eb27cfcf309baf01973d820698b93a",
+      "parts": [
+        ".large-files/data/derived_proxy_tables/analysis_proxy_core_5cm.csv.part0000",
+        ".large-files/data/derived_proxy_tables/analysis_proxy_core_5cm.csv.part0001"
+      ]
+    },
+    {
+      "path": "data/main_result_tables/core_proxy_multivariate_jump_scores.csv",
+      "size": 1069111,
+      "sha256": "f6be20b1bdeb8c34c233e01ebd8cffd45e7673b5484a7114a0a3494856a51f01",
+      "parts": [
+        ".large-files/data/main_result_tables/core_proxy_multivariate_jump_scores.csv.part0000",
+        ".large-files/data/main_result_tables/core_proxy_multivariate_jump_scores.csv.part0001"
+      ]
+    },
+    {
+      "path": "data/qc/xrf_qc_flagged.csv",
+      "size": 15532961,
+      "sha256": "847c955c9267671a91ff6709f22739c9ddc29a7b47fd4e18e1eb9706e56971af",
+      "parts": [
+        ".large-files/data/qc/xrf_qc_flagged.csv.part0000",
+        ".large-files/data/qc/xrf_qc_flagged.csv.part0001",
+        ".large-files/data/qc/xrf_qc_flagged.csv.part0002",
+        ".large-files/data/qc/xrf_qc_flagged.csv.part0003",
+        ".large-files/data/qc/xrf_qc_flagged.csv.part0004",
+        ".large-files/data/qc/xrf_qc_flagged.csv.part0005",
+        ".large-files/data/qc/xrf_qc_flagged.csv.part0006",
+        ".large-files/data/qc/xrf_qc_flagged.csv.part0007",
+        ".large-files/data/qc/xrf_qc_flagged.csv.part0008",
+        ".large-files/data/qc/xrf_qc_flagged.csv.part0009",
+        ".large-files/data/qc/xrf_qc_flagged.csv.part0010",
+        ".large-files/data/qc/xrf_qc_flagged.csv.part0011",
+        ".large-files/data/qc/xrf_qc_flagged.csv.part0012",
+        ".large-files/data/qc/xrf_qc_flagged.csv.part0013",
+        ".large-files/data/qc/xrf_qc_flagged.csv.part0014"
+      ]
+    },
+    {
+      "path": "data/source_archive/tarim_xrf_raw_merged_P1-032R.csv",
+      "size": 13723316,
+      "sha256": "9aef042bad9e27050a4becdda45f7cda55f1d7a2ac9919ac9808a844b53625ff",
+      "parts": [
+        ".large-files/data/source_archive/tarim_xrf_raw_merged_P1-032R.csv.part0000",
+        ".large-files/data/source_archive/tarim_xrf_raw_merged_P1-032R.csv.part0001",
+        ".large-files/data/source_archive/tarim_xrf_raw_merged_P1-032R.csv.part0002",
+        ".large-files/data/source_archive/tarim_xrf_raw_merged_P1-032R.csv.part0003",
+        ".large-files/data/source_archive/tarim_xrf_raw_merged_P1-032R.csv.part0004",
+        ".large-files/data/source_archive/tarim_xrf_raw_merged_P1-032R.csv.part0005",
+        ".large-files/data/source_archive/tarim_xrf_raw_merged_P1-032R.csv.part0006",
+        ".large-files/data/source_archive/tarim_xrf_raw_merged_P1-032R.csv.part0007",
+        ".large-files/data/source_archive/tarim_xrf_raw_merged_P1-032R.csv.part0008",
+        ".large-files/data/source_archive/tarim_xrf_raw_merged_P1-032R.csv.part0009",
+        ".large-files/data/source_archive/tarim_xrf_raw_merged_P1-032R.csv.part0010",
+        ".large-files/data/source_archive/tarim_xrf_raw_merged_P1-032R.csv.part0011",
+        ".large-files/data/source_archive/tarim_xrf_raw_merged_P1-032R.csv.part0012",
+        ".large-files/data/source_archive/tarim_xrf_raw_merged_P1-032R.csv.part0013"
+      ]
+    },
+    {
+      "path": "data/source_standardized/scan_ms_cleaned_standardized.csv",
+      "size": 1454213,
+      "sha256": "f275b9118dc0633310b71aff62973d4d09425a5dd35bf0354e7484befc1b30ff",
+      "parts": [
+        ".large-files/data/source_standardized/scan_ms_cleaned_standardized.csv.part0000",
+        ".large-files/data/source_standardized/scan_ms_cleaned_standardized.csv.part0001"
+      ]
+    },
+    {
+      "path": "data/source_standardized/xrf_qc_filtered.csv",
+      "size": 12146070,
+      "sha256": "2906ce4342570030bae12228985222c8b7dec6b9b90ffb96cd77cd813469d3bf",
+      "parts": [
+        ".large-files/data/source_standardized/xrf_qc_filtered.csv.part0000",
+        ".large-files/data/source_standardized/xrf_qc_filtered.csv.part0001",
+        ".large-files/data/source_standardized/xrf_qc_filtered.csv.part0002",
+        ".large-files/data/source_standardized/xrf_qc_filtered.csv.part0003",
+        ".large-files/data/source_standardized/xrf_qc_filtered.csv.part0004",
+        ".large-files/data/source_standardized/xrf_qc_filtered.csv.part0005",
+        ".large-files/data/source_standardized/xrf_qc_filtered.csv.part0006",
+        ".large-files/data/source_standardized/xrf_qc_filtered.csv.part0007",
+        ".large-files/data/source_standardized/xrf_qc_filtered.csv.part0008",
+        ".large-files/data/source_standardized/xrf_qc_filtered.csv.part0009",
+        ".large-files/data/source_standardized/xrf_qc_filtered.csv.part0010",
+        ".large-files/data/source_standardized/xrf_qc_filtered.csv.part0011"
+      ]
+    },
+    {
+      "path": "data/supplementary_result_tables_large/forced_response_residuals_by_depth.csv",
+      "size": 1295372,
+      "sha256": "4171334bb548fe66faf683161078332480c3c723cb6b21e6f01420246ab40089",
+      "parts": [
+        ".large-files/data/supplementary_result_tables_large/forced_response_residuals_by_depth.csv.part0000",
+        ".large-files/data/supplementary_result_tables_large/forced_response_residuals_by_depth.csv.part0001"
+      ]
+    },
+    {
+      "path": "data/supplementary_result_tables_large/pca_scores_5cm_all_methods.csv",
+      "size": 1098698,
+      "sha256": "4a3253b0a4d5e0d68492515b30f336b29dbece7961201ee604be3ee9b1c87fbc",
+      "parts": [
+        ".large-files/data/supplementary_result_tables_large/pca_scores_5cm_all_methods.csv.part0000",
+        ".large-files/data/supplementary_result_tables_large/pca_scores_5cm_all_methods.csv.part0001"
+      ]
+    },
+    {
+      "path": "data/supplementary_result_tables_large/persistence_bootstrap_results.csv",
+      "size": 1223635,
+      "sha256": "b1c7606461c159b28b801724faff006d094b96c36853c40c60214fcf7fd33f38",
+      "parts": [
+        ".large-files/data/supplementary_result_tables_large/persistence_bootstrap_results.csv.part0000",
+        ".large-files/data/supplementary_result_tables_large/persistence_bootstrap_results.csv.part0001"
+      ]
+    },
+    {
+      "path": "data/supplementary_result_tables_large/proxy_changepoint_posterior.csv.gz",
+      "size": 21443001,
+      "sha256": "7318409a1126575a06241c70fbecd5176bacd2e351e713d54d1502ad9b8fe8d4",
+      "parts": [
+        ".large-files/data/supplementary_result_tables_large/proxy_changepoint_posterior.csv.gz.part0000",
+        ".large-files/data/supplementary_result_tables_large/proxy_changepoint_posterior.csv.gz.part0001",
+        ".large-files/data/supplementary_result_tables_large/proxy_changepoint_posterior.csv.gz.part0002",
+        ".large-files/data/supplementary_result_tables_large/proxy_changepoint_posterior.csv.gz.part0003",
+        ".large-files/data/supplementary_result_tables_large/proxy_changepoint_posterior.csv.gz.part0004",
+        ".large-files/data/supplementary_result_tables_large/proxy_changepoint_posterior.csv.gz.part0005",
+        ".large-files/data/supplementary_result_tables_large/proxy_changepoint_posterior.csv.gz.part0006",
+        ".large-files/data/supplementary_result_tables_large/proxy_changepoint_posterior.csv.gz.part0007",
+        ".large-files/data/supplementary_result_tables_large/proxy_changepoint_posterior.csv.gz.part0008",
+        ".large-files/data/supplementary_result_tables_large/proxy_changepoint_posterior.csv.gz.part0009",
+        ".large-files/data/supplementary_result_tables_large/proxy_changepoint_posterior.csv.gz.part0010",
+        ".large-files/data/supplementary_result_tables_large/proxy_changepoint_posterior.csv.gz.part0011",
+        ".large-files/data/supplementary_result_tables_large/proxy_changepoint_posterior.csv.gz.part0012",
+        ".large-files/data/supplementary_result_tables_large/proxy_changepoint_posterior.csv.gz.part0013",
+        ".large-files/data/supplementary_result_tables_large/proxy_changepoint_posterior.csv.gz.part0014",
+        ".large-files/data/supplementary_result_tables_large/proxy_changepoint_posterior.csv.gz.part0015",
+        ".large-files/data/supplementary_result_tables_large/proxy_changepoint_posterior.csv.gz.part0016",
+        ".large-files/data/supplementary_result_tables_large/proxy_changepoint_posterior.csv.gz.part0017",
+        ".large-files/data/supplementary_result_tables_large/proxy_changepoint_posterior.csv.gz.part0018",
+        ".large-files/data/supplementary_result_tables_large/proxy_changepoint_posterior.csv.gz.part0019",
+        ".large-files/data/supplementary_result_tables_large/proxy_changepoint_posterior.csv.gz.part0020"
+      ]
+    },
+    {
+      "path": "data/supplementary_result_tables_large/proxy_long_standardized.csv",
+      "size": 1065430,
+      "sha256": "ff1e8952f9d7bd5473c8655f26a50f60e97eb7d31973fabbf4ab06dddc09b208",
+      "parts": [
+        ".large-files/data/supplementary_result_tables_large/proxy_long_standardized.csv.part0000",
+        ".large-files/data/supplementary_result_tables_large/proxy_long_standardized.csv.part0001"
+      ]
+    },
+    {
+      "path": "data/workflow/01_alignment/path_B_full_core_warping_paths_all_bands.csv",
+      "size": 2340135,
+      "sha256": "19b96cfae72e1c1919b45c68fc8c0ba2575d7ec96b4717436fa32e31c3241c1c",
+      "parts": [
+        ".large-files/data/workflow/01_alignment/path_B_full_core_warping_paths_all_bands.csv.part0000",
+        ".large-files/data/workflow/01_alignment/path_B_full_core_warping_paths_all_bands.csv.part0001",
+        ".large-files/data/workflow/01_alignment/path_B_full_core_warping_paths_all_bands.csv.part0002"
+      ]
+    },
+    {
+      "path": "data/workflow/01_alignment/path_B_warping_paths_all_bands.csv",
+      "size": 1429703,
+      "sha256": "52c3a769670992d78ded03226ef8972f1d1e1910944f46bafde4d07d04990fc8",
+      "parts": [
+        ".large-files/data/workflow/01_alignment/path_B_warping_paths_all_bands.csv.part0000",
+        ".large-files/data/workflow/01_alignment/path_B_warping_paths_all_bands.csv.part0001"
+      ]
+    },
+    {
+      "path": "data/workflow/02_proxy/analysis_proxy_core_5cm.csv",
+      "size": 1076614,
+      "sha256": "08f48e8e0cd30d03619b87ab045d86d684eb27cfcf309baf01973d820698b93a",
+      "parts": [
+        ".large-files/data/workflow/02_proxy/analysis_proxy_core_5cm.csv.part0000",
+        ".large-files/data/workflow/02_proxy/analysis_proxy_core_5cm.csv.part0001"
+      ]
+    },
+    {
+      "path": "data/workflow/02_proxy/candidate_proxy_full_depth_5cm_zscores.csv",
+      "size": 2151282,
+      "sha256": "11c6d37ea5c7436dc715a705daca197179571868d88075e75d9790c4241100c0",
+      "parts": [
+        ".large-files/data/workflow/02_proxy/candidate_proxy_full_depth_5cm_zscores.csv.part0000",
+        ".large-files/data/workflow/02_proxy/candidate_proxy_full_depth_5cm_zscores.csv.part0001",
+        ".large-files/data/workflow/02_proxy/candidate_proxy_full_depth_5cm_zscores.csv.part0002"
+      ]
+    },
+    {
+      "path": "data/workflow/02_proxy/candidate_proxy_full_depth_sliding_jumps.csv",
+      "size": 3938969,
+      "sha256": "8571e7d45e47e38debaec5d9e7018c61c03e8f496be11f2a5b6f579ec8a4430d",
+      "parts": [
+        ".large-files/data/workflow/02_proxy/candidate_proxy_full_depth_sliding_jumps.csv.part0000",
+        ".large-files/data/workflow/02_proxy/candidate_proxy_full_depth_sliding_jumps.csv.part0001",
+        ".large-files/data/workflow/02_proxy/candidate_proxy_full_depth_sliding_jumps.csv.part0002",
+        ".large-files/data/workflow/02_proxy/candidate_proxy_full_depth_sliding_jumps.csv.part0003"
+      ]
+    },
+    {
+      "path": "data/workflow/02_proxy/literature_integrated_proxy_series_5cm.csv",
+      "size": 1878763,
+      "sha256": "7e2a100b9936eb794b1c15c76ab21d4b3ae0f55a73eb32a7d04a720046e6448b",
+      "parts": [
+        ".large-files/data/workflow/02_proxy/literature_integrated_proxy_series_5cm.csv.part0000",
+        ".large-files/data/workflow/02_proxy/literature_integrated_proxy_series_5cm.csv.part0001"
+      ]
+    },
+    {
+      "path": "data/workflow/02_proxy/xrf_log_ratio_point_table.csv",
+      "size": 8753883,
+      "sha256": "39692a5780dc63e42162023cd5974d173e8bd2dd01df30e9cc3738605c435a71",
+      "parts": [
+        ".large-files/data/workflow/02_proxy/xrf_log_ratio_point_table.csv.part0000",
+        ".large-files/data/workflow/02_proxy/xrf_log_ratio_point_table.csv.part0001",
+        ".large-files/data/workflow/02_proxy/xrf_log_ratio_point_table.csv.part0002",
+        ".large-files/data/workflow/02_proxy/xrf_log_ratio_point_table.csv.part0003",
+        ".large-files/data/workflow/02_proxy/xrf_log_ratio_point_table.csv.part0004",
+        ".large-files/data/workflow/02_proxy/xrf_log_ratio_point_table.csv.part0005",
+        ".large-files/data/workflow/02_proxy/xrf_log_ratio_point_table.csv.part0006",
+        ".large-files/data/workflow/02_proxy/xrf_log_ratio_point_table.csv.part0007",
+        ".large-files/data/workflow/02_proxy/xrf_log_ratio_point_table.csv.part0008"
+      ]
+    },
+    {
+      "path": "data/workflow/03_pca/pca_scores_5cm_all_methods.csv",
+      "size": 1098698,
+      "sha256": "4a3253b0a4d5e0d68492515b30f336b29dbece7961201ee604be3ee9b1c87fbc",
+      "parts": [
+        ".large-files/data/workflow/03_pca/pca_scores_5cm_all_methods.csv.part0000",
+        ".large-files/data/workflow/03_pca/pca_scores_5cm_all_methods.csv.part0001"
+      ]
+    },
+    {
+      "path": "data/workflow/04_rqa/pyunicorn/rqa_pyunicorn_sliding_window_metrics_proxy_records.csv",
+      "size": 3967207,
+      "sha256": "03e9924491458db2497fd5b2ad864dc05bc806bedbec263ccda720315044067c",
+      "parts": [
+        ".large-files/data/workflow/04_rqa/pyunicorn/rqa_pyunicorn_sliding_window_metrics_proxy_records.csv.part0000",
+        ".large-files/data/workflow/04_rqa/pyunicorn/rqa_pyunicorn_sliding_window_metrics_proxy_records.csv.part0001",
+        ".large-files/data/workflow/04_rqa/pyunicorn/rqa_pyunicorn_sliding_window_metrics_proxy_records.csv.part0002",
+        ".large-files/data/workflow/04_rqa/pyunicorn/rqa_pyunicorn_sliding_window_metrics_proxy_records.csv.part0003"
+      ]
+    },
+    {
+      "path": "data/workflow/04_rqa/rqa_ews_input_oriented_proxy_series.csv",
+      "size": 1316040,
+      "sha256": "6d3b683d42296d3bc8f9f06564ab38df07b1bf83903ccb8b06eda81741848dc2",
+      "parts": [
+        ".large-files/data/workflow/04_rqa/rqa_ews_input_oriented_proxy_series.csv.part0000",
+        ".large-files/data/workflow/04_rqa/rqa_ews_input_oriented_proxy_series.csv.part0001"
+      ]
+    },
+    {
+      "path": "data/workflow/04_rqa/rqa_sliding_window_metrics_core_proxy.csv",
+      "size": 6305749,
+      "sha256": "9b2ff0bb878c34f6b08cffae32a76cec43a159d9042a67f864a00b1547c12e1c",
+      "parts": [
+        ".large-files/data/workflow/04_rqa/rqa_sliding_window_metrics_core_proxy.csv.part0000",
+        ".large-files/data/workflow/04_rqa/rqa_sliding_window_metrics_core_proxy.csv.part0001",
+        ".large-files/data/workflow/04_rqa/rqa_sliding_window_metrics_core_proxy.csv.part0002",
+        ".large-files/data/workflow/04_rqa/rqa_sliding_window_metrics_core_proxy.csv.part0003",
+        ".large-files/data/workflow/04_rqa/rqa_sliding_window_metrics_core_proxy.csv.part0004",
+        ".large-files/data/workflow/04_rqa/rqa_sliding_window_metrics_core_proxy.csv.part0005",
+        ".large-files/data/workflow/04_rqa/rqa_sliding_window_metrics_core_proxy.csv.part0006"
+      ]
+    },
+    {
+      "path": "data/workflow/05_ews/50_90m/ews_window_sensitivity_sliding_metrics_no_matrices.csv",
+      "size": 2334821,
+      "sha256": "b48959cbeafb68cea60fba914c9179c7d9ba1e259a72b076fa64372c38e744e0",
+      "parts": [
+        ".large-files/data/workflow/05_ews/50_90m/ews_window_sensitivity_sliding_metrics_no_matrices.csv.part0000",
+        ".large-files/data/workflow/05_ews/50_90m/ews_window_sensitivity_sliding_metrics_no_matrices.csv.part0001",
+        ".large-files/data/workflow/05_ews/50_90m/ews_window_sensitivity_sliding_metrics_no_matrices.csv.part0002"
+      ]
+    },
+    {
+      "path": "data/workflow/05_ews/ews_sliding_window_metrics_core_proxy.csv",
+      "size": 2613382,
+      "sha256": "aa732c7bad8b2cace9d54a7eee1b14871f31a2c88c853d19c40cf8da4e26d5d9",
+      "parts": [
+        ".large-files/data/workflow/05_ews/ews_sliding_window_metrics_core_proxy.csv.part0000",
+        ".large-files/data/workflow/05_ews/ews_sliding_window_metrics_core_proxy.csv.part0001",
+        ".large-files/data/workflow/05_ews/ews_sliding_window_metrics_core_proxy.csv.part0002"
+      ]
+    },
+    {
+      "path": "data/workflow/05_ews/ews_window_sensitivity_sliding_metrics_no_matrices.csv",
+      "size": 8057153,
+      "sha256": "38f80ec1c61b3356eccf08d8875f281946f1a0aa0fc68309aaa93ce179316f8c",
+      "parts": [
+        ".large-files/data/workflow/05_ews/ews_window_sensitivity_sliding_metrics_no_matrices.csv.part0000",
+        ".large-files/data/workflow/05_ews/ews_window_sensitivity_sliding_metrics_no_matrices.csv.part0001",
+        ".large-files/data/workflow/05_ews/ews_window_sensitivity_sliding_metrics_no_matrices.csv.part0002",
+        ".large-files/data/workflow/05_ews/ews_window_sensitivity_sliding_metrics_no_matrices.csv.part0003",
+        ".large-files/data/workflow/05_ews/ews_window_sensitivity_sliding_metrics_no_matrices.csv.part0004",
+        ".large-files/data/workflow/05_ews/ews_window_sensitivity_sliding_metrics_no_matrices.csv.part0005",
+        ".large-files/data/workflow/05_ews/ews_window_sensitivity_sliding_metrics_no_matrices.csv.part0006",
+        ".large-files/data/workflow/05_ews/ews_window_sensitivity_sliding_metrics_no_matrices.csv.part0007"
+      ]
+    },
+    {
+      "path": "data/workflow/06_changepoint_cluster/coniss_primary4_assignments.csv",
+      "size": 1102065,
+      "sha256": "d5d7d1d321a952e959df552e9adc440ddd443dc506f0e6f09b0a61daac3243ac",
+      "parts": [
+        ".large-files/data/workflow/06_changepoint_cluster/coniss_primary4_assignments.csv.part0000",
+        ".large-files/data/workflow/06_changepoint_cluster/coniss_primary4_assignments.csv.part0001"
+      ]
+    },
+    {
+      "path": "data/workflow/06_changepoint_cluster/coniss_proxy_set_assignments.csv",
+      "size": 4532590,
+      "sha256": "ceaef1d563f772ff9f7125d2ae493334ec45e4a320168b04bdb8710059207825",
+      "parts": [
+        ".large-files/data/workflow/06_changepoint_cluster/coniss_proxy_set_assignments.csv.part0000",
+        ".large-files/data/workflow/06_changepoint_cluster/coniss_proxy_set_assignments.csv.part0001",
+        ".large-files/data/workflow/06_changepoint_cluster/coniss_proxy_set_assignments.csv.part0002",
+        ".large-files/data/workflow/06_changepoint_cluster/coniss_proxy_set_assignments.csv.part0003",
+        ".large-files/data/workflow/06_changepoint_cluster/coniss_proxy_set_assignments.csv.part0004"
+      ]
+    },
+    {
+      "path": "data/workflow/06_changepoint_cluster/core_proxy_multivariate_jump_scores.csv",
+      "size": 1069111,
+      "sha256": "f6be20b1bdeb8c34c233e01ebd8cffd45e7673b5484a7114a0a3494856a51f01",
+      "parts": [
+        ".large-files/data/workflow/06_changepoint_cluster/core_proxy_multivariate_jump_scores.csv.part0000",
+        ".large-files/data/workflow/06_changepoint_cluster/core_proxy_multivariate_jump_scores.csv.part0001"
+      ]
+    },
+    {
+      "path": "data/workflow/06_changepoint_cluster/core_proxy_ordered_cluster_assignments.csv",
+      "size": 1870283,
+      "sha256": "00095ec2d7c0da0a2f7d9b9a9e7ac6cba209351fdff3933f19d670c2ff8ed94d",
+      "parts": [
+        ".large-files/data/workflow/06_changepoint_cluster/core_proxy_ordered_cluster_assignments.csv.part0000",
+        ".large-files/data/workflow/06_changepoint_cluster/core_proxy_ordered_cluster_assignments.csv.part0001"
+      ]
+    },
+    {
+      "path": "data/workflow/06_changepoint_cluster/rratepol_proxy_set_robustness_scores.csv",
+      "size": 3860069,
+      "sha256": "fee724c9e61883ee13cbf96b94d394d4be1f0776dc91989fbc32a6d8e3354d72",
+      "parts": [
+        ".large-files/data/workflow/06_changepoint_cluster/rratepol_proxy_set_robustness_scores.csv.part0000",
+        ".large-files/data/workflow/06_changepoint_cluster/rratepol_proxy_set_robustness_scores.csv.part0001",
+        ".large-files/data/workflow/06_changepoint_cluster/rratepol_proxy_set_robustness_scores.csv.part0002",
+        ".large-files/data/workflow/06_changepoint_cluster/rratepol_proxy_set_robustness_scores.csv.part0003"
+      ]
+    },
+    {
+      "path": "data/workflow/06_changepoint_cluster/si_rratepol_roc_sensitivity_scores.csv",
+      "size": 2895733,
+      "sha256": "ae4213d912ecf17b526562ca99fa1f020f3f312bc56477fa02548f257eb7a10d",
+      "parts": [
+        ".large-files/data/workflow/06_changepoint_cluster/si_rratepol_roc_sensitivity_scores.csv.part0000",
+        ".large-files/data/workflow/06_changepoint_cluster/si_rratepol_roc_sensitivity_scores.csv.part0001",
+        ".large-files/data/workflow/06_changepoint_cluster/si_rratepol_roc_sensitivity_scores.csv.part0002"
+      ]
+    },
+    {
+      "path": "data/workflow/10_delta_z/cie_piecewise_posterior.csv.gz",
+      "size": 20264158,
+      "sha256": "beca062a2ca54c3dc67f24ab663fd59ae087eb4ff7fecb39c2e872f50c88664e",
+      "parts": [
+        ".large-files/data/workflow/10_delta_z/cie_piecewise_posterior.csv.gz.part0000",
+        ".large-files/data/workflow/10_delta_z/cie_piecewise_posterior.csv.gz.part0001",
+        ".large-files/data/workflow/10_delta_z/cie_piecewise_posterior.csv.gz.part0002",
+        ".large-files/data/workflow/10_delta_z/cie_piecewise_posterior.csv.gz.part0003",
+        ".large-files/data/workflow/10_delta_z/cie_piecewise_posterior.csv.gz.part0004",
+        ".large-files/data/workflow/10_delta_z/cie_piecewise_posterior.csv.gz.part0005",
+        ".large-files/data/workflow/10_delta_z/cie_piecewise_posterior.csv.gz.part0006",
+        ".large-files/data/workflow/10_delta_z/cie_piecewise_posterior.csv.gz.part0007",
+        ".large-files/data/workflow/10_delta_z/cie_piecewise_posterior.csv.gz.part0008",
+        ".large-files/data/workflow/10_delta_z/cie_piecewise_posterior.csv.gz.part0009",
+        ".large-files/data/workflow/10_delta_z/cie_piecewise_posterior.csv.gz.part0010",
+        ".large-files/data/workflow/10_delta_z/cie_piecewise_posterior.csv.gz.part0011",
+        ".large-files/data/workflow/10_delta_z/cie_piecewise_posterior.csv.gz.part0012",
+        ".large-files/data/workflow/10_delta_z/cie_piecewise_posterior.csv.gz.part0013",
+        ".large-files/data/workflow/10_delta_z/cie_piecewise_posterior.csv.gz.part0014",
+        ".large-files/data/workflow/10_delta_z/cie_piecewise_posterior.csv.gz.part0015",
+        ".large-files/data/workflow/10_delta_z/cie_piecewise_posterior.csv.gz.part0016",
+        ".large-files/data/workflow/10_delta_z/cie_piecewise_posterior.csv.gz.part0017",
+        ".large-files/data/workflow/10_delta_z/cie_piecewise_posterior.csv.gz.part0018",
+        ".large-files/data/workflow/10_delta_z/cie_piecewise_posterior.csv.gz.part0019"
+      ]
+    },
+    {
+      "path": "data/workflow/10_delta_z/delta_z_posterior.csv.gz",
+      "size": 86125422,
+      "sha256": "5a4467ab276ad8aa89068c8827f99f493239fb8a0e3c85ca79fd501f31416a36",
+      "parts": [
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0000",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0001",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0002",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0003",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0004",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0005",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0006",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0007",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0008",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0009",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0010",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0011",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0012",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0013",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0014",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0015",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0016",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0017",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0018",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0019",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0020",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0021",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0022",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0023",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0024",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0025",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0026",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0027",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0028",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0029",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0030",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0031",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0032",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0033",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0034",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0035",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0036",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0037",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0038",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0039",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0040",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0041",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0042",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0043",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0044",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0045",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0046",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0047",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0048",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0049",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0050",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0051",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0052",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0053",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0054",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0055",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0056",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0057",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0058",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0059",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0060",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0061",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0062",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0063",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0064",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0065",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0066",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0067",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0068",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0069",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0070",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0071",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0072",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0073",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0074",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0075",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0076",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0077",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0078",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0079",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0080",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0081",
+        ".large-files/data/workflow/10_delta_z/delta_z_posterior.csv.gz.part0082"
+      ]
+    },
+    {
+      "path": "data/workflow/10_persistence_bootstrap/persistence_bootstrap_results.csv",
+      "size": 1228300,
+      "sha256": "6d0cc8251c0849284bfef3b2017dcf0fdef47f841eb8d7b02e65f3c1fa35f1e8",
+      "parts": [
+        ".large-files/data/workflow/10_persistence_bootstrap/persistence_bootstrap_results.csv.part0000",
+        ".large-files/data/workflow/10_persistence_bootstrap/persistence_bootstrap_results.csv.part0001"
+      ]
+    },
+    {
+      "path": "data/workflow/10_persistence_bootstrap/persistence_proxy_input.csv",
+      "size": 3254068,
+      "sha256": "2eb6943523f1877fc7685f5ce2731af656b6817566babf4de897b65c9b1534e2",
+      "parts": [
+        ".large-files/data/workflow/10_persistence_bootstrap/persistence_proxy_input.csv.part0000",
+        ".large-files/data/workflow/10_persistence_bootstrap/persistence_proxy_input.csv.part0001",
+        ".large-files/data/workflow/10_persistence_bootstrap/persistence_proxy_input.csv.part0002",
+        ".large-files/data/workflow/10_persistence_bootstrap/persistence_proxy_input.csv.part0003"
+      ]
+    },
+    {
+      "path": "data/workflow/10_persistence_bootstrap_narrow/persistence_bootstrap_results.csv",
+      "size": 1223635,
+      "sha256": "b1c7606461c159b28b801724faff006d094b96c36853c40c60214fcf7fd33f38",
+      "parts": [
+        ".large-files/data/workflow/10_persistence_bootstrap_narrow/persistence_bootstrap_results.csv.part0000",
+        ".large-files/data/workflow/10_persistence_bootstrap_narrow/persistence_bootstrap_results.csv.part0001"
+      ]
+    },
+    {
+      "path": "data/workflow/10_persistence_bootstrap_narrow/persistence_proxy_input.csv",
+      "size": 3254068,
+      "sha256": "2eb6943523f1877fc7685f5ce2731af656b6817566babf4de897b65c9b1534e2",
+      "parts": [
+        ".large-files/data/workflow/10_persistence_bootstrap_narrow/persistence_proxy_input.csv.part0000",
+        ".large-files/data/workflow/10_persistence_bootstrap_narrow/persistence_proxy_input.csv.part0001",
+        ".large-files/data/workflow/10_persistence_bootstrap_narrow/persistence_proxy_input.csv.part0002",
+        ".large-files/data/workflow/10_persistence_bootstrap_narrow/persistence_proxy_input.csv.part0003"
+      ]
+    },
+    {
+      "path": "data/workflow/11_nj_comparison/environment_normalized/environment_four_record_normalized_proxy_long.csv",
+      "size": 1347497,
+      "sha256": "3b6309ce793c0de6131bd4fce54c3baeb077f46e076d34892c378027f32e304d",
+      "parts": [
+        ".large-files/data/workflow/11_nj_comparison/environment_normalized/environment_four_record_normalized_proxy_long.csv.part0000",
+        ".large-files/data/workflow/11_nj_comparison/environment_normalized/environment_four_record_normalized_proxy_long.csv.part0001"
+      ]
+    },
+    {
+      "path": "data/workflow/11_nj_comparison/extracted_xrf/howards_tract_xrf_ca_ms.csv",
+      "size": 1658146,
+      "sha256": "3ccf9fbebd8b7fe876825d5e8a8e8c581f0a905ce5f7e747ca62f68f07d1ac20",
+      "parts": [
+        ".large-files/data/workflow/11_nj_comparison/extracted_xrf/howards_tract_xrf_ca_ms.csv.part0000",
+        ".large-files/data/workflow/11_nj_comparison/extracted_xrf/howards_tract_xrf_ca_ms.csv.part0001"
+      ]
+    },
+    {
+      "path": "data/workflow/11_nj_comparison/proxy_long_standardized.csv",
+      "size": 1065430,
+      "sha256": "ff1e8952f9d7bd5473c8655f26a50f60e97eb7d31973fabbf4ab06dddc09b208",
+      "parts": [
+        ".large-files/data/workflow/11_nj_comparison/proxy_long_standardized.csv.part0000",
+        ".large-files/data/workflow/11_nj_comparison/proxy_long_standardized.csv.part0001"
+      ]
+    },
+    {
+      "path": "data/workflow/12_r_tipping_evidence_upgrade/forced_response_residuals_by_depth.csv",
+      "size": 1295372,
+      "sha256": "4171334bb548fe66faf683161078332480c3c723cb6b21e6f01420246ab40089",
+      "parts": [
+        ".large-files/data/workflow/12_r_tipping_evidence_upgrade/forced_response_residuals_by_depth.csv.part0000",
+        ".large-files/data/workflow/12_r_tipping_evidence_upgrade/forced_response_residuals_by_depth.csv.part0001"
+      ]
+    }
+  ]
+}

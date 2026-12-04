@@ -1,0 +1,13 @@
+site_key,anchor_name,depth_m,normalized_position,method,source_id,confidence
+qmg,onset,73.0,0.0,"carbonate d13C stage table, POE upper/onset boundary",qmg_internal,working
+qmg,peak,72.15,0.10759493670885996,carbonate d13C nadir window,qmg_internal,working
+qmg,recovery,65.1,1.0,carbonate d13C recovery-stage top,qmg_internal,working
+wilson_lake,onset,110.0,0.0,configured first-pass CIE anchor from published Wilson Lake PETM interval,zachos_2006_wilson_bass,provisional
+wilson_lake,peak,109.35,0.18571428571428733,configured first-pass d13C nadir anchor,zachos_2006_wilson_bass,provisional
+wilson_lake,recovery,106.5,1.0,configured first-pass recovery anchor,zachos_2006_wilson_bass,provisional
+bass_river,onset,358.8,0.0,configured first-pass CIE anchor from published Bass River PETM interval,cramer_1999_bass,provisional
+bass_river,peak,358.2,0.13043478260869995,configured first-pass d13C nadir anchor,cramer_1999_bass,provisional
+bass_river,recovery,354.2,1.0,configured first-pass recovery anchor,cramer_1999_bass,provisional
+south_dover_bridge,onset,204.0,0.0,configured first-pass CIE anchor from Doubrawa et al. 2022 SDB interval,doubrawa_2022_pangaea_bundle,provisional
+south_dover_bridge,peak,201.8,0.11578947368420993,configured first-pass d13C nadir anchor,doubrawa_2022_pangaea_bundle,provisional
+south_dover_bridge,recovery,185.0,1.0,configured first-pass recovery anchor,doubrawa_2022_pangaea_bundle,provisional

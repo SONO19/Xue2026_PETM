@@ -1,0 +1,9 @@
+source,k,regime,start_depth_m,end_depth_m,n_depths,boundary_depth_m,distance_to_72_m
+custom_ordered_partition,5,3,72.5,104.95,650,72.5,0.5
+custom_ordered_partition,5,2,45.5,72.45,540,45.5,26.5
+custom_ordered_partition,5,4,105,114.7,195,105,33
+custom_ordered_partition,5,5,114.75,124.9,201,114.75,42.75
+rioja_CONISS,5,3,72.60000000000001,104.95,648,72.60000000000001,0.6000000000000085
+rioja_CONISS,5,2,47.45,72.55,503,47.45,24.549999999999997
+rioja_CONISS,5,4,105,116.6,233,105,33
+rioja_CONISS,5,5,116.65,124.9,163,116.65,44.650000000000006

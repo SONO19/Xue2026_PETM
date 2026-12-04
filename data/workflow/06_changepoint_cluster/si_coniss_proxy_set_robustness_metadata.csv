@@ -1,0 +1,6 @@
+proxy_set,proxy_set_label,k,n_depths,n_variables,boundary_depths_m
+primary_four,Primary four: PC1 + Ti/Ca + Rb/Sr + Ca/Sr,5,2367,4,45.55; 72.60; 105.00; 114.90
+inorganic_ms,Inorganic + scan MS,5,2367,4,45.55; 72.60; 105.20; 116.65
+ca_fe_alternate,Ca/Fe alternate + scan MS,5,2367,4,47.45; 72.60; 105.20; 114.80
+k_ca_expanded,K/Ca expanded + scan MS,5,2367,5,47.45; 72.60; 105.00; 116.65
+full_supporting,Primary plus supporting proxies,5,2367,7,47.45; 72.60; 105.00; 116.65

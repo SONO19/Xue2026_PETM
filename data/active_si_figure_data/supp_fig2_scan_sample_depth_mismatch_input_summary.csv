@@ -1,0 +1,12 @@
+metric,value
+scan_rows_total,34193.0
+ams_rows_total,293.0
+scan_depth_min_m,-0.00040909504793371
+scan_depth_max_m,150.637113721515
+ams_depth_min_m,0.0
+ams_depth_max_m,150.29
+direct_pearson_6.45_125,0.5952236143147109
+direct_spearman_6.45_125,0.5837349885134075
+direct_pearson_65_78,0.3935571215859285
+n_ams_6.45_125,235.0
+n_ams_65_78,25.0

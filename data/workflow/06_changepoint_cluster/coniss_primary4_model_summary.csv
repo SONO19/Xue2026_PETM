@@ -1,0 +1,8 @@
+proxy_set,proxy_set_label,k,n_depths,n_variables,sse,bic,boundary_depths
+primary_four,Primary four: PC1 + Ti/Ca + Rb/Sr + Ca/Sr,2,2367,4,4993.810716616259,-5974.452779760903,72.60
+primary_four,Primary four: PC1 + Ti/Ca + Rb/Sr + Ca/Sr,3,2367,4,2307.2497456849046,-13239.32490737335,72.60; 105.00
+primary_four,Primary four: PC1 + Ti/Ca + Rb/Sr + Ca/Sr,4,2367,4,1584.3846713905539,-16752.19012961062,45.55; 72.60; 105.00
+primary_four,Primary four: PC1 + Ti/Ca + Rb/Sr + Ca/Sr,5,2367,4,1392.9746728848504,-17925.460308867587,45.55; 72.60; 105.00; 114.90
+primary_four,Primary four: PC1 + Ti/Ca + Rb/Sr + Ca/Sr,6,2367,4,1322.1108253170719,-18374.024624650734,45.55; 61.90; 72.60; 105.00; 114.90
+primary_four,Primary four: PC1 + Ti/Ca + Rb/Sr + Ca/Sr,7,2367,4,1234.7138867409533,-18975.765590721843,45.55; 61.90; 72.60; 94.45; 105.00; 114.90
+primary_four,Primary four: PC1 + Ti/Ca + Rb/Sr + Ca/Sr,8,2367,4,1176.9454953722397,-19383.663047761616,11.25; 45.55; 61.90; 72.60; 94.45; 105.00; 114.90

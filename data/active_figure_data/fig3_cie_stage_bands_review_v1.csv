@@ -1,0 +1,11 @@
+display_order,temporal_order_old_to_young,stage,stage_short,top_depth_m,base_depth_m,carbonate_d13c_definition,fill,mid_depth_m,label
+1,5,CIE recovery,Recovery,65.1,69.6,Post-peak rebound and recovery toward near-background values in the younger shallower interval; shallow end retained as a sample-nearest working boundary.,#d9ead3,67.35,"Recovery
+69.6->65.1 m"
+2,4,CIE core,Core,69.6,71.6,"Sustained low-value interval above the nadir; retained as a sample-nearest working boundary pending isotope-collaborator review.",#f6e7b7,70.6,"Core
+71.6->69.6 m"
+3,3,CIE peak,Peak,71.6,72.5,"Peak interval bracketing the whole-rock carbonate d13C nadir at P1-142, 72.15 m; deep boundary revised from 72.30 to 72.50 m using the rounded midpoint between P1-142 and P1-144.",#f3b7a7,72.05,"Peak
+72.5->71.6 m"
+4,2,CIE onset,Onset,72.5,73.0,CIE onset interval between the pre-onset boundary and the revised peak interval boundary.,#fdd9a8,72.75,"Onset
+73.0->72.5 m"
+5,1,POE,POE,73.0,77.0,Operational pre-onset approach interval from 77 to 73 m; retained for Fig3 display pending isotope-collaborator review.,#dbe9f6,75.0,"POE
+77.0->73.0 m"

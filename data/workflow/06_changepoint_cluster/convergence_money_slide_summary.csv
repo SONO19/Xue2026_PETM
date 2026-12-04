@@ -1,0 +1,5 @@
+method,depth_m,range_start_m,range_end_m,label,kind,color
+DTW-corrected proxy co-response,72.0,71.5,72.5,multi-proxy jump near 72.0 m; Route B ±0.5 m,interval,"(15, 118, 110)"
+Single-proxy changepoints,72.55,72.5,72.55,PELT mean MBIC: 72.50-72.55 m,range,"(180, 83, 42)"
+Ordered clustering,72.5,72.5,72.5,regime boundary at 72.50 m,point,"(37, 99, 235)"
+RQA structure change,71.9,71.9,71.9,RQA window closest to 72 m: center 71.90 m,point,"(6, 78, 59)"

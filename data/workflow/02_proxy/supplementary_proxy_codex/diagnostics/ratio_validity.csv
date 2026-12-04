@@ -1,0 +1,14 @@
+ratio,numerator,denominator,total_rows,finite_pairs,positive_pairs,finite_ln_rows,nonpositive_or_missing_rows
+Fe/Al,Fe,Al,2398,2398,2398,2398,0
+K/Rb,K,Rb,2398,2398,2398,2398,0
+Si/Al,Si,Al,2398,2398,2398,2398,0
+Zr/Rb,Zr,Rb,2398,2398,2398,2398,0
+Ti/Zr,Ti,Zr,2398,2398,2398,2398,0
+Ti/Al,Ti,Al,2398,2398,2398,2398,0
+Ca/Ti,Ca,Ti,2398,2398,2398,2398,0
+Sr/Ba,Sr,Ba,2398,2398,2274,2274,124
+Cu/Al,Cu,Al,2398,2398,2398,2398,0
+Cu/Ti,Cu,Ti,2398,2398,2398,2398,0
+Cu/Fe,Cu,Fe,2398,2398,2398,2398,0
+Cu/Ca,Cu,Ca,2398,2398,2398,2398,0
+Cu/Sr,Cu,Sr,2398,2398,2398,2398,0

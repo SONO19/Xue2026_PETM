@@ -1,0 +1,10 @@
+proxy,label,depth,analysis,color
+log10(Ti/Ca),Ti/Ca,72.55,standardized,#75682a
+log10(Rb/Sr),Rb/Sr,72.5,standardized,#2f7f82
+log10(Ca/Sr),Ca/Sr,72.55,standardized,#4a7c35
+MS scan (z),Scan MS,74.65,standardized,#424242
+PC1 original,PC1,72.55,standardized,#4b80d0
+log10(Ti/Ca),Ti/Ca,72.55,raw proxy,#75682a
+log10(Rb/Sr),Rb/Sr,72.55,raw proxy,#2f7f82
+log10(Ca/Sr),Ca/Sr,72.9,raw proxy,#4a7c35
+PC1 original,PC1,72.55,raw proxy,#4b80d0

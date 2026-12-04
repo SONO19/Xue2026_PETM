@@ -1,0 +1,10 @@
+path,exists,size_bytes,non_empty
+outputs/paper1_workflow/02_proxy/supplementary_proxy_codex/feal_diagnostic_summary.md,True,1887,True
+outputs/paper1_workflow/02_proxy/supplementary_proxy_codex/krb_changepoint_summary.md,True,2261,True
+outputs/paper1_workflow/02_proxy/supplementary_proxy_codex/differential_diagnosis_summary.md,True,1910,True
+outputs/paper1_workflow/02_proxy/supplementary_proxy_codex/supplementary_proxies_summary.md,True,3007,True
+outputs/paper1_workflow/02_proxy/supplementary_proxy_codex/figs/feal_profile.pdf,True,26908,True
+outputs/paper1_workflow/02_proxy/supplementary_proxy_codex/figs/krb_profile_changepoint.pdf,True,38435,True
+outputs/paper1_workflow/02_proxy/supplementary_proxy_codex/figs/krb_persistence.pdf,True,20710,True
+outputs/paper1_workflow/02_proxy/supplementary_proxy_codex/figs/differential_diagnosis.pdf,True,30964,True
+outputs/paper1_workflow/02_proxy/supplementary_proxy_codex/diagnostics/mcmc_summary.csv,True,3159,True

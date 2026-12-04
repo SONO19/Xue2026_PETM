@@ -1,0 +1,756 @@
+step,display_step,depth_mid,n_removed,color
+cps total,cps total,0.5,4,#6f6f6f
+cps total,cps total,1.5,2,#6f6f6f
+cps total,cps total,2.5,3,#6f6f6f
+cps total,cps total,3.5,0,#6f6f6f
+cps total,cps total,4.5,0,#6f6f6f
+cps total,cps total,5.5,0,#6f6f6f
+cps total,cps total,6.5,1,#6f6f6f
+cps total,cps total,7.5,1,#6f6f6f
+cps total,cps total,8.5,1,#6f6f6f
+cps total,cps total,9.5,1,#6f6f6f
+cps total,cps total,10.5,0,#6f6f6f
+cps total,cps total,11.5,1,#6f6f6f
+cps total,cps total,12.5,1,#6f6f6f
+cps total,cps total,13.5,2,#6f6f6f
+cps total,cps total,14.5,0,#6f6f6f
+cps total,cps total,15.5,3,#6f6f6f
+cps total,cps total,16.5,0,#6f6f6f
+cps total,cps total,17.5,3,#6f6f6f
+cps total,cps total,18.5,1,#6f6f6f
+cps total,cps total,19.5,0,#6f6f6f
+cps total,cps total,20.5,0,#6f6f6f
+cps total,cps total,21.5,0,#6f6f6f
+cps total,cps total,22.5,0,#6f6f6f
+cps total,cps total,23.5,0,#6f6f6f
+cps total,cps total,24.5,2,#6f6f6f
+cps total,cps total,25.5,0,#6f6f6f
+cps total,cps total,26.5,0,#6f6f6f
+cps total,cps total,27.5,1,#6f6f6f
+cps total,cps total,28.5,1,#6f6f6f
+cps total,cps total,29.5,2,#6f6f6f
+cps total,cps total,30.5,1,#6f6f6f
+cps total,cps total,31.5,2,#6f6f6f
+cps total,cps total,32.5,1,#6f6f6f
+cps total,cps total,33.5,3,#6f6f6f
+cps total,cps total,34.5,0,#6f6f6f
+cps total,cps total,35.5,0,#6f6f6f
+cps total,cps total,36.5,0,#6f6f6f
+cps total,cps total,37.5,0,#6f6f6f
+cps total,cps total,38.5,0,#6f6f6f
+cps total,cps total,39.5,0,#6f6f6f
+cps total,cps total,40.5,2,#6f6f6f
+cps total,cps total,41.5,2,#6f6f6f
+cps total,cps total,42.5,0,#6f6f6f
+cps total,cps total,43.5,0,#6f6f6f
+cps total,cps total,44.5,1,#6f6f6f
+cps total,cps total,45.5,2,#6f6f6f
+cps total,cps total,46.5,0,#6f6f6f
+cps total,cps total,47.5,6,#6f6f6f
+cps total,cps total,48.5,0,#6f6f6f
+cps total,cps total,49.5,1,#6f6f6f
+cps total,cps total,50.5,0,#6f6f6f
+cps total,cps total,51.5,0,#6f6f6f
+cps total,cps total,52.5,0,#6f6f6f
+cps total,cps total,53.5,0,#6f6f6f
+cps total,cps total,54.5,0,#6f6f6f
+cps total,cps total,55.5,1,#6f6f6f
+cps total,cps total,56.5,0,#6f6f6f
+cps total,cps total,57.5,4,#6f6f6f
+cps total,cps total,58.5,1,#6f6f6f
+cps total,cps total,59.5,1,#6f6f6f
+cps total,cps total,60.5,0,#6f6f6f
+cps total,cps total,61.5,2,#6f6f6f
+cps total,cps total,62.5,0,#6f6f6f
+cps total,cps total,63.5,1,#6f6f6f
+cps total,cps total,64.5,0,#6f6f6f
+cps total,cps total,65.5,1,#6f6f6f
+cps total,cps total,66.5,0,#6f6f6f
+cps total,cps total,67.5,0,#6f6f6f
+cps total,cps total,68.5,0,#6f6f6f
+cps total,cps total,69.5,1,#6f6f6f
+cps total,cps total,70.5,4,#6f6f6f
+cps total,cps total,71.5,2,#6f6f6f
+cps total,cps total,72.5,3,#6f6f6f
+cps total,cps total,73.5,13,#6f6f6f
+cps total,cps total,74.5,3,#6f6f6f
+cps total,cps total,75.5,2,#6f6f6f
+cps total,cps total,76.5,1,#6f6f6f
+cps total,cps total,77.5,2,#6f6f6f
+cps total,cps total,78.5,2,#6f6f6f
+cps total,cps total,79.5,0,#6f6f6f
+cps total,cps total,80.5,3,#6f6f6f
+cps total,cps total,81.5,1,#6f6f6f
+cps total,cps total,82.5,1,#6f6f6f
+cps total,cps total,83.5,1,#6f6f6f
+cps total,cps total,84.5,2,#6f6f6f
+cps total,cps total,85.5,9,#6f6f6f
+cps total,cps total,86.5,3,#6f6f6f
+cps total,cps total,87.5,1,#6f6f6f
+cps total,cps total,88.5,7,#6f6f6f
+cps total,cps total,89.5,4,#6f6f6f
+cps total,cps total,90.5,1,#6f6f6f
+cps total,cps total,91.5,1,#6f6f6f
+cps total,cps total,92.5,1,#6f6f6f
+cps total,cps total,93.5,3,#6f6f6f
+cps total,cps total,94.5,0,#6f6f6f
+cps total,cps total,95.5,6,#6f6f6f
+cps total,cps total,96.5,4,#6f6f6f
+cps total,cps total,97.5,0,#6f6f6f
+cps total,cps total,98.5,0,#6f6f6f
+cps total,cps total,99.5,1,#6f6f6f
+cps total,cps total,100.5,1,#6f6f6f
+cps total,cps total,101.5,4,#6f6f6f
+cps total,cps total,102.5,1,#6f6f6f
+cps total,cps total,103.5,2,#6f6f6f
+cps total,cps total,104.5,8,#6f6f6f
+cps total,cps total,105.5,9,#6f6f6f
+cps total,cps total,106.5,2,#6f6f6f
+cps total,cps total,107.5,0,#6f6f6f
+cps total,cps total,108.5,8,#6f6f6f
+cps total,cps total,109.5,1,#6f6f6f
+cps total,cps total,110.5,10,#6f6f6f
+cps total,cps total,111.5,6,#6f6f6f
+cps total,cps total,112.5,1,#6f6f6f
+cps total,cps total,113.5,3,#6f6f6f
+cps total,cps total,114.5,0,#6f6f6f
+cps total,cps total,115.5,0,#6f6f6f
+cps total,cps total,116.5,0,#6f6f6f
+cps total,cps total,117.5,1,#6f6f6f
+cps total,cps total,118.5,3,#6f6f6f
+cps total,cps total,119.5,2,#6f6f6f
+cps total,cps total,120.5,15,#6f6f6f
+cps total,cps total,121.5,1,#6f6f6f
+cps total,cps total,122.5,10,#6f6f6f
+cps total,cps total,123.5,0,#6f6f6f
+cps total,cps total,124.5,9,#6f6f6f
+cps total,cps total,125.5,2,#6f6f6f
+cps total,cps total,126.5,7,#6f6f6f
+cps total,cps total,127.5,0,#6f6f6f
+cps total,cps total,128.5,2,#6f6f6f
+cps total,cps total,129.5,0,#6f6f6f
+cps total,cps total,130.5,3,#6f6f6f
+cps total,cps total,131.5,0,#6f6f6f
+cps total,cps total,132.5,3,#6f6f6f
+cps total,cps total,133.5,0,#6f6f6f
+cps total,cps total,134.5,15,#6f6f6f
+cps total,cps total,135.5,2,#6f6f6f
+cps total,cps total,136.5,5,#6f6f6f
+cps total,cps total,137.5,1,#6f6f6f
+cps total,cps total,138.5,61,#6f6f6f
+cps total,cps total,139.5,14,#6f6f6f
+cps total,cps total,140.5,5,#6f6f6f
+cps total,cps total,141.5,5,#6f6f6f
+cps total,cps total,142.5,4,#6f6f6f
+cps total,cps total,143.5,3,#6f6f6f
+cps total,cps total,144.5,12,#6f6f6f
+cps total,cps total,145.5,7,#6f6f6f
+cps total,cps total,146.5,5,#6f6f6f
+cps total,cps total,147.5,7,#6f6f6f
+cps total,cps total,148.5,23,#6f6f6f
+cps total,cps total,149.5,6,#6f6f6f
+cps total,cps total,150.5,24,#6f6f6f
+MSE > 5,MSE,0.5,232,#b65a3a
+MSE > 5,MSE,1.5,125,#b65a3a
+MSE > 5,MSE,2.5,59,#b65a3a
+MSE > 5,MSE,3.5,57,#b65a3a
+MSE > 5,MSE,4.5,139,#b65a3a
+MSE > 5,MSE,5.5,67,#b65a3a
+MSE > 5,MSE,6.5,3,#b65a3a
+MSE > 5,MSE,7.5,14,#b65a3a
+MSE > 5,MSE,8.5,0,#b65a3a
+MSE > 5,MSE,9.5,10,#b65a3a
+MSE > 5,MSE,10.5,7,#b65a3a
+MSE > 5,MSE,11.5,3,#b65a3a
+MSE > 5,MSE,12.5,6,#b65a3a
+MSE > 5,MSE,13.5,0,#b65a3a
+MSE > 5,MSE,14.5,3,#b65a3a
+MSE > 5,MSE,15.5,2,#b65a3a
+MSE > 5,MSE,16.5,10,#b65a3a
+MSE > 5,MSE,17.5,14,#b65a3a
+MSE > 5,MSE,18.5,3,#b65a3a
+MSE > 5,MSE,19.5,5,#b65a3a
+MSE > 5,MSE,20.5,0,#b65a3a
+MSE > 5,MSE,21.5,2,#b65a3a
+MSE > 5,MSE,22.5,1,#b65a3a
+MSE > 5,MSE,23.5,3,#b65a3a
+MSE > 5,MSE,24.5,0,#b65a3a
+MSE > 5,MSE,25.5,2,#b65a3a
+MSE > 5,MSE,26.5,0,#b65a3a
+MSE > 5,MSE,27.5,2,#b65a3a
+MSE > 5,MSE,28.5,0,#b65a3a
+MSE > 5,MSE,29.5,7,#b65a3a
+MSE > 5,MSE,30.5,2,#b65a3a
+MSE > 5,MSE,31.5,2,#b65a3a
+MSE > 5,MSE,32.5,7,#b65a3a
+MSE > 5,MSE,33.5,3,#b65a3a
+MSE > 5,MSE,34.5,13,#b65a3a
+MSE > 5,MSE,35.5,16,#b65a3a
+MSE > 5,MSE,36.5,5,#b65a3a
+MSE > 5,MSE,37.5,7,#b65a3a
+MSE > 5,MSE,38.5,0,#b65a3a
+MSE > 5,MSE,39.5,0,#b65a3a
+MSE > 5,MSE,40.5,2,#b65a3a
+MSE > 5,MSE,41.5,0,#b65a3a
+MSE > 5,MSE,42.5,0,#b65a3a
+MSE > 5,MSE,43.5,0,#b65a3a
+MSE > 5,MSE,44.5,0,#b65a3a
+MSE > 5,MSE,45.5,4,#b65a3a
+MSE > 5,MSE,46.5,0,#b65a3a
+MSE > 5,MSE,47.5,3,#b65a3a
+MSE > 5,MSE,48.5,0,#b65a3a
+MSE > 5,MSE,49.5,0,#b65a3a
+MSE > 5,MSE,50.5,0,#b65a3a
+MSE > 5,MSE,51.5,0,#b65a3a
+MSE > 5,MSE,52.5,0,#b65a3a
+MSE > 5,MSE,53.5,0,#b65a3a
+MSE > 5,MSE,54.5,2,#b65a3a
+MSE > 5,MSE,55.5,0,#b65a3a
+MSE > 5,MSE,56.5,1,#b65a3a
+MSE > 5,MSE,57.5,0,#b65a3a
+MSE > 5,MSE,58.5,1,#b65a3a
+MSE > 5,MSE,59.5,0,#b65a3a
+MSE > 5,MSE,60.5,1,#b65a3a
+MSE > 5,MSE,61.5,3,#b65a3a
+MSE > 5,MSE,62.5,2,#b65a3a
+MSE > 5,MSE,63.5,0,#b65a3a
+MSE > 5,MSE,64.5,1,#b65a3a
+MSE > 5,MSE,65.5,22,#b65a3a
+MSE > 5,MSE,66.5,0,#b65a3a
+MSE > 5,MSE,67.5,0,#b65a3a
+MSE > 5,MSE,68.5,1,#b65a3a
+MSE > 5,MSE,69.5,0,#b65a3a
+MSE > 5,MSE,70.5,0,#b65a3a
+MSE > 5,MSE,71.5,0,#b65a3a
+MSE > 5,MSE,72.5,0,#b65a3a
+MSE > 5,MSE,73.5,0,#b65a3a
+MSE > 5,MSE,74.5,0,#b65a3a
+MSE > 5,MSE,75.5,0,#b65a3a
+MSE > 5,MSE,76.5,0,#b65a3a
+MSE > 5,MSE,77.5,0,#b65a3a
+MSE > 5,MSE,78.5,0,#b65a3a
+MSE > 5,MSE,79.5,0,#b65a3a
+MSE > 5,MSE,80.5,0,#b65a3a
+MSE > 5,MSE,81.5,0,#b65a3a
+MSE > 5,MSE,82.5,0,#b65a3a
+MSE > 5,MSE,83.5,0,#b65a3a
+MSE > 5,MSE,84.5,0,#b65a3a
+MSE > 5,MSE,85.5,0,#b65a3a
+MSE > 5,MSE,86.5,0,#b65a3a
+MSE > 5,MSE,87.5,0,#b65a3a
+MSE > 5,MSE,88.5,0,#b65a3a
+MSE > 5,MSE,89.5,0,#b65a3a
+MSE > 5,MSE,90.5,1,#b65a3a
+MSE > 5,MSE,91.5,0,#b65a3a
+MSE > 5,MSE,92.5,0,#b65a3a
+MSE > 5,MSE,93.5,0,#b65a3a
+MSE > 5,MSE,94.5,0,#b65a3a
+MSE > 5,MSE,95.5,2,#b65a3a
+MSE > 5,MSE,96.5,0,#b65a3a
+MSE > 5,MSE,97.5,0,#b65a3a
+MSE > 5,MSE,98.5,0,#b65a3a
+MSE > 5,MSE,99.5,0,#b65a3a
+MSE > 5,MSE,100.5,5,#b65a3a
+MSE > 5,MSE,101.5,0,#b65a3a
+MSE > 5,MSE,102.5,0,#b65a3a
+MSE > 5,MSE,103.5,0,#b65a3a
+MSE > 5,MSE,104.5,1,#b65a3a
+MSE > 5,MSE,105.5,15,#b65a3a
+MSE > 5,MSE,106.5,0,#b65a3a
+MSE > 5,MSE,107.5,3,#b65a3a
+MSE > 5,MSE,108.5,0,#b65a3a
+MSE > 5,MSE,109.5,0,#b65a3a
+MSE > 5,MSE,110.5,0,#b65a3a
+MSE > 5,MSE,111.5,0,#b65a3a
+MSE > 5,MSE,112.5,0,#b65a3a
+MSE > 5,MSE,113.5,0,#b65a3a
+MSE > 5,MSE,114.5,0,#b65a3a
+MSE > 5,MSE,115.5,0,#b65a3a
+MSE > 5,MSE,116.5,1,#b65a3a
+MSE > 5,MSE,117.5,0,#b65a3a
+MSE > 5,MSE,118.5,0,#b65a3a
+MSE > 5,MSE,119.5,0,#b65a3a
+MSE > 5,MSE,120.5,0,#b65a3a
+MSE > 5,MSE,121.5,0,#b65a3a
+MSE > 5,MSE,122.5,0,#b65a3a
+MSE > 5,MSE,123.5,0,#b65a3a
+MSE > 5,MSE,124.5,133,#b65a3a
+MSE > 5,MSE,125.5,265,#b65a3a
+MSE > 5,MSE,126.5,298,#b65a3a
+MSE > 5,MSE,127.5,218,#b65a3a
+MSE > 5,MSE,128.5,315,#b65a3a
+MSE > 5,MSE,129.5,274,#b65a3a
+MSE > 5,MSE,130.5,304,#b65a3a
+MSE > 5,MSE,131.5,258,#b65a3a
+MSE > 5,MSE,132.5,256,#b65a3a
+MSE > 5,MSE,133.5,297,#b65a3a
+MSE > 5,MSE,134.5,291,#b65a3a
+MSE > 5,MSE,135.5,270,#b65a3a
+MSE > 5,MSE,136.5,313,#b65a3a
+MSE > 5,MSE,137.5,331,#b65a3a
+MSE > 5,MSE,138.5,251,#b65a3a
+MSE > 5,MSE,139.5,145,#b65a3a
+MSE > 5,MSE,140.5,157,#b65a3a
+MSE > 5,MSE,141.5,162,#b65a3a
+MSE > 5,MSE,142.5,240,#b65a3a
+MSE > 5,MSE,143.5,268,#b65a3a
+MSE > 5,MSE,144.5,314,#b65a3a
+MSE > 5,MSE,145.5,309,#b65a3a
+MSE > 5,MSE,146.5,301,#b65a3a
+MSE > 5,MSE,147.5,307,#b65a3a
+MSE > 5,MSE,148.5,289,#b65a3a
+MSE > 5,MSE,149.5,234,#b65a3a
+MSE > 5,MSE,150.5,70,#b65a3a
+|surface slope| > 0.1,surface slope,0.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,1.5,3,#4b80d0
+|surface slope| > 0.1,surface slope,2.5,3,#4b80d0
+|surface slope| > 0.1,surface slope,3.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,4.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,5.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,6.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,7.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,8.5,3,#4b80d0
+|surface slope| > 0.1,surface slope,9.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,10.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,11.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,12.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,13.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,14.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,15.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,16.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,17.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,18.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,19.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,20.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,21.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,22.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,23.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,24.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,25.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,26.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,27.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,28.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,29.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,30.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,31.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,32.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,33.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,34.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,35.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,36.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,37.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,38.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,39.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,40.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,41.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,42.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,43.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,44.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,45.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,46.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,47.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,48.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,49.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,50.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,51.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,52.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,53.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,54.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,55.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,56.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,57.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,58.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,59.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,60.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,61.5,3,#4b80d0
+|surface slope| > 0.1,surface slope,62.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,63.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,64.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,65.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,66.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,67.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,68.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,69.5,4,#4b80d0
+|surface slope| > 0.1,surface slope,70.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,71.5,7,#4b80d0
+|surface slope| > 0.1,surface slope,72.5,11,#4b80d0
+|surface slope| > 0.1,surface slope,73.5,14,#4b80d0
+|surface slope| > 0.1,surface slope,74.5,5,#4b80d0
+|surface slope| > 0.1,surface slope,75.5,6,#4b80d0
+|surface slope| > 0.1,surface slope,76.5,4,#4b80d0
+|surface slope| > 0.1,surface slope,77.5,5,#4b80d0
+|surface slope| > 0.1,surface slope,78.5,7,#4b80d0
+|surface slope| > 0.1,surface slope,79.5,3,#4b80d0
+|surface slope| > 0.1,surface slope,80.5,3,#4b80d0
+|surface slope| > 0.1,surface slope,81.5,3,#4b80d0
+|surface slope| > 0.1,surface slope,82.5,4,#4b80d0
+|surface slope| > 0.1,surface slope,83.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,84.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,85.5,5,#4b80d0
+|surface slope| > 0.1,surface slope,86.5,7,#4b80d0
+|surface slope| > 0.1,surface slope,87.5,4,#4b80d0
+|surface slope| > 0.1,surface slope,88.5,4,#4b80d0
+|surface slope| > 0.1,surface slope,89.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,90.5,3,#4b80d0
+|surface slope| > 0.1,surface slope,91.5,3,#4b80d0
+|surface slope| > 0.1,surface slope,92.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,93.5,5,#4b80d0
+|surface slope| > 0.1,surface slope,94.5,3,#4b80d0
+|surface slope| > 0.1,surface slope,95.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,96.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,97.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,98.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,99.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,100.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,101.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,102.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,103.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,104.5,4,#4b80d0
+|surface slope| > 0.1,surface slope,105.5,8,#4b80d0
+|surface slope| > 0.1,surface slope,106.5,3,#4b80d0
+|surface slope| > 0.1,surface slope,107.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,108.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,109.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,110.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,111.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,112.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,113.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,114.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,115.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,116.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,117.5,3,#4b80d0
+|surface slope| > 0.1,surface slope,118.5,4,#4b80d0
+|surface slope| > 0.1,surface slope,119.5,5,#4b80d0
+|surface slope| > 0.1,surface slope,120.5,4,#4b80d0
+|surface slope| > 0.1,surface slope,121.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,122.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,123.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,124.5,3,#4b80d0
+|surface slope| > 0.1,surface slope,125.5,3,#4b80d0
+|surface slope| > 0.1,surface slope,126.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,127.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,128.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,129.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,130.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,131.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,132.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,133.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,134.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,135.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,136.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,137.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,138.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,139.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,140.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,141.5,3,#4b80d0
+|surface slope| > 0.1,surface slope,142.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,143.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,144.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,145.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,146.5,1,#4b80d0
+|surface slope| > 0.1,surface slope,147.5,0,#4b80d0
+|surface slope| > 0.1,surface slope,148.5,2,#4b80d0
+|surface slope| > 0.1,surface slope,149.5,3,#4b80d0
+|surface slope| > 0.1,surface slope,150.5,1,#4b80d0
+Ar,Ar,0.5,4,#2f7f82
+Ar,Ar,1.5,39,#2f7f82
+Ar,Ar,2.5,66,#2f7f82
+Ar,Ar,3.5,61,#2f7f82
+Ar,Ar,4.5,64,#2f7f82
+Ar,Ar,5.5,19,#2f7f82
+Ar,Ar,6.5,4,#2f7f82
+Ar,Ar,7.5,2,#2f7f82
+Ar,Ar,8.5,0,#2f7f82
+Ar,Ar,9.5,0,#2f7f82
+Ar,Ar,10.5,3,#2f7f82
+Ar,Ar,11.5,1,#2f7f82
+Ar,Ar,12.5,0,#2f7f82
+Ar,Ar,13.5,0,#2f7f82
+Ar,Ar,14.5,0,#2f7f82
+Ar,Ar,15.5,1,#2f7f82
+Ar,Ar,16.5,0,#2f7f82
+Ar,Ar,17.5,0,#2f7f82
+Ar,Ar,18.5,0,#2f7f82
+Ar,Ar,19.5,0,#2f7f82
+Ar,Ar,20.5,0,#2f7f82
+Ar,Ar,21.5,0,#2f7f82
+Ar,Ar,22.5,0,#2f7f82
+Ar,Ar,23.5,0,#2f7f82
+Ar,Ar,24.5,0,#2f7f82
+Ar,Ar,25.5,0,#2f7f82
+Ar,Ar,26.5,0,#2f7f82
+Ar,Ar,27.5,0,#2f7f82
+Ar,Ar,28.5,0,#2f7f82
+Ar,Ar,29.5,1,#2f7f82
+Ar,Ar,30.5,0,#2f7f82
+Ar,Ar,31.5,0,#2f7f82
+Ar,Ar,32.5,1,#2f7f82
+Ar,Ar,33.5,2,#2f7f82
+Ar,Ar,34.5,1,#2f7f82
+Ar,Ar,35.5,0,#2f7f82
+Ar,Ar,36.5,2,#2f7f82
+Ar,Ar,37.5,0,#2f7f82
+Ar,Ar,38.5,0,#2f7f82
+Ar,Ar,39.5,1,#2f7f82
+Ar,Ar,40.5,0,#2f7f82
+Ar,Ar,41.5,0,#2f7f82
+Ar,Ar,42.5,0,#2f7f82
+Ar,Ar,43.5,0,#2f7f82
+Ar,Ar,44.5,0,#2f7f82
+Ar,Ar,45.5,0,#2f7f82
+Ar,Ar,46.5,0,#2f7f82
+Ar,Ar,47.5,5,#2f7f82
+Ar,Ar,48.5,0,#2f7f82
+Ar,Ar,49.5,1,#2f7f82
+Ar,Ar,50.5,0,#2f7f82
+Ar,Ar,51.5,1,#2f7f82
+Ar,Ar,52.5,0,#2f7f82
+Ar,Ar,53.5,0,#2f7f82
+Ar,Ar,54.5,0,#2f7f82
+Ar,Ar,55.5,2,#2f7f82
+Ar,Ar,56.5,1,#2f7f82
+Ar,Ar,57.5,2,#2f7f82
+Ar,Ar,58.5,1,#2f7f82
+Ar,Ar,59.5,1,#2f7f82
+Ar,Ar,60.5,0,#2f7f82
+Ar,Ar,61.5,2,#2f7f82
+Ar,Ar,62.5,16,#2f7f82
+Ar,Ar,63.5,9,#2f7f82
+Ar,Ar,64.5,27,#2f7f82
+Ar,Ar,65.5,61,#2f7f82
+Ar,Ar,66.5,5,#2f7f82
+Ar,Ar,67.5,6,#2f7f82
+Ar,Ar,68.5,4,#2f7f82
+Ar,Ar,69.5,2,#2f7f82
+Ar,Ar,70.5,0,#2f7f82
+Ar,Ar,71.5,8,#2f7f82
+Ar,Ar,72.5,4,#2f7f82
+Ar,Ar,73.5,18,#2f7f82
+Ar,Ar,74.5,2,#2f7f82
+Ar,Ar,75.5,2,#2f7f82
+Ar,Ar,76.5,4,#2f7f82
+Ar,Ar,77.5,8,#2f7f82
+Ar,Ar,78.5,2,#2f7f82
+Ar,Ar,79.5,1,#2f7f82
+Ar,Ar,80.5,2,#2f7f82
+Ar,Ar,81.5,0,#2f7f82
+Ar,Ar,82.5,0,#2f7f82
+Ar,Ar,83.5,0,#2f7f82
+Ar,Ar,84.5,0,#2f7f82
+Ar,Ar,85.5,2,#2f7f82
+Ar,Ar,86.5,0,#2f7f82
+Ar,Ar,87.5,1,#2f7f82
+Ar,Ar,88.5,0,#2f7f82
+Ar,Ar,89.5,1,#2f7f82
+Ar,Ar,90.5,2,#2f7f82
+Ar,Ar,91.5,0,#2f7f82
+Ar,Ar,92.5,0,#2f7f82
+Ar,Ar,93.5,5,#2f7f82
+Ar,Ar,94.5,6,#2f7f82
+Ar,Ar,95.5,0,#2f7f82
+Ar,Ar,96.5,1,#2f7f82
+Ar,Ar,97.5,0,#2f7f82
+Ar,Ar,98.5,0,#2f7f82
+Ar,Ar,99.5,11,#2f7f82
+Ar,Ar,100.5,0,#2f7f82
+Ar,Ar,101.5,0,#2f7f82
+Ar,Ar,102.5,0,#2f7f82
+Ar,Ar,103.5,7,#2f7f82
+Ar,Ar,104.5,0,#2f7f82
+Ar,Ar,105.5,4,#2f7f82
+Ar,Ar,106.5,20,#2f7f82
+Ar,Ar,107.5,7,#2f7f82
+Ar,Ar,108.5,5,#2f7f82
+Ar,Ar,109.5,1,#2f7f82
+Ar,Ar,110.5,4,#2f7f82
+Ar,Ar,111.5,6,#2f7f82
+Ar,Ar,112.5,1,#2f7f82
+Ar,Ar,113.5,2,#2f7f82
+Ar,Ar,114.5,22,#2f7f82
+Ar,Ar,115.5,27,#2f7f82
+Ar,Ar,116.5,45,#2f7f82
+Ar,Ar,117.5,21,#2f7f82
+Ar,Ar,118.5,0,#2f7f82
+Ar,Ar,119.5,7,#2f7f82
+Ar,Ar,120.5,23,#2f7f82
+Ar,Ar,121.5,55,#2f7f82
+Ar,Ar,122.5,33,#2f7f82
+Ar,Ar,123.5,2,#2f7f82
+Ar,Ar,124.5,93,#2f7f82
+Ar,Ar,125.5,28,#2f7f82
+Ar,Ar,126.5,2,#2f7f82
+Ar,Ar,127.5,89,#2f7f82
+Ar,Ar,128.5,4,#2f7f82
+Ar,Ar,129.5,4,#2f7f82
+Ar,Ar,130.5,5,#2f7f82
+Ar,Ar,131.5,40,#2f7f82
+Ar,Ar,132.5,21,#2f7f82
+Ar,Ar,133.5,19,#2f7f82
+Ar,Ar,134.5,2,#2f7f82
+Ar,Ar,135.5,24,#2f7f82
+Ar,Ar,136.5,0,#2f7f82
+Ar,Ar,137.5,0,#2f7f82
+Ar,Ar,138.5,0,#2f7f82
+Ar,Ar,139.5,147,#2f7f82
+Ar,Ar,140.5,131,#2f7f82
+Ar,Ar,141.5,104,#2f7f82
+Ar,Ar,142.5,47,#2f7f82
+Ar,Ar,143.5,34,#2f7f82
+Ar,Ar,144.5,6,#2f7f82
+Ar,Ar,145.5,15,#2f7f82
+Ar,Ar,146.5,14,#2f7f82
+Ar,Ar,147.5,4,#2f7f82
+Ar,Ar,148.5,0,#2f7f82
+Ar,Ar,149.5,52,#2f7f82
+Ar,Ar,150.5,95,#2f7f82
+validity != 1,validity,0.5,0,#7a4e9d
+validity != 1,validity,1.5,0,#7a4e9d
+validity != 1,validity,2.5,0,#7a4e9d
+validity != 1,validity,3.5,0,#7a4e9d
+validity != 1,validity,4.5,0,#7a4e9d
+validity != 1,validity,5.5,0,#7a4e9d
+validity != 1,validity,6.5,0,#7a4e9d
+validity != 1,validity,7.5,0,#7a4e9d
+validity != 1,validity,8.5,0,#7a4e9d
+validity != 1,validity,9.5,0,#7a4e9d
+validity != 1,validity,10.5,0,#7a4e9d
+validity != 1,validity,11.5,0,#7a4e9d
+validity != 1,validity,12.5,1,#7a4e9d
+validity != 1,validity,13.5,1,#7a4e9d
+validity != 1,validity,14.5,0,#7a4e9d
+validity != 1,validity,15.5,0,#7a4e9d
+validity != 1,validity,16.5,0,#7a4e9d
+validity != 1,validity,17.5,0,#7a4e9d
+validity != 1,validity,18.5,0,#7a4e9d
+validity != 1,validity,19.5,0,#7a4e9d
+validity != 1,validity,20.5,0,#7a4e9d
+validity != 1,validity,21.5,0,#7a4e9d
+validity != 1,validity,22.5,0,#7a4e9d
+validity != 1,validity,23.5,0,#7a4e9d
+validity != 1,validity,24.5,0,#7a4e9d
+validity != 1,validity,25.5,0,#7a4e9d
+validity != 1,validity,26.5,0,#7a4e9d
+validity != 1,validity,27.5,0,#7a4e9d
+validity != 1,validity,28.5,0,#7a4e9d
+validity != 1,validity,29.5,0,#7a4e9d
+validity != 1,validity,30.5,0,#7a4e9d
+validity != 1,validity,31.5,0,#7a4e9d
+validity != 1,validity,32.5,1,#7a4e9d
+validity != 1,validity,33.5,0,#7a4e9d
+validity != 1,validity,34.5,0,#7a4e9d
+validity != 1,validity,35.5,0,#7a4e9d
+validity != 1,validity,36.5,0,#7a4e9d
+validity != 1,validity,37.5,2,#7a4e9d
+validity != 1,validity,38.5,0,#7a4e9d
+validity != 1,validity,39.5,0,#7a4e9d
+validity != 1,validity,40.5,0,#7a4e9d
+validity != 1,validity,41.5,1,#7a4e9d
+validity != 1,validity,42.5,0,#7a4e9d
+validity != 1,validity,43.5,1,#7a4e9d
+validity != 1,validity,44.5,0,#7a4e9d
+validity != 1,validity,45.5,0,#7a4e9d
+validity != 1,validity,46.5,0,#7a4e9d
+validity != 1,validity,47.5,0,#7a4e9d
+validity != 1,validity,48.5,0,#7a4e9d
+validity != 1,validity,49.5,1,#7a4e9d
+validity != 1,validity,50.5,0,#7a4e9d
+validity != 1,validity,51.5,0,#7a4e9d
+validity != 1,validity,52.5,0,#7a4e9d
+validity != 1,validity,53.5,0,#7a4e9d
+validity != 1,validity,54.5,0,#7a4e9d
+validity != 1,validity,55.5,0,#7a4e9d
+validity != 1,validity,56.5,1,#7a4e9d
+validity != 1,validity,57.5,0,#7a4e9d
+validity != 1,validity,58.5,1,#7a4e9d
+validity != 1,validity,59.5,0,#7a4e9d
+validity != 1,validity,60.5,0,#7a4e9d
+validity != 1,validity,61.5,0,#7a4e9d
+validity != 1,validity,62.5,0,#7a4e9d
+validity != 1,validity,63.5,0,#7a4e9d
+validity != 1,validity,64.5,0,#7a4e9d
+validity != 1,validity,65.5,0,#7a4e9d
+validity != 1,validity,66.5,0,#7a4e9d
+validity != 1,validity,67.5,2,#7a4e9d
+validity != 1,validity,68.5,0,#7a4e9d
+validity != 1,validity,69.5,0,#7a4e9d
+validity != 1,validity,70.5,0,#7a4e9d
+validity != 1,validity,71.5,4,#7a4e9d
+validity != 1,validity,72.5,0,#7a4e9d
+validity != 1,validity,73.5,5,#7a4e9d
+validity != 1,validity,74.5,2,#7a4e9d
+validity != 1,validity,75.5,4,#7a4e9d
+validity != 1,validity,76.5,0,#7a4e9d
+validity != 1,validity,77.5,1,#7a4e9d
+validity != 1,validity,78.5,0,#7a4e9d
+validity != 1,validity,79.5,0,#7a4e9d
+validity != 1,validity,80.5,3,#7a4e9d
+validity != 1,validity,81.5,0,#7a4e9d
+validity != 1,validity,82.5,2,#7a4e9d
+validity != 1,validity,83.5,1,#7a4e9d
+validity != 1,validity,84.5,0,#7a4e9d
+validity != 1,validity,85.5,5,#7a4e9d
+validity != 1,validity,86.5,4,#7a4e9d
+validity != 1,validity,87.5,1,#7a4e9d
+validity != 1,validity,88.5,0,#7a4e9d
+validity != 1,validity,89.5,1,#7a4e9d
+validity != 1,validity,90.5,0,#7a4e9d
+validity != 1,validity,91.5,1,#7a4e9d
+validity != 1,validity,92.5,2,#7a4e9d
+validity != 1,validity,93.5,0,#7a4e9d
+validity != 1,validity,94.5,2,#7a4e9d
+validity != 1,validity,95.5,1,#7a4e9d
+validity != 1,validity,96.5,0,#7a4e9d
+validity != 1,validity,97.5,2,#7a4e9d
+validity != 1,validity,98.5,2,#7a4e9d
+validity != 1,validity,99.5,0,#7a4e9d
+validity != 1,validity,100.5,0,#7a4e9d
+validity != 1,validity,101.5,0,#7a4e9d
+validity != 1,validity,102.5,4,#7a4e9d
+validity != 1,validity,103.5,5,#7a4e9d
+validity != 1,validity,104.5,1,#7a4e9d
+validity != 1,validity,105.5,1,#7a4e9d
+validity != 1,validity,106.5,0,#7a4e9d
+validity != 1,validity,107.5,0,#7a4e9d
+validity != 1,validity,108.5,0,#7a4e9d
+validity != 1,validity,109.5,0,#7a4e9d
+validity != 1,validity,110.5,1,#7a4e9d
+validity != 1,validity,111.5,0,#7a4e9d
+validity != 1,validity,112.5,3,#7a4e9d
+validity != 1,validity,113.5,0,#7a4e9d
+validity != 1,validity,114.5,0,#7a4e9d
+validity != 1,validity,115.5,0,#7a4e9d
+validity != 1,validity,116.5,0,#7a4e9d
+validity != 1,validity,117.5,0,#7a4e9d
+validity != 1,validity,118.5,0,#7a4e9d
+validity != 1,validity,119.5,0,#7a4e9d
+validity != 1,validity,120.5,0,#7a4e9d
+validity != 1,validity,121.5,1,#7a4e9d
+validity != 1,validity,122.5,0,#7a4e9d
+validity != 1,validity,123.5,0,#7a4e9d
+validity != 1,validity,124.5,0,#7a4e9d
+validity != 1,validity,125.5,0,#7a4e9d
+validity != 1,validity,126.5,0,#7a4e9d
+validity != 1,validity,127.5,0,#7a4e9d
+validity != 1,validity,128.5,0,#7a4e9d
+validity != 1,validity,129.5,0,#7a4e9d
+validity != 1,validity,130.5,0,#7a4e9d
+validity != 1,validity,131.5,0,#7a4e9d
+validity != 1,validity,132.5,0,#7a4e9d
+validity != 1,validity,133.5,0,#7a4e9d
+validity != 1,validity,134.5,0,#7a4e9d
+validity != 1,validity,135.5,0,#7a4e9d
+validity != 1,validity,136.5,0,#7a4e9d
+validity != 1,validity,137.5,0,#7a4e9d
+validity != 1,validity,138.5,0,#7a4e9d
+validity != 1,validity,139.5,0,#7a4e9d
+validity != 1,validity,140.5,0,#7a4e9d
+validity != 1,validity,141.5,0,#7a4e9d
+validity != 1,validity,142.5,0,#7a4e9d
+validity != 1,validity,143.5,0,#7a4e9d
+validity != 1,validity,144.5,0,#7a4e9d
+validity != 1,validity,145.5,0,#7a4e9d
+validity != 1,validity,146.5,0,#7a4e9d
+validity != 1,validity,147.5,0,#7a4e9d
+validity != 1,validity,148.5,0,#7a4e9d
+validity != 1,validity,149.5,0,#7a4e9d
+validity != 1,validity,150.5,0,#7a4e9d

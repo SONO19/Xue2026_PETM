@@ -1,0 +1,14 @@
+/* DATA DESCRIPTION:
+Citation:	Bralower, Timothy J; Self-Trail, Jean (2016): Abundance of Discoasters during the PETM at Bass River, Wilson Lake and South Dover Bridge [dataset publication series]. PANGAEA, https://doi.org/10.1594/PANGAEA.867405, 
+	Supplement to: Bralower, TJ; Self-Trail, J (2016): Nannoplankton malformation during the Paleocene-Eocene Thermal Maximum and its paleoecological and paleoceangraphic significance. Paleoceanography, 31, https://doi.org/10.1002/2016PA002980
+Abstract:	The Paleocene-Eocene Thermal Maximum (PETM) is characterized by a transient group of nannoplankton, belonging to the genus Discoaster. Our investigation of expanded shelf sections provides unprecedented detail of the morphology and phylogeny of the transient Discoaster during the PETM and their relationship with environmental change. We observe a much larger range of morphological variation than previously documented suggesting that the taxa belonged to a plexus of highly gradational morphotypes rather than individual species. We propose that the plexus represents malformed ecophenotypes of a single species that migrated to a deep photic zone refuge during the height of PETM warming and eutrophication. Anomalously, high rates of organic matter remineralization characterized these depths during the event and led to lower saturation levels, which caused malformation. The proposed mechanism explains the co-occurrence of malformed Discoaster with pristine species that grew in the upper photic zone; moreover, it illuminates why malformation is a rare phenomenon in the paleontological record.
+Coverage:	MEDIAN LATITUDE: 39.338147 * MEDIAN LONGITUDE: -75.161880 * SOUTH-BOUND LATITUDE: 38.746940 * WEST-BOUND LONGITUDE: -76.006940 * NORTH-BOUND LATITUDE: 39.655800 * EAST-BOUND LONGITUDE: -74.436700
+	DATE/TIME START: 1996-10-18T00:00:00 * DATE/TIME END: 2007-10-01T00:00:00
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	3 datasets
+*/
+/* TABULAR SUMMARY OF DATASETS LISTED IN THIS COLLECTION: */
+Filename	Citation of child dataset
+Bass_River_Site_discoaster.tab	Bralower, Timothy J; Self-Trail, Jean (2016): Abundance of Discoasters during the PETM at Bass River. https://doi.org/10.1594/PANGAEA.867395
+South_Dover_Bridge_discoaster.tab	Bralower, Timothy J; Self-Trail, Jean (2016): Abundance of Discoasters during the PETM at South Dover Bridge. https://doi.org/10.1594/PANGAEA.867404
+Wilson_Lake_discoaster.tab	Bralower, Timothy J; Self-Trail, Jean (2016): Abundance of Discoasters during the PETM at Wilson Lake. https://doi.org/10.1594/PANGAEA.867393

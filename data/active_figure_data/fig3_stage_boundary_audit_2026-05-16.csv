@@ -1,0 +1,7 @@
+boundary_m,current_role,nearest_sample,nearest_depth_m,nearest_offset_m,bracketing_shallow_sample,bracketing_shallow_depth_m,bracketing_deep_sample,bracketing_deep_depth_m,bracketing_midpoint_m,fig3_review_decision,comment
+65.10,Recovery shallow boundary,P1-128,65.15,+0.05,P1-127,64.65,P1-128,65.15,64.90,keep,"Close to an isotope sample depth rather than the bracketing midpoint; retained as a sample-nearest working boundary."
+69.60,Recovery/Core boundary,P1-137,69.65,+0.05,P1-136,69.15,P1-137,69.65,69.40,keep,"Close to an isotope sample depth rather than the bracketing midpoint; retained pending isotope-collaborator review."
+71.60,Core/Peak boundary,P1-141,71.65,+0.05,P1-140,71.15,P1-141,71.65,71.40,keep,"Close to an isotope sample depth rather than the bracketing midpoint; retained pending isotope-collaborator review."
+72.30,Old Peak/Onset boundary,P1-142,72.15,-0.15,P1-142,72.15,P1-144,72.79,72.47,replace_with_72.50,"This was the main inconsistency: it is neither the nadir sample depth nor the midpoint to the next isotope sample. Fig3 display now uses 72.50 m."
+73.00,Onset/Pre-onset boundary,P1-144,72.79,-0.21,P1-144,72.79,P1-145,73.29,73.04,keep,"Consistent with the rounded bracketing midpoint between P1-144 and P1-145."
+77.00,Pre-onset deep boundary,P1-152,77.29,+0.29,P1-150,76.29,P1-152,77.29,76.79,keep,"Best treated as an operational approach-window boundary, not a formal carbonate-isotope phase boundary."

@@ -1,0 +1,50 @@
+group,priority,path,use_in_paper,package_destination,notes
+source,keep,outputs/tarim_xrf_merged/tarim_xrf_raw_merged_P1-032R.csv,raw merged XRF source,archive_only,large raw merged table; cite as source data but avoid main SI bloat
+source,keep,outputs/xrf_cleaning_review_P1-032/xrf_qc_filtered.csv,cleaned XRF source,source_standardized,canonical QC-filtered XRF table
+source,keep,outputs/carbon_isotope_intake/carbon_isotope_standardized.csv,carbonate isotope source,source_standardized,primary isotope data
+source,keep,outputs/ams_organic_intake/organic_carbon_isotope_standardized.csv,organic isotope context,source_standardized,context and comparison only
+source,keep,outputs/ms_scan_processing_review/scan_ms_cleaned_standardized.csv,scan magnetic susceptibility source,source_standardized,canonical cleaned scan-MS table
+source,keep,outputs/ams_organic_intake/ams_discrete_ms_for_dtw.csv,alignment source,source_standardized,discrete MS input for DTW checks
+derived,main,outputs/paper1_workflow/02_proxy/proxy_master_5cm_depth_grid.csv,master 5-cm proxy grid,derived_proxy_tables,source for Fig. 2 style proxy stacks
+derived,main,outputs/paper1_workflow/02_proxy/analysis_proxy_core_5cm.csv,main analysis grid,derived_proxy_tables,central table for PCA/changepoint/RQA/EWS/persistence
+derived,main,outputs/paper1_workflow/02_proxy/carbonate_isotope_points_for_fig2.csv,carbonate isotope plotting table,derived_proxy_tables,main PETM isotope curve
+derived,si,outputs/paper1_workflow/02_proxy/organic_isotope_points_for_fig2.csv,organic isotope plotting table,derived_proxy_tables,SI or Extended Data context
+derived,main,outputs/paper1_workflow/02_proxy/petm_cie_stages_from_carbonate_d13c.csv,PETM stage boundaries,derived_proxy_tables,used by persistence and R-tipping residual windows
+derived,si,outputs/paper1_workflow/02_proxy/proxy_reference_matrix.csv,proxy interpretation,derived_proxy_tables,proxy meaning and citation support
+pca,main,outputs/paper1_workflow/03_pca/pca_72m_transition_summary.csv,PCA transition summary,main_result_tables,short result in main text
+pca,si,outputs/paper1_workflow/03_pca/pca_scores_5cm_all_methods.csv,PCA scores,supplementary_result_tables,full reproducibility
+pca,si,outputs/paper1_workflow/03_pca/pca_loadings_all_methods.csv,PCA loadings,supplementary_result_tables,move loadings to SI/Extended Data
+pca,si,outputs/paper1_workflow/03_pca/pca_explained_variance_all_methods.csv,PCA explained variance,supplementary_result_tables,move to SI
+changepoint,main,outputs/paper1_workflow/06_changepoint_cluster/core_proxy_single_changepoints.csv,single-proxy changepoints,main_result_tables,evidence for convergence
+changepoint,main,outputs/paper1_workflow/06_changepoint_cluster/core_proxy_multivariate_jump_scores.csv,multivariate jump scores,main_result_tables,evidence for 72-73 m boundary
+changepoint,main,outputs/paper1_workflow/06_changepoint_cluster/core_proxy_ordered_cluster_segments.csv,ordered-cluster segments,main_result_tables,main or SI depending figure design
+changepoint,si,outputs/paper1_workflow/06_changepoint_cluster/rioja_coniss_segments_no_matrices.csv,CONISS comparison,supplementary_result_tables,method robustness
+rqa,main,outputs/paper1_workflow/04_rqa/rqa_transition_72m_summary_core_proxy.csv,RQA transition summary,main_result_tables,main dynamical evidence
+rqa,main,outputs/paper1_workflow/04_rqa/rqa_stage_summary_core_proxy.csv,RQA stage summary,main_result_tables,links recurrence to CIE stages
+rqa,si,outputs/paper1_workflow/04_rqa/rqa_parameter_sensitivity_72pm1m_core_proxy.csv,RQA parameter sensitivity,supplementary_result_tables,SI robustness
+ews,main,outputs/paper1_workflow/05_ews/ews_kendall_approach_summary_core_proxy.csv,EWS Kendall summary,main_result_tables,variance vs AR1 contrast
+ews,main,outputs/paper1_workflow/05_ews/ews_iaaft_surrogate_summary_core_proxy.csv,EWS surrogate summary,main_result_tables,avoid overclaiming B-tipping
+ews,si,outputs/paper1_workflow/05_ews/ews_window_sensitivity_counts_no_matrices.csv,EWS window sensitivity,supplementary_result_tables,SI robustness
+persistence,main,outputs/paper1_workflow/10_persistence_bootstrap_narrow/persistence_summary.csv,persistent post-CIE displacement,main_result_tables,main persistence result
+persistence,si,outputs/paper1_workflow/10_persistence_bootstrap_narrow/persistence_bootstrap_results.csv,persistence bootstrap details,supplementary_result_tables,SI bootstrap evidence
+timing,main,outputs/paper1_workflow/10_delta_z/delta_z_summary.csv,depth-frame timing summary,main_result_tables,used to avoid exact single-depth claim
+timing,si,outputs/paper1_workflow/10_delta_z/cie_piecewise_posterior.csv,CIE posterior,supplementary_result_tables,posterior input for persistence/timing
+timing,si,outputs/paper1_workflow/10_delta_z/proxy_changepoint_posterior.csv,proxy changepoint posterior,supplementary_result_tables,posterior timing uncertainty
+r_tipping,main,outputs/paper1_workflow/12_r_tipping_evidence_upgrade/forced_response_residual_summary.csv,forced-response tracking failure,main_result_tables,strongest R-tipping evidence
+r_tipping,main,outputs/paper1_workflow/12_r_tipping_evidence_upgrade/forced_response_path_dependence.csv,path dependence summary,main_result_tables,supports persistent same-direction residual
+r_tipping,si,outputs/paper1_workflow/12_r_tipping_evidence_upgrade/forced_response_residuals_by_depth.csv,residuals by depth,supplementary_result_tables,full reproducibility for residual plot
+r_tipping,si,outputs/paper1_workflow/12_r_tipping_evidence_upgrade/event_rate_magnitude_proxy_shift.csv,rate-vs-magnitude screen,supplementary_result_tables,only two events; not main evidence
+r_tipping,si,outputs/paper1_workflow/12_r_tipping_evidence_upgrade/alternative_mechanism_checks.csv,alternative-mechanism checks,supplementary_result_tables,QC/DTW/EWS/full-core caveats
+r_tipping,si,outputs/paper1_workflow/12_r_tipping_evidence_upgrade/rate_vs_magnitude_model_comparison.csv,rate model comparison note,supplementary_result_tables,documents underpowered event count
+context,si,outputs/paper1_workflow/08_full_core_event_synthesis/full_core_event_consensus.csv,full-core event context,supplementary_result_tables,anti-cherry-picking context
+context,si,outputs/paper1_workflow/08_full_core_event_synthesis/event_method_evidence_long.csv,full-core event evidence long table,supplementary_result_tables,method-by-method evidence
+comparison,optional,outputs/paper1_workflow/11_nj_comparison/source_inventory.csv,external-record source inventory,supplementary_result_tables,optional shallow-marine comparison
+comparison,optional,outputs/paper1_workflow/11_nj_comparison/proxy_long_standardized.csv,external standardized proxy table,supplementary_result_tables,optional Extended Data/SI
+figure,current,outputs/paper1_workflow/07_figures/fig2_proxy_stack_CIE_60_80m.pdf,proxy stack figure,figures_current,main Fig. 2 candidate
+figure,current,outputs/paper1_workflow/07_figures/fig5_main_convergent_methods_65_78m.pdf,convergent methods figure,figures_current,main Fig. 3 candidate
+figure,current,outputs/paper1_workflow/07_figures/fig6_main_rqa_ews_65_78m.pdf,RQA/EWS figure,figures_current,main Fig. 4 candidate
+figure,redraw,outputs/paper1_workflow/12_r_tipping_evidence_upgrade/figs/forced_response_residual_panels.pdf,R-tipping residual figure,figures_current,needs PETM-window redraw before main text
+exclude,exclude,demo_data,not manuscript data,exclude,synthetic/demo only
+exclude,exclude,demo_outputs,not manuscript data,exclude,synthetic/demo only
+exclude,exclude,citation_review_2026-05-15,not analysis data,exclude,literature workflow outputs
+exclude,exclude,outputs/paper1_workflow/09_presentation,not analysis data,exclude,presentation package outputs

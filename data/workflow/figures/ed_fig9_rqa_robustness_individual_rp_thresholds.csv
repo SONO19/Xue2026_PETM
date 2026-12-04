@@ -1,0 +1,7 @@
+series,display_label,segment_top_m,segment_base_m,recurrence_rate,epsilon_threshold,n_embed
+PC1,PC1,65.0,78.0,0.1,0.23240177335791112,259
+MS,Scan MS,65.0,78.0,0.1,0.3820258220809403,259
+Ti_Ca,Ti/Ca,65.0,78.0,0.1,0.20995682148701156,259
+Rb_Sr,Rb/Sr,65.0,78.0,0.1,0.2133832263329056,259
+Ca_Sr,Ca/Sr inv.,65.0,78.0,0.1,0.2399367923891655,259
+Ca_Fe,Ca/Fe inv.,65.0,78.0,0.1,0.21597354572929628,259

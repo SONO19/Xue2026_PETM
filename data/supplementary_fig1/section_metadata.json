@@ -1,0 +1,259 @@
+{
+  "li2021": {
+    "name": "Qimugen Section",
+    "reference": "Li et al. (2021)",
+    "location": "38°25′52.79″N, 76°23′26.25″E",
+    "lithology": [
+      [
+        0,
+        18,
+        "Aertashi Fm: gypsum/anhydrite",
+        "gypsum"
+      ],
+      [
+        18,
+        26.6,
+        "Qimugen Fm: limestone, marlstone",
+        "limestone"
+      ],
+      [
+        26.6,
+        57.6,
+        "Qimugen Fm: marlstone, calcareous mudstone",
+        "marlstone"
+      ],
+      [
+        57.6,
+        84.4,
+        "Qimugen Fm: marlstone, limestone",
+        "marlstone"
+      ],
+      [
+        84.4,
+        103.7,
+        "Qimugen Fm: limestone, marlstone",
+        "limestone"
+      ],
+      [
+        103.7,
+        109.2,
+        "Qimugen Fm: marlstone",
+        "marlstone"
+      ],
+      [
+        109.2,
+        115,
+        "Qimugen Fm upper: purple mudstone",
+        "mudstone"
+      ]
+    ],
+    "biostratigraphy": [
+      [
+        0,
+        18,
+        "NP8",
+        "NP"
+      ],
+      [
+        18,
+        30,
+        "NP9a",
+        "NP"
+      ],
+      [
+        30,
+        40,
+        "NP9b",
+        "NP"
+      ],
+      [
+        40,
+        60,
+        "NP10",
+        "NP"
+      ],
+      [
+        60,
+        109.2,
+        "—",
+        "NP"
+      ],
+      [
+        0,
+        20,
+        "P4b–P5a",
+        "P"
+      ],
+      [
+        20,
+        50,
+        "P5b",
+        "P"
+      ],
+      [
+        50,
+        80,
+        "P6",
+        "P"
+      ],
+      [
+        80,
+        109.2,
+        "P6b–P7",
+        "P"
+      ],
+      [
+        0,
+        20,
+        "SBZ3–SBZ6",
+        "SBZ"
+      ],
+      [
+        20,
+        80,
+        "—",
+        "SBZ"
+      ],
+      [
+        80,
+        109.2,
+        "SBZ10",
+        "SBZ"
+      ]
+    ],
+    "events": {
+      "POE": [
+        7.2,
+        20.3
+      ],
+      "PETM": [
+        26.6,
+        57.6
+      ],
+      "ETM2": [
+        84.4,
+        103.7
+      ]
+    },
+    "age_model": "57.91 ± 0.42 Ma tuff at 18 m"
+  },
+  "jiang2025": {
+    "name": "Kuzigongsu Section",
+    "reference": "Jiang et al. (2025)",
+    "location": "39°45′10″N, 75°17′29″E",
+    "lithology": [
+      [
+        0,
+        10,
+        "Limestone, marlstone",
+        "limestone"
+      ],
+      [
+        10,
+        19.9,
+        "Marlstone, calcareous mudstone",
+        "marlstone"
+      ],
+      [
+        19.9,
+        30,
+        "Marlstone, mudstone (PETM)",
+        "mudstone"
+      ],
+      [
+        30,
+        48,
+        "Limestone, marlstone",
+        "limestone"
+      ]
+    ],
+    "biostratigraphy": [
+      [
+        0,
+        5,
+        "NP6",
+        "NP"
+      ],
+      [
+        5,
+        10,
+        "NP8",
+        "NP"
+      ],
+      [
+        10,
+        20,
+        "NP9a",
+        "NP"
+      ],
+      [
+        20,
+        30,
+        "NP9b",
+        "NP"
+      ],
+      [
+        30,
+        48,
+        "NP10",
+        "NP"
+      ]
+    ],
+    "events": {
+      "POE": [
+        10.3,
+        11.5
+      ],
+      "PETM": [
+        19.9,
+        30.0
+      ]
+    },
+    "age_model": "Astronomically tuned MS"
+  },
+  "cao2018": {
+    "name": "Bashibulake Section",
+    "reference": "Cao et al. (2018)",
+    "location": "39°49′14.47″N, 74°41′32.72″E",
+    "alignment_offset_m": 4.73,
+    "alignment_note": "Approximate PETM-onset alignment using the base of Bed 4 (about 21.87 m); simplified and digitized from Cao et al. (2018), Figs. 2–4.",
+    "formations": [
+      [0, 7.6, "Aertashi Fm."],
+      [7.6, 28.3, "Qimugen Fm."],
+      [28.3, 38.5, "Gaijitage Fm."],
+      [38.5, 55, "Kalataer Fm."]
+    ],
+    "lithology": [
+      [0, 7.6, "Aertashi Fm: gypsum and dolomite", "gypsum"],
+      [7.6, 18.4, "Bed 1: green-grey mudstone", "calcareous_mudstone"],
+      [18.4, 19.51, "Bed 2: dark mudstone", "mudstone"],
+      [19.51, 21.87, "Bed 3: dark grey-green mudstone", "calcareous_mudstone"],
+      [21.87, 23.63, "Bed 4: black calcareous mudstone", "black_mudstone"],
+      [23.63, 26.5, "Bed 5: mudstone and calcareous mudstone", "marlstone"],
+      [26.5, 28.3, "Bed 6: calcareous mudstone and limestone", "limestone"],
+      [28.3, 38.5, "Gaijitage Fm: mudstone and gypsum", "red_mudstone"],
+      [38.5, 55, "Kalataer Fm: limestone", "limestone"]
+    ],
+    "beds": [
+      [7.6, 18.4, "1"],
+      [18.4, 19.51, "2"],
+      [19.51, 21.87, "3"],
+      [21.87, 23.63, "4"],
+      [23.63, 26.5, "5"],
+      [26.5, 28.3, "6"]
+    ],
+    "biostratigraphy": [
+      [7.6, 21.87, "NP9a", "NP"],
+      [21.87, 23.63, "NP9b", "NP"],
+      [23.63, 28.3, "NP10", "NP"],
+      [28.3, 38.5, "Barren", "NP"]
+    ],
+    "bioevents": [
+      [21.87, 23.63, "RD\nassemblage"]
+    ],
+    "events": {
+      "PETM": [21.87, 23.63]
+    },
+    "notes": "Only NP zones and the PETM RD assemblage are shown; no planktonic-foraminiferal or SBZ zonation is inferred. Lithological and zonal boundaries are simplified from Cao et al. (2018)."
+  }
+}

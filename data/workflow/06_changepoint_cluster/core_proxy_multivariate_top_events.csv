@@ -1,0 +1,31 @@
+matrix,matrix_label,center_depth_m,n_valid_proxy,score,signed_components,distance_to_72_m,in_petm_65_78,event_rank,percentile_at_72,rank_desc_at_72
+Matrix_A_carbonate_redox_ms,Matrix A: Ca/Fe + Rb/Sr + Ca/Sr + MS,105.75,4,2.508930936734613,z_Ca_Fe +1.10; z_Rb_Sr -0.80; z_Ca_Sr +2.03; z_MS +0.56,33.75,FALSE,1,99.78777589134125,6
+Matrix_A_carbonate_redox_ms,Matrix A: Ca/Fe + Rb/Sr + Ca/Sr + MS,71.95,4,2.489511154875609,z_Ca_Fe -1.45; z_Rb_Sr +1.06; z_Ca_Sr -1.62; z_MS +0.59,0.04999999999999716,TRUE,2,99.78777589134125,6
+Matrix_A_carbonate_redox_ms,Matrix A: Ca/Fe + Rb/Sr + Ca/Sr + MS,117.8,4,2.2827027710182497,z_Ca_Fe -1.28; z_Rb_Sr +1.45; z_Ca_Sr -1.17; z_MS +0.32,45.8,FALSE,3,99.78777589134125,6
+Matrix_A_carbonate_redox_ms,Matrix A: Ca/Fe + Rb/Sr + Ca/Sr + MS,113.9,4,2.1544157876990413,z_Ca_Fe +1.12; z_Rb_Sr -1.23; z_Ca_Sr +0.95; z_MS -0.98,41.900000000000006,FALSE,4,99.78777589134125,6
+Matrix_A_carbonate_redox_ms,Matrix A: Ca/Fe + Rb/Sr + Ca/Sr + MS,53.650000000000006,4,2.152078324993843,z_Ca_Fe +0.25; z_Rb_Sr -0.29; z_Ca_Sr +0.24; z_MS -2.10,18.349999999999994,FALSE,5,99.78777589134125,6
+Matrix_A_carbonate_redox_ms,Matrix A: Ca/Fe + Rb/Sr + Ca/Sr + MS,99,4,2.084390500568697,z_Ca_Fe -0.83; z_Rb_Sr +0.31; z_Ca_Sr -1.43; z_MS -1.23,27,FALSE,6,99.78777589134125,6
+Matrix_A_carbonate_redox_ms,Matrix A: Ca/Fe + Rb/Sr + Ca/Sr + MS,101.25,4,2.055975512579028,z_Ca_Fe +0.94; z_Rb_Sr -0.46; z_Ca_Sr +1.64; z_MS +0.66,29.25,FALSE,7,99.78777589134125,6
+Matrix_A_carbonate_redox_ms,Matrix A: Ca/Fe + Rb/Sr + Ca/Sr + MS,119.8,4,2.0285990531557365,z_Ca_Fe +1.13; z_Rb_Sr -1.20; z_Ca_Sr +1.16; z_MS -0.22,47.8,FALSE,8,99.78777589134125,6
+Matrix_A_carbonate_redox_ms,Matrix A: Ca/Fe + Rb/Sr + Ca/Sr + MS,93.45,4,1.8731582248316223,z_Ca_Fe +0.61; z_Rb_Sr -0.17; z_Ca_Sr +1.12; z_MS -1.36,21.450000000000003,FALSE,9,99.78777589134125,6
+Matrix_A_carbonate_redox_ms,Matrix A: Ca/Fe + Rb/Sr + Ca/Sr + MS,6.75,4,1.8498687136214547,z_Ca_Fe -0.80; z_Rb_Sr +0.83; z_Ca_Sr -0.76; z_MS +1.23,65.25,FALSE,10,99.78777589134125,6
+Matrix_B_detrital_carbonate_ms,Matrix B: Ti/Ca + K/Ca + Rb/Sr + Ca/Sr + MS,105.75,5,2.976180028237175,z_Ti_Ca -1.08; z_K_Ca -1.62; z_Rb_Sr -0.80; z_Ca_Sr +2.03; z_MS +0.56,33.75,FALSE,1,99.78777589134125,6
+Matrix_B_detrital_carbonate_ms,Matrix B: Ti/Ca + K/Ca + Rb/Sr + Ca/Sr + MS,71.95,5,2.9216321507943888,z_Ti_Ca +1.62; z_K_Ca +1.34; z_Rb_Sr +1.06; z_Ca_Sr -1.62; z_MS +0.59,0.04999999999999716,TRUE,2,99.78777589134125,6
+Matrix_B_detrital_carbonate_ms,Matrix B: Ti/Ca + K/Ca + Rb/Sr + Ca/Sr + MS,117.8,5,2.735760296030008,z_Ti_Ca +1.39; z_K_Ca +1.40; z_Rb_Sr +1.45; z_Ca_Sr -1.17; z_MS +0.32,45.8,FALSE,3,99.78777589134125,6
+Matrix_B_detrital_carbonate_ms,Matrix B: Ti/Ca + K/Ca + Rb/Sr + Ca/Sr + MS,113.9,5,2.542688698840132,z_Ti_Ca -1.29; z_K_Ca -1.19; z_Rb_Sr -1.23; z_Ca_Sr +0.95; z_MS -0.98,41.900000000000006,FALSE,4,99.78777589134125,6
+Matrix_B_detrital_carbonate_ms,Matrix B: Ti/Ca + K/Ca + Rb/Sr + Ca/Sr + MS,119.8,5,2.4696407875742006,z_Ti_Ca -1.17; z_K_Ca -1.38; z_Rb_Sr -1.20; z_Ca_Sr +1.16; z_MS -0.22,47.8,FALSE,5,99.78777589134125,6
+Matrix_B_detrital_carbonate_ms,Matrix B: Ti/Ca + K/Ca + Rb/Sr + Ca/Sr + MS,101.25,5,2.4537073155527027,z_Ti_Ca -1.13; z_K_Ca -1.18; z_Rb_Sr -0.46; z_Ca_Sr +1.64; z_MS +0.66,29.25,FALSE,6,99.78777589134125,6
+Matrix_B_detrital_carbonate_ms,Matrix B: Ti/Ca + K/Ca + Rb/Sr + Ca/Sr + MS,90.2,5,2.4067985176721094,z_Ti_Ca +1.25; z_K_Ca +1.37; z_Rb_Sr +0.65; z_Ca_Sr -1.37; z_MS +0.23,18.200000000000003,FALSE,7,99.78777589134125,6
+Matrix_B_detrital_carbonate_ms,Matrix B: Ti/Ca + K/Ca + Rb/Sr + Ca/Sr + MS,99,5,2.3526994867011046,z_Ti_Ca +0.97; z_K_Ca +0.96; z_Rb_Sr +0.31; z_Ca_Sr -1.43; z_MS -1.23,27,FALSE,8,99.78777589134125,6
+Matrix_B_detrital_carbonate_ms,Matrix B: Ti/Ca + K/Ca + Rb/Sr + Ca/Sr + MS,53.650000000000006,5,2.166497820616565,z_Ti_Ca -0.24; z_K_Ca -0.26; z_Rb_Sr -0.29; z_Ca_Sr +0.24; z_MS -2.10,18.349999999999994,FALSE,9,99.78777589134125,6
+Matrix_B_detrital_carbonate_ms,Matrix B: Ti/Ca + K/Ca + Rb/Sr + Ca/Sr + MS,6.75,5,2.0773770729015553,z_Ti_Ca +0.95; z_K_Ca +0.80; z_Rb_Sr +0.83; z_Ca_Sr -0.76; z_MS +1.23,65.25,FALSE,10,99.78777589134125,6
+Matrix_PC1_MS,PC1 + MS,53.650000000000006,2,2.1316354201409013,z_PC1 -0.34; z_MS -2.10,18.349999999999994,FALSE,1,90.6183368869936,220
+Matrix_PC1_MS,PC1 + MS,99.8,2,1.656125257772901,z_PC1 +0.04; z_MS -1.66,27.799999999999997,FALSE,2,90.6183368869936,220
+Matrix_PC1_MS,PC1 + MS,93.15,2,1.5809349062929186,z_PC1 -0.03; z_MS -1.58,21.150000000000006,FALSE,3,90.6183368869936,220
+Matrix_PC1_MS,PC1 + MS,104.2,2,1.5414309551470589,z_PC1 -0.57; z_MS -1.43,32.2,FALSE,4,90.6183368869936,220
+Matrix_PC1_MS,PC1 + MS,55.650000000000006,2,1.5306713424323484,z_PC1 +0.12; z_MS +1.53,16.349999999999994,FALSE,5,90.6183368869936,220
+Matrix_PC1_MS,PC1 + MS,113.9,2,1.5025033682999118,z_PC1 -1.14; z_MS -0.98,41.900000000000006,FALSE,6,90.6183368869936,220
+Matrix_PC1_MS,PC1 + MS,7.050000000000001,2,1.4119561235159648,z_PC1 +0.63; z_MS +1.26,64.95,FALSE,7,90.6183368869936,220
+Matrix_PC1_MS,PC1 + MS,73.4,2,1.3209670141049275,z_PC1 +0.71; z_MS +1.11,1.4000000000000057,TRUE,8,90.6183368869936,220
+Matrix_PC1_MS,PC1 + MS,118.3,2,1.2959202631581308,z_PC1 +1.16; z_MS +0.57,46.3,FALSE,9,90.6183368869936,220
+Matrix_PC1_MS,PC1 + MS,48.05,2,1.2639181365243979,z_PC1 +0.46; z_MS +1.18,23.950000000000003,FALSE,10,90.6183368869936,220

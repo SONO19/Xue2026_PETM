@@ -25,6 +25,16 @@ The repository is self-contained for inspection of the published analysis tables
 
 Generated figures are written to `outputs/` and are ignored by Git.
 
+## Restore split data files
+
+To avoid upload interruptions on the current network, files larger than 1 MiB are stored as ordered chunks under `.large-files/`. After cloning or downloading the repository, restore the original tables before running analyses:
+
+```bash
+python3 reassemble_large_files.py
+```
+
+The script uses only the Python standard library, restores every original path, and verifies each file against the SHA256 checksums in `large_file_manifest.json`. The split chunks can remain in place after restoration.
+
 ## Python environment
 
 Python 3.10 or later is recommended.

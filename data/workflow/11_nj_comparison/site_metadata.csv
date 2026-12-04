@@ -1,0 +1,5 @@
+site_key,site_name,lat,lon,shelf_setting,paleodepth_note,priority
+qmg,Qimugen P1,0.0,0.0,Tarim marginal marine reference core,"QMG study core; internal depth frame, depth increases downcore",0
+wilson_lake,Wilson Lake,39.65,-75.05,NJ inner shelf / inner neritic,PETM paleowater depth roughly 100 m scale,1
+bass_river,Bass River,39.6,-74.4,NJ middle-to-outer shelf,PETM paleowater depth roughly 150-200 m,2
+south_dover_bridge,South Dover Bridge,38.747,-76.007,Salisbury Embayment middle shelf near paleo-Potomac input,"Middle neritic, strong terrestrial input influence",3

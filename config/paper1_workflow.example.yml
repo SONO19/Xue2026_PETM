@@ -1,0 +1,124 @@
+project:
+  name: paper1_qimugen_petm
+  output_dir: outputs/paper1_workflow
+  random_seed: 20260509
+
+intervals:
+  petm: [65, 78]
+  transition_depth: 72
+  transition_window: [71.5, 72.5]
+  pre_transition: [65, 72]
+  bad_zones:
+    - [64.8, 65.2]
+    - [72.8, 73.2]
+  cie:
+    onset: null
+    core: null
+    peak_depth: 72
+    recovery: null
+
+inputs:
+  xrf_scan:
+    path: data/xrf_scan.xlsx
+    sheet: null
+    columns:
+      depth: Depth
+      filename: filename
+      position: position
+      sample_surface: SampleSurface
+      cps: cps
+      mse: MSE
+      ar: Ar
+      validity: validity
+  scan_ms:
+    path: data/scan_ms.csv
+    sheet: null
+    columns:
+      depth: Depth_scan
+      value: MS_scan
+  discrete_ms:
+    path: data/discrete_ms.csv
+    sheet: null
+    columns:
+      depth: Depth_sample
+      value: MS_disc
+  carbon_isotope:
+    path: data/carbon_isotope.xlsx
+    sheet: null
+    columns:
+      sample_id: sample_ID
+      depth: Depth_sample
+      d13c: d13C
+      d18o: d18O
+  core_params:
+    path: data/core_params.csv
+    sheet: null
+    required: false
+    columns:
+      core_id: core_id
+      footage_top: footage_top
+      footage_bottom: footage_bottom
+      length_mm: L_mm
+
+xrf:
+  elements: [Si, K, Ca, Ti, Fe, Ni, Cu, Rb, Sr, Zr]
+  pca_elements: [Si, K, Ca, Ti, Fe, Ni, Cu, Rb, Sr, Zr]
+  main_ratios:
+    Ti_Ca: [Ti, Ca]
+    Fe_Ca: [Fe, Ca]
+    K_Ca: [K, Ca]
+    Rb_Sr: [Rb, Sr]
+    Ca_Sr: [Ca, Sr]
+  qc:
+    cps_sigma: 3
+    mse_max: 5
+    surface_slope_abs_max: 0.1
+    ar_sigma: 2
+    depth_bin_m: 1
+
+alignment:
+  path_a:
+    sample_spacing_m: 0.5
+    sample_start_offset_m: 0.04
+    g_min: 0.95
+    g_max: 1.05
+  path_b:
+    coarse_half_window_m: 0.25
+    detrend_window_m: 2.0
+    sakoe_chiba_windows: [2, 5, 10]
+    reference_window: 5
+
+pca:
+  transition_before: [70.5, 71.5]
+  transition_after: [72.5, 73.5]
+  clr_pseudocount: 0.5
+
+rqa:
+  proxies: [PC1, MS_scan, Ti_Ca, Fe_Ca, K_Ca, Rb_Sr, Ca_Sr, d13C_aligned]
+  window_points: 80
+  step_points: 10
+  embedding_dimension: 2
+  delay: 1
+  recurrence_rate: 0.1
+  min_diagonal_line: 2
+  min_vertical_line: 2
+
+ews:
+  proxies: [PC1, MS_scan, Ti_Ca, Fe_Ca, K_Ca, Rb_Sr, Ca_Sr, d13C_aligned]
+  window_points: [51, 81, 121]
+  step_points: 5
+  detrending: [gaussian, lowess]
+  gaussian_sigma_points: 12
+  lowess_frac: 0.2
+  surrogate_count: 1000
+  surrogate_method: iaaft
+
+changepoint_cluster:
+  proxies: [PC1, MS_scan, Ti_Ca, Fe_Ca, K_Ca, Rb_Sr, Ca_Sr, d13C_aligned]
+  changepoint_models: [l2, rbf]
+  max_changepoints: 5
+  ordered_cluster_k: [2, 3, 4, 5]
+
+figures:
+  dpi: 300
+  formats: [png, pdf]

@@ -1,0 +1,2 @@
+"metric","proxy_group","method","n","search_lo_m","search_hi_m","changepoint_m","changepoint_ci95_low_m","changepoint_ci95_high_m","overlaps_onset_envelope","left_mean","right_mean","effect_right_minus_left","effect_ci95_low","effect_ci95_high","rhat","ess_bulk","status","note"
+"K/Rb","K decoupling","bayesian_mcp",NA,68,76,NA,NA,NA,FALSE,NA,NA,NA,NA,NA,NA,NA,"failed",""

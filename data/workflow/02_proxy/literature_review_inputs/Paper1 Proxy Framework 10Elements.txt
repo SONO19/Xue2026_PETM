@@ -1,0 +1,215 @@
+
+
+--- PAGE 1 ---
+Paper 1 — 10 元素 PCA Proxy Framework 与⽂献调研
+10 个元素
+Si, K, Ca, Ti, Fe, Ni, Cu, Rb, Sr, Zr
+（⽆ Al, ⽆ Mn, ⽆ Ba；Ba 和 Mn 后期可补做）
+Framework 重设的两个关键
+1. 没 Al → Ti 做主 detrital normalizer
+经典 Ti/Al、Si/Al、K/Al 都不能⽤。Ti 是次保守 detrital 元素（详细矿物相关、conservative 在
+⻛化中），是 XRF 缺 Al 时的标准替代 normalizer（Croudace & Rothwell 2015）。
+2. 有 Ni、Cu → 打开 productivity / redox 故事线
+Ni 和 Cu 是 organic carbon flux 的经典代理。Tribovillard et al. 2006 Chemical Geology 是
+canonical 引⽤：
+“Some redox-sensitive elements are delivered to the sediment mainly in association with
+organic matter (Ni, Cu, Zn, Cd)… This particularity confers to Ni and Cu a good value as
+proxies for organic C sinking flux (frequently referred to as productivity).”
+这强化你的 narrative：之前”陆源主导 → 海洋⽣产⼒主导”中的”⽣产⼒”是从 Ca（碳酸盐⽣产）
+间接推断的；现在 Ni/Cu 给出直接的有机碳沉降通量代理。
+推荐 Framework
+主图 (Fig.2)：5 个 proxy
+Proxy ⻆⾊ 环境意义 涵盖元素
+PC1 (CLR-PCA) 复合 headline10 元素综合的低维投影 全部 10
+磁化率 独⽴物理参数 磁性矿物含量（多源） —
+
+
+--- PAGE 2 ---
+Ca/Ti 碳酸盐 vs 陆源 海/陆⼆元的核⼼指标 Ca, Ti
+Rb/Sr 化学⻛化强度 黏⼟ vs 碳酸盐 / ⻛化强度 Rb, Sr
+(Ni+Cu)/Ti 或 Ni-EF / Cu-EF⽣产⼒ 有机碳沉降通量代理 Ni, Cu, (Ti)
+SI panel：5 个 robustness proxy
+Proxy ⻆⾊ 涵盖元素
+Si/Ti ⽣物硅 vs 碎屑硅 / ⽯英含量 Si
+K/Ti 黏⼟矿物（伊利⽯）含量 K
+Zr/Rb ⽔动⼒能量 / 沉积粒度 Zr
+Ca/Fe 替代碳酸盐 vs 陆源 ratio（带 redox 影响） Fe
+Ni-EF / Cu-EF 个别展示 把 Ni 和 Cu 分开看，检查 covariance Ni, Cu 单独
+元素覆盖检查
+元素 出现在 主/SI
+Si Si/Ti SI
+K K/Ti SI
+Ca Ca/Ti, Ca/Fe 主 + SI
+Ti 所有 normalizer ⽤ 主
+Fe Ca/Fe SI
+Ni (Ni+Cu)/Ti, Ni-EF 主 + SI
+Cu (Ni+Cu)/Ti, Cu-EF 主 + SI
+Rb Rb/Sr, Zr/Rb 主 + SI
+Sr Rb/Sr 主
+Zr Zr/Rb SI
+全部 10 元素都有出场。PC1 本身还把所有 10 个 load 进复合指标。
+
+
+--- PAGE 3 ---
+⼀个⽅法学决定：⽤ Enrichment Factor (EF) 还是 ratio？
+对 Ni、Cu，标准做法是计算 EF ⽽不是直接⽤ ratio（Algeo & Tribovillard 2009 Chemical
+Geology）：
+EF_X = (X/Ti)_sample / (X/Ti)_background
+其中 background ⽤：
+average shale（McLennan 2001）或 PAAS
+或 local lithogenic baseline（⽤你 pre-CIE 段做 baseline 更稳，避免不同岩相 background
+不同的问题）
+EF > 3 才算 detectable 富集（Algeo & Tribovillard 2009 的实操阈值）。
+如果你 Ni 和 Cu 在 PETM 后达到 EF > 3，就有强证据写”shelf system shifted into a
+productivity-enhanced regime”。如果 EF < 3，就退回到 ratio 表述，故事仍可讲但 punch 弱⼀
+些。
+建议：让 Codex 既算 (Ni+Cu)/Ti 时间序列，也算 Ni-EF 和 Cu-EF ⽤ pre-CIE 段做 baseline。两
+套结果⼀起报。
+每个 proxy 的⽂献⽀撑
+PC1 (CLR-PCA)
+Aitchison 1986 The Statistical Analysis of Compositional Data（CLR 基础）
+Weltje & Tjallingii 2008 EPSL 274:423-438（XRF compositional 处理）
+你⾃⼰的 PC1 解释 73.2% ⽅差，⾜够 headline
+磁化率
+Bloemendal et al. 1992 JGR 97:4361-4375（marine sediment MS 经典）
+Croudace & Rothwell 2015 Micro-XRF Studies of Sediment Cores（Itrax MS 章节）
+Caveat：post-depositional reduction 影响磁铁矿；浅海 dysoxic 环境要做说明
+Ca/Ti（碳酸盐 vs 陆源）
+
+
+--- PAGE 4 ---
+Calvert & Pedersen 2007 Developments in Marine Geology Vol.1 Ch.14
+Croudace & Rothwell 2015（多章节）
+PETM 应⽤：John et al. 2008 Paleoceanography（Wilson Lake）；Bornemann et al.
+2014 Climate of the Past（DSDP 401）
+Rb/Sr（化学⻛化）
+Chen et al. 1999 Soil Sci. 164:545-553（⻩⼟⻛化 classic）
+Jin et al. 2006 Earth Surf. Process. Landforms 31:285-291
+Liu et al. 2014 QSR (⻩河流域⻛化-⽓候耦合)
+Caveat：浅海环境 Rb/Sr 同时反映碳酸盐（Sr ⾼）vs 碎屑（Rb ⾼）⼆元，跟纯陆地⻛化解
+读不同⸺你写的时候要说”以陆源端为参考的化学⻛化代理”
+(Ni+Cu)/Ti、Ni-EF、Cu-EF（⽣产⼒）
+ 新故事线
+Tribovillard et al. 2006 Chemical Geology 232:12-32（canonical，Ni 和 Cu 作为有机碳
+沉降通量代理）
+Algeo & Tribovillard 2009 Chemical Geology 268:211-225（EF ⽅法学、阈值）
+Tribovillard et al. 2021 BSGF Earth Sci. Bull. 192:45（Ni、Cu 作为 paleoproductivity 的
+最新 critical reassessment⸺值得读，给出 caveats）
+Caveat：
+Ni 在 suboxic ⽽⾮ anoxic 环境可能不被有效 trapped（详⻅ Tribovillard 2006）
+Cu 在 carbonate 环境的 host phase 复杂⸺要做 EF ⽽不是直接看 raw counts
+这俩信号在你 narrative ⾥建议写成 “supports a shift to elevated productivity
+regime”，⽽⾮”proves anoxia”
+Si/Ti（⽣物硅 vs 碎屑硅）
+Croudace & Rothwell 2015
+Brown et al. 2007 Limnol. Oceanogr. 52:1494-1502（XRF Si 解读）
+Caveat：Si 既有陆源（⽯英）⼜有⽣物（硅藻、放射⾍）两个来源⸺在你浅海碳酸盐 + 黏
+⼟主导的环境，⽣物硅贡献多半⼩，Si/Ti 主要反映”⽯英/heavy mineral 粒度”
+K/Ti（黏⼟矿物 / 伊利⽯）
+Bahr et al. 2008 EPSL 274:111-123
+
+
+--- PAGE 5 ---
+Croudace & Rothwell 2015
+K 主要来⾃ K-⻓⽯、伊利⽯、⽩云⺟；K/Ti ⾼ = 细粒黏⼟多
+Zr/Rb（⽔动⼒ / 沙—黏⼟）
+Dypvik & Harris 2001 Sediment. Geol. 159:75-86（canonical）
+Zr 在重矿物（锆⽯）、Rb 在黏⼟（伊利⽯、⽩云⺟）；Zr/Rb ⾼ = ⾼能⽔动⼒ / 粗粒
+Ca/Fe（碳酸盐 vs 陆源，带 redox 影响）
+Croudace & Rothwell 2015
+Caveat：Fe 是陆源 + redox 双重控制，Ca/Fe ⽐ Ca/Ti 信噪⽐稍差但仍常⽤
+后期补做 Ba 和 Mn 的话
+元
+素
+推荐
+ratio 新增意义 关键⽂献
+BaSr/Ba 古盐度 / 淡⽔影响 Wei et al. 2003 Marine Geology;
+Liu et al. 2007 QI
+BaBa/Ti
+(Ba-EF)
+⽣物 barite → 古⽣产⼒（第⼆个独⽴
+productivity proxy） Tribovillard et al. 2006
+MnMn/Fe氧化还原（oxic ↑Mn / anoxic ↓Mn） Calvert & Pedersen 2007;
+Tribovillard et al. 2006
+强烈建议补 Mn：你跟 NJ 陆架对⽐时，Marlboro Clay dysoxia 是核⼼争点（Self-Trail et al.
+2017）。有了 Mn/Fe，⻬姆根能直接回应”我们的 redox 演化是什么”。补 Ba 也对，Sr/Ba 拿来
+做盐度故事漂亮。
+跟主流 PETM 浅海⼯作的 alignment
+⼯作 ⽤的元素体系 跟你的对⽐
+John et al. 2008 (Wilson Lake)Ti, Al, Fe, K, Ca 重叠 Ti, Fe, K, Ca
+Bornemann et al. 2014 (DSDP
+401) Al, Si, K, Ca, Ti, Fe 重叠 Si, K, Ca, Ti,
+Fe
+
+
+--- PAGE 6 ---
+Doubrawa et al. 2022 (SDB)trace metals + isotopes + grain
+size 体系类似
+Stassen et al. 2015 (Millville)trace elements + foraminifera体系类似
+你的优势：Ni、Cu 这两个 productivity-specific 代理在多数 PETM 浅海⼯作⾥没有系统⽤⸺你
+这套是新的，但⽤ Tribovillard 框架来 anchor，⽅法学完全 defensible。
+⼀个 caveat 全局适⽤
+Ti 做 detrital normalizer 的前提是 Ti ⾃身不受系统状态切换强烈影响。如果 PETM 期 Ti 也⼤幅
+变化（⽐如源区切换），⽤ Ti 做分⺟会污染所有 ratio。
+建议 Codex 同时报告 Ti 的 raw count 时间序列，作 sanity check⸺如果 Ti 也跟着 PC1 ⾛出
+阶梯式跃迁，那 normalization 假设要重新检验，可能要换成 K 或 Fe 做分⺟（或者更稳的做法是
+Ʃ(Ti+K+Fe+Rb) 做 detrital sum）。
+完整参考⽂献
+Aitchison, J., 1986. The Statistical Analysis of Compositional Data. Chapman & Hall, London.
+Algeo, T.J., Tribovillard, N., 2009. Environmental analysis of paleoceanographic systems
+based on molybdenum-uranium covariation. Chemical Geology 268, 211–225.
+https://doi.org/10.1016/j.chemgeo.2009.09.001
+Bahr, A., Lamy, F., Arz, H.W., Major, C., Kwiecien, O., Wefer, G., 2008. Abrupt changes of
+temperature and water chemistry in the late Pleistocene and early Holocene Black Sea.
+Geochem. Geophys. Geosystems 9, Q01004.
+Bloemendal, J., King, J.W., Hall, F.R., Doh, S.-J., 1992. Rock magnetism of Late Neogene and
+Pleistocene deep-sea sediments. J. Geophys. Res. 97, 4361–4375.
+Bornemann, A., Norris, R.D., Lyman, J.A., D’haenens, S., Groeneveld, J., Röhl, U., Farley,
+K.A., Speijer, R.P., 2014. Persistent environmental change after the Paleocene-Eocene
+Thermal Maximum in the eastern North Atlantic. Climate of the Past 10, 1057–1085.
+Brown, E.T., Johnson, T.C., Scholz, C.A., Cohen, A.S., King, J.W., 2007. Abrupt change in
+tropical African climate linked to the bipolar seesaw over the past 55,000 years. Geophys.
+Res. Lett. 34, L20702.
+Calvert, S.E., Pedersen, T.F., 2007. Elemental proxies for palaeoclimatic and
+
+
+--- PAGE 7 ---
+palaeoceanographic variability in marine sediments: interpretation and application.
+Developments in Marine Geology 1, 567–644.
+Chen, J., An, Z., Head, J., 1999. Variation of Rb/Sr ratios in the loess-paleosol sequences of
+central China during the last 130,000 years. Quat. Res. 51, 215–219.
+Croudace, I.W., Rindby, A., Rothwell, R.G., 2006. ITRAX: description and evaluation of a new
+multi-function X-ray core scanner. Geol. Soc. Lond. Spec. Publ. 267, 51–63.
+Croudace, I.W., Rothwell, R.G. (Eds.), 2015. Micro-XRF Studies of Sediment Cores:
+Applications of a non-destructive tool for the environmental sciences. Springer.
+Doubrawa, M., Stassen, P., Robinson, M.M., Babila, T.L., Zachos, J.C., Speijer, R.P., 2022.
+Paleoceanography and Paleoclimatology 37, e2022PA004475.
+Dypvik, H., Harris, N.B., 2001. Geochemical facies analysis of fine-grained siliciclastics
+using Th/U, Zr/Rb and (Zr+Rb)/Sr ratios. Sediment. Geol. 159, 75–86.
+Jin, Z., Cao, J., Wu, J., Wang, S., 2006. A Rb/Sr record of catchment weathering response to
+Holocene climate change in Inner Mongolia. Earth Surf. Process. Landforms 31, 285–291.
+John, C.M., Bohaty, S.M., Zachos, J.C., Sluijs, A., Gibbs, S., Brinkhuis, H., Bralower, T.J.,
+2008. North American continental margin records of the Paleocene-Eocene Thermal
+Maximum. Paleoceanography 23, PA2217.
+Liu, X., et al., 2007. Diatom and δ18O records. Quat. Int. 162–163, 24–35.
+McLennan, S.M., 2001. Relationships between the trace element composition of
+sedimentary rocks and upper continental crust. Geochem. Geophys. Geosystems 2,
+2000GC000109.
+Self-Trail, J.M., Robinson, M.M., Bralower, T.J., Sessa, J.A., Hajek, E.A., Kump, L.R., et al.,
+2017. Shallow marine response to global climate change during the Paleocene-Eocene
+Thermal Maximum. Paleoceanography 32, 710–728.
+Stassen, P., Thomas, E., Speijer, R.P., 2015. Restructuring outer neritic foraminiferal
+assemblages in the aftermath of the Paleocene-Eocene Thermal Maximum. J.
+Micropalaeontology 34, 189–202.
+Tribovillard, N., Algeo, T.J., Lyons, T., Riboulleau, A., 2006. Trace metals as paleoredox and
+paleoproductivity proxies: An update. Chemical Geology 232, 12–32.
+https://doi.org/10.1016/j.chemgeo.2006.02.012
+Tribovillard, N., 2021. Re-assessing copper and nickel enrichments as paleo-productivity
+proxies. BSGF Earth Sciences Bulletin 192, 45. https://doi.org/10.1051/bsgf/2021037
+Wei, G., Liu, Y., Li, X., Shao, L., Liang, X., 2003. Climatic impact on Al, K, Sc and Ti in marine
+
+
+--- PAGE 8 ---
+sediments. Geochem. J. 37, 593–602.
+Weltje, G.J., Tjallingii, R., 2008. Calibration of XRF core scanners for quantitative
+geochemical logging. EPSL 274, 423–438.

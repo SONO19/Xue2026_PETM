@@ -1,0 +1,43 @@
+matrix,matrix_label,k,regime,start_depth_m,end_depth_m,n_depths,boundary_depth_m,mean_score
+Matrix_A_carbonate_redox_ms,Matrix A: Ca/Fe + Rb/Sr + Ca/Sr + MS,2,1,6.45,71.4,1300,,0.0568791788708683
+Matrix_A_carbonate_redox_ms,Matrix A: Ca/Fe + Rb/Sr + Ca/Sr + MS,2,2,71.45,124.9,1067,71.45,-0.2789619953092622
+Matrix_A_carbonate_redox_ms,Matrix A: Ca/Fe + Rb/Sr + Ca/Sr + MS,3,1,6.45,72.4,1320,,0.0537736396298476
+Matrix_A_carbonate_redox_ms,Matrix A: Ca/Fe + Rb/Sr + Ca/Sr + MS,3,2,72.45,104.9,650,72.45,-0.3576856760245604
+Matrix_A_carbonate_redox_ms,Matrix A: Ca/Fe + Rb/Sr + Ca/Sr + MS,3,3,104.95,124.9,397,104.95,-0.1566625475019864
+Matrix_A_carbonate_redox_ms,Matrix A: Ca/Fe + Rb/Sr + Ca/Sr + MS,4,1,6.45,45.400000000000006,780,,0.056156488322683
+Matrix_A_carbonate_redox_ms,Matrix A: Ca/Fe + Rb/Sr + Ca/Sr + MS,4,2,45.45,72.65,545,45.45,0.0484967908060893
+Matrix_A_carbonate_redox_ms,Matrix A: Ca/Fe + Rb/Sr + Ca/Sr + MS,4,3,72.7,104.9,645,72.7,-0.3592981348613595
+Matrix_A_carbonate_redox_ms,Matrix A: Ca/Fe + Rb/Sr + Ca/Sr + MS,4,4,104.95,124.9,397,104.95,-0.1566625475019864
+Matrix_A_carbonate_redox_ms,Matrix A: Ca/Fe + Rb/Sr + Ca/Sr + MS,5,1,6.45,45.400000000000006,780,,0.056156488322683
+Matrix_A_carbonate_redox_ms,Matrix A: Ca/Fe + Rb/Sr + Ca/Sr + MS,5,2,45.45,72.65,545,45.45,0.0484967908060893
+Matrix_A_carbonate_redox_ms,Matrix A: Ca/Fe + Rb/Sr + Ca/Sr + MS,5,3,72.7,104.9,645,72.7,-0.3592981348613595
+Matrix_A_carbonate_redox_ms,Matrix A: Ca/Fe + Rb/Sr + Ca/Sr + MS,5,4,104.95,114.65,195,104.95,-0.0869999691217121
+Matrix_A_carbonate_redox_ms,Matrix A: Ca/Fe + Rb/Sr + Ca/Sr + MS,5,5,114.7,124.9,202,114.7,-0.2239110761364096
+Matrix_B_detrital_carbonate_ms,Matrix B: Ti/Ca + K/Ca + Rb/Sr + Ca/Sr + MS,2,1,6.45,71.4,1300,,-0.1600189651278708
+Matrix_B_detrital_carbonate_ms,Matrix B: Ti/Ca + K/Ca + Rb/Sr + Ca/Sr + MS,2,2,71.45,124.9,1067,71.45,0.4131918776928733
+Matrix_B_detrital_carbonate_ms,Matrix B: Ti/Ca + K/Ca + Rb/Sr + Ca/Sr + MS,3,1,6.45,72.4,1320,,-0.1551352279683395
+Matrix_B_detrital_carbonate_ms,Matrix B: Ti/Ca + K/Ca + Rb/Sr + Ca/Sr + MS,3,2,72.45,104.9,650,72.45,0.7705054396304439
+Matrix_B_detrital_carbonate_ms,Matrix B: Ti/Ca + K/Ca + Rb/Sr + Ca/Sr + MS,3,3,104.95,124.9,397,104.95,-0.1591913249609989
+Matrix_B_detrital_carbonate_ms,Matrix B: Ti/Ca + K/Ca + Rb/Sr + Ca/Sr + MS,4,1,6.45,45.400000000000006,780,,-0.3430366302130459
+Matrix_B_detrital_carbonate_ms,Matrix B: Ti/Ca + K/Ca + Rb/Sr + Ca/Sr + MS,4,2,45.45,72.65,545,45.45,0.119393135781002
+Matrix_B_detrital_carbonate_ms,Matrix B: Ti/Ca + K/Ca + Rb/Sr + Ca/Sr + MS,4,3,72.7,104.9,645,72.7,0.7729447246621861
+Matrix_B_detrital_carbonate_ms,Matrix B: Ti/Ca + K/Ca + Rb/Sr + Ca/Sr + MS,4,4,104.95,124.9,397,104.95,-0.1591913249609989
+Matrix_B_detrital_carbonate_ms,Matrix B: Ti/Ca + K/Ca + Rb/Sr + Ca/Sr + MS,5,1,6.45,45.400000000000006,780,,-0.3430366302130459
+Matrix_B_detrital_carbonate_ms,Matrix B: Ti/Ca + K/Ca + Rb/Sr + Ca/Sr + MS,5,2,45.45,72.65,545,45.45,0.119393135781002
+Matrix_B_detrital_carbonate_ms,Matrix B: Ti/Ca + K/Ca + Rb/Sr + Ca/Sr + MS,5,3,72.7,104.9,645,72.7,0.7729447246621861
+Matrix_B_detrital_carbonate_ms,Matrix B: Ti/Ca + K/Ca + Rb/Sr + Ca/Sr + MS,5,4,104.95,114.65,195,104.95,0.1094854492816642
+Matrix_B_detrital_carbonate_ms,Matrix B: Ti/Ca + K/Ca + Rb/Sr + Ca/Sr + MS,5,5,114.7,124.9,202,114.7,-0.4185575179180253
+Matrix_PC1_MS,PC1 + MS,2,1,6.45,46.150000000000006,795,,-0.5768137583054634
+Matrix_PC1_MS,PC1 + MS,2,2,46.2,124.9,1572,46.2,0.4571028533721901
+Matrix_PC1_MS,PC1 + MS,3,1,6.45,72.4,1320,,-0.2713680912094489
+Matrix_PC1_MS,PC1 + MS,3,2,72.45,103.9,630,72.45,1.1576294595706
+Matrix_PC1_MS,PC1 + MS,3,3,103.95,124.9,417,103.95,-0.2664314903711416
+Matrix_PC1_MS,PC1 + MS,4,1,6.45,45.400000000000006,780,,-0.5850111365394617
+Matrix_PC1_MS,PC1 + MS,4,2,45.45,73.65,565,45.45,0.1974452109882922
+Matrix_PC1_MS,PC1 + MS,4,3,73.7,103.9,605,73.7,1.1832278040089266
+Matrix_PC1_MS,PC1 + MS,4,4,103.95,124.9,417,103.95,-0.2664314903711416
+Matrix_PC1_MS,PC1 + MS,5,1,6.45,45.400000000000006,780,,-0.5850111365394617
+Matrix_PC1_MS,PC1 + MS,5,2,45.45,73.65,565,45.45,0.1974452109882922
+Matrix_PC1_MS,PC1 + MS,5,3,73.7,103.9,605,73.7,1.1832278040089266
+Matrix_PC1_MS,PC1 + MS,5,4,103.95,114.9,220,103.95,0.1999970398090493
+Matrix_PC1_MS,PC1 + MS,5,5,114.95,124.9,197,114.95,-0.7873161433642483

@@ -1,0 +1,4 @@
+matrix,matrix_label,depth_nearest_72_m,score_at_72,percentile_at_72,rank_desc_at_72,n_valid_centers,signed_components_at_72
+Matrix_A_carbonate_redox_ms,Matrix A: Ca/Fe + Rb/Sr + Ca/Sr + MS,72,2.3918847446550107,99.78777589134125,6,2357,z_Ca_Fe -1.45; z_Rb_Sr +1.09; z_Ca_Sr -1.41; z_MS +0.66
+Matrix_B_detrital_carbonate_ms,Matrix B: Ti/Ca + K/Ca + Rb/Sr + Ca/Sr + MS,72,2.8392827963155587,99.78777589134125,6,2357,z_Ti_Ca +1.62; z_K_Ca +1.34; z_Rb_Sr +1.09; z_Ca_Sr -1.41; z_MS +0.66
+Matrix_PC1_MS,PC1 + MS,72,1.100845229986263,90.6183368869936,220,2346,z_PC1 +0.88; z_MS +0.66

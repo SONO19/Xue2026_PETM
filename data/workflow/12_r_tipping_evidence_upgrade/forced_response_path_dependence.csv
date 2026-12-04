@@ -1,0 +1,5 @@
+proxy,onset_mean_std_residual,recovery_mean_std_residual,recovery_minus_onset,same_sign_onset_recovery,interpretation,note
+Ca_Ti,8.770900107301152,13.981039646148078,5.210139538846926,True,persistent same-direction residual,Path summary inherits stage-level block bootstrap; n_boot=2000.
+PC1_CLR,-2.6328033160016506,-11.489810899138206,-8.857007583136555,True,persistent same-direction residual,Path summary inherits stage-level block bootstrap; n_boot=2000.
+Sr_Ba,2.3467366452517067,10.141154557809502,7.794417912557796,True,persistent same-direction residual,Path summary inherits stage-level block bootstrap; n_boot=2000.
+Ti_Al,-5.965102822303789,-14.414057528644843,-8.448954706341054,True,persistent same-direction residual,Path summary inherits stage-level block bootstrap; n_boot=2000.
